@@ -42,9 +42,23 @@
  *  NOT synced (rebuilt locally): tollPlazas / routeTolls (seed-derived),
  *  placeUsage (rebuilt by use), meta (local only).
  */
-import { collection, deleteDoc, doc, getDocs, writeBatch } from "firebase/firestore";
 import { db } from "./db";
-import { firebaseDb } from "./firebase";
+
+// Firestore is loaded on demand (2026-12-12, slow-net round): only a
+// signed-in sync needs it, so it lives in its own chunk instead of the
+// app's first download. syncNow() fills these before any call below
+// runs; the sync logic itself is unchanged.
+type Firestore = typeof import("firebase/firestore");
+let collection: Firestore["collection"];
+let doc: Firestore["doc"];
+let getDocs: Firestore["getDocs"];
+let writeBatch: Firestore["writeBatch"];
+async function loadFirestore(): Promise<any> {
+  const fsMod = await import("firebase/firestore");
+  ({ collection, doc, getDocs, writeBatch } = fsMod);
+  const { firebaseDb } = await import("./firebase");
+  return firebaseDb();
+}
 
 export interface SyncTable {
   table: string;
@@ -265,7 +279,7 @@ export interface SyncResult {
  *  Deletes propagate both ways via tombstones (see the header comment);
  *  rows are otherwise only ever copied from one side to the other. */
 export async function syncNow(uid: string): Promise<SyncResult> {
-  const fs = firebaseDb();
+  const fs = await loadFirestore();
   const stored: SyncState = JSON.parse((await db.meta.get("sync:state"))?.value ?? "{}");
   let uploaded = 0;
   let downloaded = 0;

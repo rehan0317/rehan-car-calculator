@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
-import { createUserWithEmailAndPassword, onAuthStateChanged, signInWithEmailAndPassword, signOut, type User } from "firebase/auth";
-import { firebaseAuth } from "./lib/firebase";
+import { currentAuthUid, logInWithEmail, logOut, signUpWithEmail, watchAuth, type AuthUserInfo } from "./lib/auth";
 import { authErrorMessage, getLastSyncAt, recordDelete, syncNow, MAX_PHOTO_SYNC_CHARS } from "./lib/sync";
 import { calcQuoteV2, calcManualSettlement, findDoubleCountedIds, haversineKm, parseInput, roundPKR, round2, settlementPrefill, type QuoteV2Input } from "./lib/calc";
 import { db, getSettings, requestPersistence, todayISO, uid, daysSince, APP_VERSION, SCHEMA_VERSION, type CarRow, type DriverRow, type ExpenseRow, type RouteOverrideRow, type SettlementRow, type SettingsRow, type TaughtAnswerRow, type TripRow } from "./lib/db";
@@ -509,7 +508,7 @@ export default function App() {
       if (syncTimer.current) window.clearTimeout(syncTimer.current);
       const uid = authUser.uid;
       syncTimer.current = window.setTimeout(() => {
-        if (firebaseAuth().currentUser?.uid === uid) runSync(uid);
+        if (currentAuthUid() === uid) runSync(uid);
       }, 10000);
     }
   };
@@ -528,8 +527,12 @@ export default function App() {
 
   // Signed-in state drives sync: on sign-in (or on app start when the
   // login is remembered) the phone's data syncs up first, then downloads.
+  // Firebase Auth loads in its own chunk (lib/auth.ts); the listener is
+  // attached as soon as it arrives, and detached on unmount either way.
   useEffect(() => {
-    const unsub = onAuthStateChanged(firebaseAuth(), async (u: User | null) => {
+    let unsub: (() => void) | null = null;
+    let cancelled = false;
+    watchAuth(async (u: AuthUserInfo | null) => {
       setAuthUser(u ? { uid: u.uid, email: u.email } : null);
       if (u) {
         const last = await getLastSyncAt();
@@ -538,8 +541,8 @@ export default function App() {
       } else {
         setSyncStatus("");
       }
-    });
-    return unsub;
+    }).then((off) => { if (cancelled) off(); else unsub = off; }).catch(() => { /* offline first load: stays signed out, app works */ });
+    return () => { cancelled = true; unsub?.(); };
   }, []);
 
   useEffect(() => {
@@ -837,7 +840,7 @@ function HelperChat(props: { trips: TripRow[]; expenses: ExpenseRow[]; settings:
       // Storage needs a paid Blaze plan, so photos travel as data URLs
       // inside Firestore documents instead). Otherwise the photo stays on
       // this phone only (the old message, word-for-word).
-      const signedIn = !!firebaseAuth().currentUser?.uid;
+      const signedIn = !!currentAuthUid();
       let synced = false;
       if (signedIn) {
         try {
@@ -2972,8 +2975,8 @@ function AccountSection(props: { authUser: { uid: string; email: string | null }
     setError("");
     setBusy(true);
     try {
-      if (mode === "signup") await createUserWithEmailAndPassword(firebaseAuth(), e, password);
-      else await signInWithEmailAndPassword(firebaseAuth(), e, password);
+      if (mode === "signup") await signUpWithEmail(e, password);
+      else await logInWithEmail(e, password);
       setPassword("");
     } catch (err) {
       setError(authErrorMessage(err));
@@ -2991,7 +2994,7 @@ function AccountSection(props: { authUser: { uid: string; email: string | null }
             <p class="hint" data-testid="auth-status">{props.syncStatus || "Your data syncs to your account."}</p>
             <div class="row">
               <button type="button" class="primary" data-testid="sync-now" onClick={props.onSyncNow}>Sync now</button>
-              <button type="button" data-testid="auth-logout" onClick={async () => { await signOut(firebaseAuth()); }}>Log out</button>
+              <button type="button" data-testid="auth-logout" onClick={async () => { await logOut(); }}>Log out</button>
             </div>
             <p class="hint">Logging out keeps everything on this phone. Log in on any phone or PC to get your data back.</p>
           </>
