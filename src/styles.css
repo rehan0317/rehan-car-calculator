@@ -566,3 +566,18 @@ button:disabled { background: var(--bg-track); color: var(--ink-muted); }
 .place-metrics b { font-size: 18px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .place-sheet .alias-form { padding: 0; }
 .place-sheet .mini { align-self: flex-start; }
+
+/* ---- UI fixes 1 (Hark, 2026-12-12) ----
+ * 1. Helper "?" covered inputs, Save buttons and date icons on every tab.
+ *    Smaller (40px), tucked to the edge, and it steps aside while a field
+ *    is being typed in, so it never sits over what you are filling.
+ * 2. Summary periods ran together ("This monthThis year Last 5 yea") at
+ *    360/320px: labels may now wrap onto two short lines.
+ * 3. Email/password fields on More > Account were light-theme white boxes;
+ *    they now match every other field. */
+.helper-fab { width: 40px; height: 40px; right: 8px; font-size: 21px; opacity: 0.92; transition: opacity 0.15s ease; }
+body:has(input:focus, select:focus, textarea:focus) .helper-fab { opacity: 0; pointer-events: none; }
+.toggle.periods { gap: 2px; }
+.toggle.periods button { white-space: normal; line-height: 1.15; font-size: 12.5px; padding: 6px 3px; min-height: 40px; overflow-wrap: normal; }
+input[type="email"], input[type="password"] { font-size: 16px; min-height: 48px; padding: 10px 12px; border: 1px solid var(--line-hairline); border-radius: 10px; width: 100%; background: var(--bg-surface); color: var(--ink); }
+input[type="email"]:focus-visible, input[type="password"]:focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; border-color: var(--coral); }
