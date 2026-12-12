@@ -171,7 +171,7 @@ input[type="text"], input[type="date"], input[type="number"], input[type="email"
 input::placeholder { color: var(--on-surface-muted); opacity: 1; }
 input:focus-visible, select:focus-visible { outline: none; border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }
 input[type="date"] { padding-right: 8px; min-width: 0; }
-input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(0.8); opacity: 0.8; padding: 2px; margin-left: 2px; }
+input[type="date"]::-webkit-calendar-picker-indicator { opacity: 0.75; padding: 2px; margin-left: 2px; cursor: pointer; }
 input[type="file"] { font-size: var(--fs-body-m); color: var(--on-surface-variant); min-height: var(--touch); }
 input[type="file"]::file-selector-button { font: inherit; font-weight: 600; min-height: 40px; padding: 0 16px; margin-right: 12px; border-radius: var(--r-full); border: 1px solid var(--outline); background: transparent; color: var(--primary); }
 .affix-wrap { position: relative; display: block; }
@@ -472,7 +472,10 @@ body:has(input:focus, select:focus, textarea:focus) .helper-fab { opacity: 0; po
 .booking-input { width: 100%; display: flex; align-items: center; gap: var(--s2); }
 .booking-prefix { color: var(--on-surface-muted); font-size: var(--fs-body-m); font-weight: 700; flex: none; }
 .booking-input input { flex: 1; min-width: 0; text-align: left; }
-.form-sheet .booking-input input { font-size: var(--fs-title-l); font-weight: 700; }
+.form-sheet .booking-input { background: var(--surface-3); border: 1px solid var(--outline-variant); border-radius: var(--r-md); padding: 0 6px 0 14px; min-height: 52px; }
+.form-sheet .booking-input:focus-within { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }
+.form-sheet .booking-input input { font-size: var(--fs-title-l); font-weight: 700; border: none; background: transparent; min-height: 48px; padding: 8px 0; box-shadow: none; }
+.booking-input input::placeholder { font-weight: 500; font-size: var(--fs-body); }
 .booking-clear, .search-clear { flex: none; width: 40px; height: 40px; min-height: 40px; padding: 0; border: none; background: var(--surface-4); color: var(--on-surface-variant); border-radius: 50%; font-size: 14px; line-height: 1; position: relative; }
 .booking-clear::after, .search-clear::after { content: ""; position: absolute; inset: -4px; }
 .instrument .tollrow { display: flex; gap: var(--s2); background: var(--surface-1); padding: var(--s1) var(--s3) var(--s1) var(--s4); min-height: 56px; align-items: center; }
