@@ -13,7 +13,12 @@ export interface BackupFile {
   tables: Record<string, unknown[]>;
 }
 
-const TABLES = ["settings", "cars", "trips", "expenses", "settlements", "settlementEdits", "routeOverrides", "placesCustom", "meta", "drivers", "placeAliases", "tollPlazas", "routeTolls", "placeUsage"] as const;
+const TABLES = ["settings", "cars", "trips", "expenses", "settlements", "settlementEdits", "routeOverrides", "placesCustom", "meta", "drivers", "placeAliases", "tollPlazas", "routeTolls", "placeUsage", "tripPhotoSync", "taughtAnswers"] as const;
+/** v5 note: tripAttachments is DELIBERATELY not in TABLES — photos are
+ *  Blobs (local only) and cannot live in a JSON backup file. A backup
+ *  never deletes a photo; a restore never brings one back. tripPhotoSync
+ *  (v6) IS in TABLES: its rows are base64 strings, so they fit in JSON
+ *  and a restore brings the synced photos back. */
 
 /** v4 note: validateBackup ACCEPTS schema v3 backups (schemaVersion 3 < 4):
  *  the check below only rejects backups NEWER than this app. A v3 backup
@@ -62,7 +67,7 @@ export async function applyBackup(b: BackupFile, mode: "replace" | "merge"): Pro
   } catch {
     // No download surface (tests / headless) — continue with the restore.
   }
-  await db.transaction("rw", [db.settings, db.cars, db.trips, db.expenses, db.settlements, db.settlementEdits, db.routeOverrides, db.placesCustom, db.meta, db.drivers, db.placeAliases, db.tollPlazas, db.routeTolls, db.placeUsage], async () => {
+  await db.transaction("rw", [db.settings, db.cars, db.trips, db.expenses, db.settlements, db.settlementEdits, db.routeOverrides, db.placesCustom, db.meta, db.drivers, db.placeAliases, db.tollPlazas, db.routeTolls, db.placeUsage, db.tripPhotoSync, db.taughtAnswers], async () => {
     if (mode === "replace") {
       for (const t of TABLES) await (db as any)[t].clear();
     }

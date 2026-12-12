@@ -1,0 +1,15 @@
+16108433 SAVED 1 relations
+16108434 SAVED 1 relations
+  admin-23-16117504: attempt 1 failed (curl 0, '# 502 Gateway Timeout\n\nThis Overpass API server is currently'); backoff 30s
+  admin-23-16117504: attempt 2 failed (curl 28, ''); backoff 60s
+  admin-23-16117504: attempt 3 failed (curl 0, '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC'); backoff 120s
+16117504 SAVED 1 relations
+16117505 SAVED 1 relations
+  admin-23-16117507: attempt 1 failed (curl 0, '# 502 Gateway Timeout\n\nThis Overpass API server is currently'); backoff 30s
+  admin-23-16117507: attempt 2 failed (curl 0, '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC'); backoff 60s
+  admin-23-16117507: attempt 3 failed (curl 28, ''); backoff 120s
+  admin-23-16117507: attempt 4 failed (curl 0, '# 502 Gateway Timeout\n\nThis Overpass API server is currently'); backoff 240s
+  admin-23-16117507: GIVING UP after 4 attempts — skipped, not invented
+16117507 FAILED — will stay missing (tehsil/district null for its places)
+16117646 SAVED 1 relations
+  admin-23-16117647: attempt 1 failed (curl 0, '# 502 Gateway Timeout\n\nThis Overpass API server is currently'); backoff 30s

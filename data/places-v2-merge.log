@@ -1,0 +1,14 @@
+OSM unique elements: 3024
+admin polygons loaded: 243 (84 district, 159 tehsil)
+GeoNames candidates in bbox (class P): 14725
+MERGE DONE: {
+  "v1_preserved": 123,
+  "v1_osm_refreshed": 100,
+  "osm_new": 2873,
+  "geonames_new": 14332,
+  "osm_dupes_skipped": 51,
+  "geonames_dupes_skipped": 393,
+  "geonames_candidates": 14725
+}
+total places written: 17328
+dropped v1 aliases recorded: 4 places

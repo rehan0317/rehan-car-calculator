@@ -1,0 +1,1345 @@
+{
+  "candidate": "minilm-l6-v2-q8",
+  "total": 58,
+  "correct": 42,
+  "accuracy": 0.7241,
+  "loadMs": 18969,
+  "centroidMs": 3395,
+  "avgQueryMs": 8.593,
+  "results": [
+    {
+      "id": "01",
+      "message": "saving summary batao",
+      "expectedIntent": "summary",
+      "predictedIntent": "unknown",
+      "topScore": 0.4899,
+      "top3": [
+        {
+          "intent": "unknown",
+          "sim": 0.4899
+        },
+        {
+          "intent": "summary",
+          "sim": 0.4429
+        },
+        {
+          "intent": "summary-month",
+          "sim": 0.392
+        }
+      ],
+      "pass": false,
+      "latencyMs": 2.295
+    },
+    {
+      "id": "02",
+      "message": "is month ki saving kitni",
+      "expectedIntent": "summary-month",
+      "predictedIntent": "summary-month",
+      "topScore": 0.6304,
+      "top3": [
+        {
+          "intent": "summary-month",
+          "sim": 0.6304
+        },
+        {
+          "intent": "trip-count",
+          "sim": 0.5279
+        },
+        {
+          "intent": "km",
+          "sim": 0.4815
+        }
+      ],
+      "pass": true,
+      "latencyMs": 2.813
+    },
+    {
+      "id": "03",
+      "message": "is week ki saving kitni",
+      "expectedIntent": "summary-week",
+      "predictedIntent": "summary-week",
+      "topScore": 0.5428,
+      "top3": [
+        {
+          "intent": "summary-week",
+          "sim": 0.5428
+        },
+        {
+          "intent": "trip-count",
+          "sim": 0.5115
+        },
+        {
+          "intent": "summary-month",
+          "sim": 0.5088
+        }
+      ],
+      "pass": true,
+      "latencyMs": 3.982
+    },
+    {
+      "id": "04",
+      "message": "Sumry btao",
+      "expectedIntent": "summary",
+      "predictedIntent": "unknown",
+      "topScore": 0.4523,
+      "top3": [
+        {
+          "intent": "unknown",
+          "sim": 0.4523
+        },
+        {
+          "intent": "deal",
+          "sim": 0.4291
+        },
+        {
+          "intent": "summary",
+          "sim": 0.4235
+        }
+      ],
+      "pass": false,
+      "latencyMs": 2.131
+    },
+    {
+      "id": "05",
+      "message": "driver ko kitna dena hai",
+      "expectedIntent": "driver",
+      "predictedIntent": "driver",
+      "topScore": 0.9091,
+      "top3": [
+        {
+          "intent": "driver",
+          "sim": 0.9091
+        },
+        {
+          "intent": "driver-owed",
+          "sim": 0.9076
+        },
+        {
+          "intent": "owner",
+          "sim": 0.7225
+        }
+      ],
+      "pass": true,
+      "latencyMs": 2.398
+    },
+    {
+      "id": "06",
+      "message": "driver ko kitna dena baaki hai",
+      "expectedIntent": "driver-owed",
+      "predictedIntent": "driver-owed",
+      "topScore": 0.9269,
+      "top3": [
+        {
+          "intent": "driver-owed",
+          "sim": 0.9269
+        },
+        {
+          "intent": "driver",
+          "sim": 0.8742
+        },
+        {
+          "intent": "owner",
+          "sim": 0.7106
+        }
+      ],
+      "pass": true,
+      "latencyMs": 2.357
+    },
+    {
+      "id": "07",
+      "message": "hamza ka hisab kitna bacha",
+      "expectedIntent": "driver-owed",
+      "predictedIntent": "summary",
+      "topScore": 0.737,
+      "top3": [
+        {
+          "intent": "summary",
+          "sim": 0.737
+        },
+        {
+          "intent": "owner",
+          "sim": 0.714
+        },
+        {
+          "intent": "summary-week",
+          "sim": 0.685
+        }
+      ],
+      "pass": false,
+      "latencyMs": 2.806
+    },
+    {
+      "id": "08",
+      "message": "pending trips kitni hain",
+      "expectedIntent": "pending",
+      "predictedIntent": "pending",
+      "topScore": 0.7753,
+      "top3": [
+        {
+          "intent": "pending",
+          "sim": 0.7753
+        },
+        {
+          "intent": "trip-count",
+          "sim": 0.7235
+        },
+        {
+          "intent": "trip-search",
+          "sim": 0.5502
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.777
+    },
+    {
+      "id": "09",
+      "message": "rate kitna laga",
+      "expectedIntent": "rate",
+      "predictedIntent": "rate",
+      "topScore": 0.723,
+      "top3": [
+        {
+          "intent": "rate",
+          "sim": 0.723
+        },
+        {
+          "intent": "fuel",
+          "sim": 0.6366
+        },
+        {
+          "intent": "owner",
+          "sim": 0.5971
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.921
+    },
+    {
+      "id": "10",
+      "message": "petrol price kya hai",
+      "expectedIntent": "petrol",
+      "predictedIntent": "petrol",
+      "topScore": 0.8067,
+      "top3": [
+        {
+          "intent": "petrol",
+          "sim": 0.8067
+        },
+        {
+          "intent": "petrol-updated",
+          "sim": 0.7816
+        },
+        {
+          "intent": "rate",
+          "sim": 0.5926
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.698
+    },
+    {
+      "id": "11",
+      "message": "petrol kab update hua",
+      "expectedIntent": "petrol-updated",
+      "predictedIntent": "petrol-updated",
+      "topScore": 0.8226,
+      "top3": [
+        {
+          "intent": "petrol-updated",
+          "sim": 0.8226
+        },
+        {
+          "intent": "petrol",
+          "sim": 0.646
+        },
+        {
+          "intent": "add-expense",
+          "sim": 0.5816
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.541
+    },
+    {
+      "id": "12",
+      "message": "Lahore ka bill kitna",
+      "expectedIntent": "bill",
+      "predictedIntent": "bill",
+      "topScore": 0.7519,
+      "top3": [
+        {
+          "intent": "bill",
+          "sim": 0.7519
+        },
+        {
+          "intent": "owner",
+          "sim": 0.6866
+        },
+        {
+          "intent": "expense",
+          "sim": 0.6295
+        }
+      ],
+      "pass": true,
+      "latencyMs": 70.253
+    },
+    {
+      "id": "13",
+      "message": "Lahor ka bill kitna",
+      "expectedIntent": "bill",
+      "predictedIntent": "bill",
+      "topScore": 0.7789,
+      "top3": [
+        {
+          "intent": "bill",
+          "sim": 0.7789
+        },
+        {
+          "intent": "owner",
+          "sim": 0.7049
+        },
+        {
+          "intent": "expense",
+          "sim": 0.6555
+        }
+      ],
+      "pass": true,
+      "latencyMs": 4.204
+    },
+    {
+      "id": "14",
+      "message": "rate 45 pe Multan ka bill bnao",
+      "expectedIntent": "bill",
+      "predictedIntent": "bill",
+      "topScore": 0.7096,
+      "top3": [
+        {
+          "intent": "bill",
+          "sim": 0.7096
+        },
+        {
+          "intent": "edit-trip",
+          "sim": 0.5851
+        },
+        {
+          "intent": "rate",
+          "sim": 0.5651
+        }
+      ],
+      "pass": true,
+      "latencyMs": 7.421
+    },
+    {
+      "id": "15",
+      "message": "43 k hisab sa Lahore ka bill bnao",
+      "expectedIntent": "bill",
+      "predictedIntent": "bill",
+      "topScore": 0.6596,
+      "top3": [
+        {
+          "intent": "bill",
+          "sim": 0.6596
+        },
+        {
+          "intent": "unknown",
+          "sim": 0.5922
+        },
+        {
+          "intent": "edit-trip",
+          "sim": 0.5595
+        }
+      ],
+      "pass": true,
+      "latencyMs": 5.773
+    },
+    {
+      "id": "16",
+      "message": "Jhang ka bill kitna",
+      "expectedIntent": "bill",
+      "predictedIntent": "bill",
+      "topScore": 0.7995,
+      "top3": [
+        {
+          "intent": "bill",
+          "sim": 0.7995
+        },
+        {
+          "intent": "owner",
+          "sim": 0.6863
+        },
+        {
+          "intent": "summary-month",
+          "sim": 0.6616
+        }
+      ],
+      "pass": true,
+      "latencyMs": 2.949
+    },
+    {
+      "id": "17",
+      "message": "Faisalabad ka bill rate 43",
+      "expectedIntent": "bill",
+      "predictedIntent": "bill",
+      "topScore": 0.5651,
+      "top3": [
+        {
+          "intent": "bill",
+          "sim": 0.5651
+        },
+        {
+          "intent": "edit-trip",
+          "sim": 0.5483
+        },
+        {
+          "intent": "rate",
+          "sim": 0.4886
+        }
+      ],
+      "pass": true,
+      "latencyMs": 3.759
+    },
+    {
+      "id": "18",
+      "message": "Islamabad ka bill kitna",
+      "expectedIntent": "bill",
+      "predictedIntent": "bill",
+      "topScore": 0.7276,
+      "top3": [
+        {
+          "intent": "bill",
+          "sim": 0.7276
+        },
+        {
+          "intent": "owner",
+          "sim": 0.6818
+        },
+        {
+          "intent": "expense",
+          "sim": 0.6168
+        }
+      ],
+      "pass": true,
+      "latencyMs": 2.873
+    },
+    {
+      "id": "19",
+      "message": "Lahore ka bill nahi kitna",
+      "expectedIntent": "unknown",
+      "predictedIntent": "bill",
+      "topScore": 0.7528,
+      "top3": [
+        {
+          "intent": "bill",
+          "sim": 0.7528
+        },
+        {
+          "intent": "owner",
+          "sim": 0.6819
+        },
+        {
+          "intent": "expense",
+          "sim": 0.6373
+        }
+      ],
+      "pass": false,
+      "latencyMs": 3.1
+    },
+    {
+      "id": "20",
+      "message": "kitni trips hain",
+      "expectedIntent": "trip-count",
+      "predictedIntent": "pending",
+      "topScore": 0.766,
+      "top3": [
+        {
+          "intent": "pending",
+          "sim": 0.766
+        },
+        {
+          "intent": "trip-count",
+          "sim": 0.7545
+        },
+        {
+          "intent": "km",
+          "sim": 0.5785
+        }
+      ],
+      "pass": false,
+      "latencyMs": 63.641
+    },
+    {
+      "id": "21",
+      "message": "Lahore ki trip",
+      "expectedIntent": "trip-search",
+      "predictedIntent": "trip-search",
+      "topScore": 0.6224,
+      "top3": [
+        {
+          "intent": "trip-search",
+          "sim": 0.6224
+        },
+        {
+          "intent": "delete-trip",
+          "sim": 0.5202
+        },
+        {
+          "intent": "edit-trip",
+          "sim": 0.5083
+        }
+      ],
+      "pass": true,
+      "latencyMs": 4.085
+    },
+    {
+      "id": "22",
+      "message": "Lahore",
+      "expectedIntent": "trip-search",
+      "predictedIntent": "trip-search",
+      "topScore": 0.3757,
+      "top3": [
+        {
+          "intent": "trip-search",
+          "sim": 0.3757
+        },
+        {
+          "intent": "edit-trip",
+          "sim": 0.3106
+        },
+        {
+          "intent": "bill",
+          "sim": 0.3088
+        }
+      ],
+      "pass": true,
+      "latencyMs": 4.195
+    },
+    {
+      "id": "23",
+      "message": "Okara ki trip",
+      "expectedIntent": "trip-search",
+      "predictedIntent": "trip-search",
+      "topScore": 0.7518,
+      "top3": [
+        {
+          "intent": "trip-search",
+          "sim": 0.7518
+        },
+        {
+          "intent": "delete-trip",
+          "sim": 0.6586
+        },
+        {
+          "intent": "edit-trip",
+          "sim": 0.5939
+        }
+      ],
+      "pass": true,
+      "latencyMs": 9.577
+    },
+    {
+      "id": "24",
+      "message": "aakhri trip batao",
+      "expectedIntent": "latest-trip",
+      "predictedIntent": "latest-trip",
+      "topScore": 0.7206,
+      "top3": [
+        {
+          "intent": "latest-trip",
+          "sim": 0.7206
+        },
+        {
+          "intent": "unknown",
+          "sim": 0.7015
+        },
+        {
+          "intent": "trip-search",
+          "sim": 0.6912
+        }
+      ],
+      "pass": true,
+      "latencyMs": 3.407
+    },
+    {
+      "id": "25",
+      "message": "sab se lambi trip konsi hai",
+      "expectedIntent": "longest-trip",
+      "predictedIntent": "longest-trip",
+      "topScore": 0.8982,
+      "top3": [
+        {
+          "intent": "longest-trip",
+          "sim": 0.8982
+        },
+        {
+          "intent": "shortest-trip",
+          "sim": 0.8165
+        },
+        {
+          "intent": "latest-trip",
+          "sim": 0.6925
+        }
+      ],
+      "pass": true,
+      "latencyMs": 5.023
+    },
+    {
+      "id": "26",
+      "message": "sab se chhoti trip konsi",
+      "expectedIntent": "shortest-trip",
+      "predictedIntent": "shortest-trip",
+      "topScore": 0.9095,
+      "top3": [
+        {
+          "intent": "shortest-trip",
+          "sim": 0.9095
+        },
+        {
+          "intent": "longest-trip",
+          "sim": 0.7998
+        },
+        {
+          "intent": "latest-trip",
+          "sim": 0.6497
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.952
+    },
+    {
+      "id": "27",
+      "message": "Lahore trip ka fuel kitna laga",
+      "expectedIntent": "fuel",
+      "predictedIntent": "fuel",
+      "topScore": 0.8031,
+      "top3": [
+        {
+          "intent": "fuel",
+          "sim": 0.8031
+        },
+        {
+          "intent": "petrol",
+          "sim": 0.6439
+        },
+        {
+          "intent": "petrol-updated",
+          "sim": 0.6342
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.793
+    },
+    {
+      "id": "28",
+      "message": "Lahore ka toll kitna",
+      "expectedIntent": "toll",
+      "predictedIntent": "toll",
+      "topScore": 0.851,
+      "top3": [
+        {
+          "intent": "toll",
+          "sim": 0.851
+        },
+        {
+          "intent": "driver",
+          "sim": 0.6252
+        },
+        {
+          "intent": "owner",
+          "sim": 0.6032
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.42
+    },
+    {
+      "id": "29",
+      "message": "total kharcha kitna hai",
+      "expectedIntent": "expense",
+      "predictedIntent": "expense",
+      "topScore": 0.7808,
+      "top3": [
+        {
+          "intent": "expense",
+          "sim": 0.7808
+        },
+        {
+          "intent": "km",
+          "sim": 0.6767
+        },
+        {
+          "intent": "average",
+          "sim": 0.6632
+        }
+      ],
+      "pass": true,
+      "latencyMs": 73.98
+    },
+    {
+      "id": "30",
+      "message": "oil par kitna kharcha",
+      "expectedIntent": "expense",
+      "predictedIntent": "expense",
+      "topScore": 0.671,
+      "top3": [
+        {
+          "intent": "expense",
+          "sim": 0.671
+        },
+        {
+          "intent": "petrol",
+          "sim": 0.5958
+        },
+        {
+          "intent": "fuel",
+          "sim": 0.5934
+        }
+      ],
+      "pass": true,
+      "latencyMs": 2.563
+    },
+    {
+      "id": "31",
+      "message": "sab se bara kharcha konsa hai",
+      "expectedIntent": "expense",
+      "predictedIntent": "shortest-trip",
+      "topScore": 0.7629,
+      "top3": [
+        {
+          "intent": "shortest-trip",
+          "sim": 0.7629
+        },
+        {
+          "intent": "longest-trip",
+          "sim": 0.7616
+        },
+        {
+          "intent": "latest-trip",
+          "sim": 0.6282
+        }
+      ],
+      "pass": false,
+      "latencyMs": 2.362
+    },
+    {
+      "id": "32",
+      "message": "total deal kitni hui",
+      "expectedIntent": "deal",
+      "predictedIntent": "deal",
+      "topScore": 0.8538,
+      "top3": [
+        {
+          "intent": "deal",
+          "sim": 0.8538
+        },
+        {
+          "intent": "trip-count",
+          "sim": 0.5602
+        },
+        {
+          "intent": "km",
+          "sim": 0.4665
+        }
+      ],
+      "pass": true,
+      "latencyMs": 4.738
+    },
+    {
+      "id": "33",
+      "message": "Hamza ki settlement batao",
+      "expectedIntent": "deal",
+      "predictedIntent": "unknown",
+      "topScore": 0.604,
+      "top3": [
+        {
+          "intent": "unknown",
+          "sim": 0.604
+        },
+        {
+          "intent": "deal",
+          "sim": 0.5626
+        },
+        {
+          "intent": "summary-month",
+          "sim": 0.5461
+        }
+      ],
+      "pass": false,
+      "latencyMs": 7.711
+    },
+    {
+      "id": "34",
+      "message": "mera hissa kitna bacha",
+      "expectedIntent": "owner",
+      "predictedIntent": "owner",
+      "topScore": 0.855,
+      "top3": [
+        {
+          "intent": "owner",
+          "sim": 0.855
+        },
+        {
+          "intent": "summary-week",
+          "sim": 0.6821
+        },
+        {
+          "intent": "summary",
+          "sim": 0.6632
+        }
+      ],
+      "pass": true,
+      "latencyMs": 7.453
+    },
+    {
+      "id": "35",
+      "message": "average kitna hai",
+      "expectedIntent": "average",
+      "predictedIntent": "average",
+      "topScore": 0.7924,
+      "top3": [
+        {
+          "intent": "average",
+          "sim": 0.7924
+        },
+        {
+          "intent": "rate",
+          "sim": 0.6675
+        },
+        {
+          "intent": "owner",
+          "sim": 0.6416
+        }
+      ],
+      "pass": true,
+      "latencyMs": 10.998
+    },
+    {
+      "id": "36",
+      "message": "gari kab mili thi",
+      "expectedIntent": "car-given",
+      "predictedIntent": "car-given",
+      "topScore": 0.8193,
+      "top3": [
+        {
+          "intent": "car-given",
+          "sim": 0.8193
+        },
+        {
+          "intent": "unknown",
+          "sim": 0.6375
+        },
+        {
+          "intent": "latest-trip",
+          "sim": 0.6169
+        }
+      ],
+      "pass": true,
+      "latencyMs": 53.457
+    },
+    {
+      "id": "37",
+      "message": "mera account sync ho raha hai",
+      "expectedIntent": "sync",
+      "predictedIntent": "sync",
+      "topScore": 0.8378,
+      "top3": [
+        {
+          "intent": "sync",
+          "sim": 0.8378
+        },
+        {
+          "intent": "smalltalk",
+          "sim": 0.563
+        },
+        {
+          "intent": "latest-trip",
+          "sim": 0.5042
+        }
+      ],
+      "pass": true,
+      "latencyMs": 3.608
+    },
+    {
+      "id": "38",
+      "message": "backup kab liya tha",
+      "expectedIntent": "backup",
+      "predictedIntent": "backup",
+      "topScore": 0.8888,
+      "top3": [
+        {
+          "intent": "backup",
+          "sim": 0.8888
+        },
+        {
+          "intent": "summary",
+          "sim": 0.5318
+        },
+        {
+          "intent": "capabilities",
+          "sim": 0.5307
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.575
+    },
+    {
+      "id": "39",
+      "message": "salam",
+      "expectedIntent": "greeting",
+      "predictedIntent": "greeting",
+      "topScore": 0.6417,
+      "top3": [
+        {
+          "intent": "greeting",
+          "sim": 0.6417
+        },
+        {
+          "intent": "unknown",
+          "sim": 0.4258
+        },
+        {
+          "intent": "smalltalk",
+          "sim": 0.4206
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.407
+    },
+    {
+      "id": "40",
+      "message": "kasa ho",
+      "expectedIntent": "smalltalk",
+      "predictedIntent": "expense",
+      "topScore": 0.6734,
+      "top3": [
+        {
+          "intent": "expense",
+          "sim": 0.6734
+        },
+        {
+          "intent": "smalltalk",
+          "sim": 0.6695
+        },
+        {
+          "intent": "capabilities",
+          "sim": 0.6652
+        }
+      ],
+      "pass": false,
+      "latencyMs": 1.513
+    },
+    {
+      "id": "41",
+      "message": "shukriya",
+      "expectedIntent": "smalltalk",
+      "predictedIntent": "smalltalk",
+      "topScore": 0.6011,
+      "top3": [
+        {
+          "intent": "smalltalk",
+          "sim": 0.6011
+        },
+        {
+          "intent": "trip-search",
+          "sim": 0.5347
+        },
+        {
+          "intent": "expense",
+          "sim": 0.5307
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.744
+    },
+    {
+      "id": "42",
+      "message": "tum kaun ho",
+      "expectedIntent": "smalltalk",
+      "predictedIntent": "capabilities",
+      "topScore": 0.8156,
+      "top3": [
+        {
+          "intent": "capabilities",
+          "sim": 0.8156
+        },
+        {
+          "intent": "smalltalk",
+          "sim": 0.6597
+        },
+        {
+          "intent": "car-given",
+          "sim": 0.627
+        }
+      ],
+      "pass": false,
+      "latencyMs": 2.743
+    },
+    {
+      "id": "43",
+      "message": "tum kya kar sakte ho",
+      "expectedIntent": "capabilities",
+      "predictedIntent": "capabilities",
+      "topScore": 0.9069,
+      "top3": [
+        {
+          "intent": "capabilities",
+          "sim": 0.9069
+        },
+        {
+          "intent": "smalltalk",
+          "sim": 0.6298
+        },
+        {
+          "intent": "car-given",
+          "sim": 0.6173
+        }
+      ],
+      "pass": true,
+      "latencyMs": 2.339
+    },
+    {
+      "id": "44",
+      "message": "trip add karo Chichawatni se Jhang 100 km rate 43",
+      "expectedIntent": "add-trip",
+      "predictedIntent": "add-trip",
+      "topScore": 0.8639,
+      "top3": [
+        {
+          "intent": "add-trip",
+          "sim": 0.8639
+        },
+        {
+          "intent": "edit-trip",
+          "sim": 0.783
+        },
+        {
+          "intent": "rate",
+          "sim": 0.6098
+        }
+      ],
+      "pass": true,
+      "latencyMs": 4.534
+    },
+    {
+      "id": "45",
+      "message": "expense 500 oil",
+      "expectedIntent": "add-expense",
+      "predictedIntent": "delete-expense",
+      "topScore": 0.4815,
+      "top3": [
+        {
+          "intent": "delete-expense",
+          "sim": 0.4815
+        },
+        {
+          "intent": "add-expense",
+          "sim": 0.4509
+        },
+        {
+          "intent": "petrol",
+          "sim": 0.2581
+        }
+      ],
+      "pass": false,
+      "latencyMs": 2.101
+    },
+    {
+      "id": "46",
+      "message": "Lahore wali trip edit karo rate 45",
+      "expectedIntent": "edit-trip",
+      "predictedIntent": "edit-trip",
+      "topScore": 0.8302,
+      "top3": [
+        {
+          "intent": "edit-trip",
+          "sim": 0.8302
+        },
+        {
+          "intent": "add-trip",
+          "sim": 0.6658
+        },
+        {
+          "intent": "delete-trip",
+          "sim": 0.6131
+        }
+      ],
+      "pass": true,
+      "latencyMs": 2.644
+    },
+    {
+      "id": "47",
+      "message": "Lahore wali trip hatao",
+      "expectedIntent": "delete-trip",
+      "predictedIntent": "trip-search",
+      "topScore": 0.7165,
+      "top3": [
+        {
+          "intent": "trip-search",
+          "sim": 0.7165
+        },
+        {
+          "intent": "delete-trip",
+          "sim": 0.6874
+        },
+        {
+          "intent": "edit-trip",
+          "sim": 0.5674
+        }
+      ],
+      "pass": false,
+      "latencyMs": 1.709
+    },
+    {
+      "id": "48",
+      "message": "kharcha 2000 delete karo",
+      "expectedIntent": "delete-expense",
+      "predictedIntent": "delete-expense",
+      "topScore": 0.7263,
+      "top3": [
+        {
+          "intent": "delete-expense",
+          "sim": 0.7263
+        },
+        {
+          "intent": "add-expense",
+          "sim": 0.709
+        },
+        {
+          "intent": "delete-trip",
+          "sim": 0.5869
+        }
+      ],
+      "pass": true,
+      "latencyMs": 1.795
+    },
+    {
+      "id": "49",
+      "message": "Train kr skta ho khud ko?",
+      "expectedIntent": "unknown",
+      "predictedIntent": "expense",
+      "topScore": 0.6358,
+      "top3": [
+        {
+          "intent": "expense",
+          "sim": 0.6358
+        },
+        {
+          "intent": "car-given",
+          "sim": 0.6316
+        },
+        {
+          "intent": "capabilities",
+          "sim": 0.6174
+        }
+      ],
+      "pass": false,
+      "latencyMs": 2.237
+    },
+    {
+      "id": "50",
+      "message": "Kea?",
+      "expectedIntent": "unknown",
+      "predictedIntent": "driver",
+      "topScore": 0.4769,
+      "top3": [
+        {
+          "intent": "driver",
+          "sim": 0.4769
+        },
+        {
+          "intent": "car-given",
+          "sim": 0.4697
+        },
+        {
+          "intent": "capabilities",
+          "sim": 0.4671
+        }
+      ],
+      "pass": false,
+      "latencyMs": 1.514
+    },
+    {
+      "id": "51",
+      "message": "kuch ajeeb sawal xyz",
+      "expectedIntent": "unknown",
+      "predictedIntent": "expense",
+      "topScore": 0.4139,
+      "top3": [
+        {
+          "intent": "expense",
+          "sim": 0.4139
+        },
+        {
+          "intent": "summary",
+          "sim": 0.4004
+        },
+        {
+          "intent": "smalltalk",
+          "sim": 0.4
+        }
+      ],
+      "pass": false,
+      "latencyMs": 2.592
+    },
+    {
+      "id": "52",
+      "message": "total km kitne hain",
+      "expectedIntent": "km",
+      "predictedIntent": "km",
+      "topScore": 0.7675,
+      "top3": [
+        {
+          "intent": "km",
+          "sim": 0.7675
+        },
+        {
+          "intent": "trip-count",
+          "sim": 0.6882
+        },
+        {
+          "intent": "average",
+          "sim": 0.6863
+        }
+      ],
+      "pass": true,
+      "latencyMs": 2.048
+    },
+    {
+      "id": "53",
+      "message": "fuel kitna?",
+      "expectedIntent": "fuel",
+      "predictedIntent": "fuel",
+      "topScore": 0.7819,
+      "top3": [
+        {
+          "intent": "fuel",
+          "sim": 0.7819
+        },
+        {
+          "intent": "petrol",
+          "sim": 0.6294
+        },
+        {
+          "intent": "petrol-updated",
+          "sim": 0.5172
+        }
+      ],
+      "pass": true,
+      "latencyMs": 2.096
+    },
+    {
+      "id": "54",
+      "message": "toll kitna?",
+      "expectedIntent": "toll",
+      "predictedIntent": "toll",
+      "topScore": 0.7902,
+      "top3": [
+        {
+          "intent": "toll",
+          "sim": 0.7902
+        },
+        {
+          "intent": "driver",
+          "sim": 0.5264
+        },
+        {
+          "intent": "owner",
+          "sim": 0.5179
+        }
+      ],
+      "pass": true,
+      "latencyMs": 59.731
+    },
+    {
+      "id": "55",
+      "message": "saving kitni?",
+      "expectedIntent": "summary",
+      "predictedIntent": "trip-count",
+      "topScore": 0.5016,
+      "top3": [
+        {
+          "intent": "trip-count",
+          "sim": 0.5016
+        },
+        {
+          "intent": "average",
+          "sim": 0.4591
+        },
+        {
+          "intent": "pending",
+          "sim": 0.4393
+        }
+      ],
+      "pass": false,
+      "latencyMs": 3.899
+    },
+    {
+      "id": "56",
+      "message": "Lahore ka bill btao",
+      "expectedIntent": "bill",
+      "predictedIntent": "bill",
+      "topScore": 0.7136,
+      "top3": [
+        {
+          "intent": "bill",
+          "sim": 0.7136
+        },
+        {
+          "intent": "unknown",
+          "sim": 0.6294
+        },
+        {
+          "intent": "expense",
+          "sim": 0.5361
+        }
+      ],
+      "pass": true,
+      "latencyMs": 3.529
+    },
+    {
+      "id": "57",
+      "message": "What is the petrol price?",
+      "expectedIntent": "petrol",
+      "predictedIntent": "petrol",
+      "topScore": 0.5803,
+      "top3": [
+        {
+          "intent": "petrol",
+          "sim": 0.5803
+        },
+        {
+          "intent": "petrol-updated",
+          "sim": 0.5757
+        },
+        {
+          "intent": "rate",
+          "sim": 0.3754
+        }
+      ],
+      "pass": true,
+      "latencyMs": 3.104
+    },
+    {
+      "id": "58",
+      "message": "How many trips are there?",
+      "expectedIntent": "trip-count",
+      "predictedIntent": "trip-search",
+      "topScore": 0.4199,
+      "top3": [
+        {
+          "intent": "trip-search",
+          "sim": 0.4199
+        },
+        {
+          "intent": "add-trip",
+          "sim": 0.3998
+        },
+        {
+          "intent": "edit-trip",
+          "sim": 0.3802
+        }
+      ],
+      "pass": false,
+      "latencyMs": 5.534
+    }
+  ]
+}

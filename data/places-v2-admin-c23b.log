@@ -1,0 +1,14 @@
+16108433 exists — skip
+16108434 exists — skip
+16117504 exists — skip
+16117505 exists — skip
+16117507 SAVED 1 relations
+16117646 exists — skip
+  admin-23-16117647: attempt 1 failed (curl 0, '# 502 Gateway Timeout\n\nThis Overpass API server is currently'); backoff 30s
+  admin-23-16117647: attempt 2 failed (curl 0, '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC'); backoff 60s
+  admin-23-16117647: attempt 3 failed (curl 0, '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC'); backoff 120s
+  admin-23-16117647: attempt 4 failed (curl 0, '# 502 Gateway Timeout\n\nThis Overpass API server is currently'); backoff 240s
+  admin-23-16117647: GIVING UP after 4 attempts — skipped, not invented
+16117647 FAILED — will stay missing (tehsil/district null for its places)
+16117648 SAVED 1 relations
+chunk-23 one-off done

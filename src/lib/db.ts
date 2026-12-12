@@ -22,10 +22,14 @@
  *  use, with "as of <date>"), and TripRow gains optional tollPlazas /
  *  tollIncluded / extraCost. Old trips keep their stored v1 numbers: trips
  *  are snapshots by design and are never recomputed.
+ *  v5 adds tripAttachments (local-only trip photos); v6 adds
+ *  tripPhotoSync (synced base64 copy of a trip photo); v7 adds
+ *  taughtAnswers (teach-mode question → answer pairs). Each starts
+ *  empty; older rows are left byte-identical by the migration.
  */
 import Dexie, { type Table } from "dexie";
 
-export const SCHEMA_VERSION = 4;
+export const SCHEMA_VERSION = 7;
 export const APP_VERSION = "1.0.1";
 
 export interface SettingsRow {
@@ -46,6 +50,42 @@ export interface SettingsRow {
    *  before v2 (and the v3 migration fixture) simply lack these keys. */
   avgKmpl?: number | null;
   avgKmplSetOn?: string | null; // YYYY-MM-DD
+  /** Fix round 2026-11-23: where the petrol price came from when it was
+   *  auto-fetched ("oilprices.pk" | "autoones.com"), else null = typed by
+   *  the owner. Optional: older rows simply lack the key. */
+  petrolPriceSource?: string | null;
+  /** Follow-up round 2026-11-23: the day the car was given to the driver
+   *  (YYYY-MM-DD). His month/week run from this day, not the calendar.
+   *  Optional: older rows lack the key and fall back to the default. */
+  carGivenOn?: string | null;
+  /** Odometer round 2026-11-24: meter readings, for the all-time
+   *  km / deal / rate card in Summary. odoGivenKm = reading on the day
+   *  the car was given; odoLatestKm = latest reading seen, with the date
+   *  it was noted. Optional: older rows lack the keys. */
+  odoGivenKm?: number | null;
+  odoLatestKm?: number | null;
+  odoLatestSetOn?: string | null; // YYYY-MM-DD
+  /** Sync-fix round 2026-11-24: when this row was last written, so the
+   *  other device can tell a real edit from a stale copy. Optional:
+   *  older rows lack the key and fall back to the upload time. */
+  updatedAt?: string | null;
+  /** Self-drive mode (2026-12-03): "driver" = the car is with a driver
+   *  (the old model — a settlement splits the saving with the driver);
+   *  "self" = the owner drives it himself (a settlement is saved as
+   *  driver "Khud" at 0%, so the whole saving stays with the owner).
+   *  Missing = "driver" (every row written before this field existed).
+   *  selfModeSince = the day he took the car back (YYYY-MM-DD); the
+   *  helper uses it to tell driver-era pending trips (still owed) from
+   *  self-era ones (all owner's). Cleared when switching back to
+   *  "driver". Optional: no schema bump needed. */
+  drivingMode?: "driver" | "self";
+  selfModeSince?: string | null;
+  /** Maps-style picker (2026-12-12): most recently picked place ids
+   *  (newest first, capped at 10) and starred favourite place ids.
+   *  Kept in the synced settings row so they follow the owner across
+   *  devices; optional, no schema bump. */
+  recentPlaceIds?: string[];
+  favouritePlaceIds?: string[];
 }
 
 export interface CarRow {
@@ -56,6 +96,9 @@ export interface CarRow {
   petrolPriceSetOn: string | null;
   ratePerKm: number | null;
   createdAt: string;
+  /** Sync-fix round 2026-11-24: set on every edit, so the other device
+   *  can tell a real edit from a stale copy. */
+  updatedAt?: string;
   /** Rate history: { effectiveFrom: YYYY-MM-DD, ratePerKm, avgKmpl, petrolPricePerLitre } */
   rateHistory: Array<{ effectiveFrom: string; ratePerKm: number | null; avgKmpl: number | null; petrolPricePerLitre: number | null }>;
 }
@@ -96,9 +139,20 @@ export interface TripRow {
   tollPlazas?: Array<{ name: string; fare: number | null }>;
   tollIncluded?: boolean;
   extraCost?: number;
+  /** Manual booking (2026-12-12): the agreed total when the deal closed
+   *  at a price other than the estimate. When present, totalQuote IS
+   *  this amount and customerRent/estimatedSaving are already adjusted
+   *  to it — settlement/summary income needs no special case. Optional,
+   *  not indexed: no Dexie schema bump. Syncs as part of the trip row
+   *  (cleanRow JSON round-trip keeps it). */
+  manualAmount?: number;
+  /** Odometer round 2026-11-24: per-trip rate is derived (totalQuote /
+   *  totalKm) and shown on the trip row — no stored field needed. Photos
+   *  attached to a trip live in the separate tripAttachments table
+   *  (local only, never synced), not on this row. */
 }
 
-export type ExpenseCategory = "maintenance" | "repair" | "oil" | "tyre" | "insurance" | "other";
+export type ExpenseCategory = "maintenance" | "repair" | "oil" | "petrol" | "tyre" | "insurance" | "food" | "other";
 
 export interface ExpenseRow {
   id: string;
@@ -110,6 +164,15 @@ export interface ExpenseRow {
   allowable: boolean; // counts in settlements when true
   note: string;
   createdAt: string;
+  /** Sync-fix round 2026-11-24: set on every edit (and on the Summary
+   *  tick), so the other device can tell a real edit from a stale copy.
+   *  Optional: older rows lack the key and fall back to createdAt. */
+  updatedAt?: string;
+  /** Summary tab (2026-11-23): unticked = NOT counted in "Your saving so
+   *  far". Missing = counted (rows written before this field existed).
+   *  Different from `allowable` (counts in settlements) — the two flags
+   *  are independent. Optional: no Dexie schema bump needed. */
+  countInSummary?: boolean;
 }
 
 export interface SettlementRow {
@@ -131,8 +194,19 @@ export interface SettlementRow {
   tripIds: string[];
   expenseIds: string[];
   /** Snapshot inputs, so reopening shows exactly what was saved. */
-  snapshot: { income: number; tripFuel: number; tripToll: number; carExpensesAllowable: number; driverPct: number };
+  snapshot: { income: number; tripFuel: number; tripToll: number; carExpensesAllowable: number; driverPct: number; totalDeal?: number | null; fuelExpense?: number | null; otherExpense?: number | null; savingTyped?: boolean; saving?: number };
   sourceChangedSinceSaved: boolean;
+  /** Manual settlement (2026-11-11): the owner types the deal / saving
+   *  himself. totalDeal = typed total (null = not given); savingTyped =
+   *  the saving was typed directly, not computed from total − expenses.
+   *  Legacy (trip-derived) rows lack both fields; the UI renders those
+   *  from income/net instead. Optional fields need no schema bump. */
+  totalDeal?: number | null;
+  savingTyped?: boolean;
+  /** Sync-fix round 2026-11-24: set on every edit, so the other device
+   *  can tell a real edit from a stale copy. Optional: older rows lack
+   *  the key and fall back to createdAt. */
+  updatedAt?: string;
 }
 
 export interface SettlementEditRow {
@@ -204,7 +278,7 @@ export interface TollPlazaRow {
  *  from the plaza list and shows "fare not verified" when any fare is null. */
 export interface RouteTollRow {
   routeId: string; // key, e.g. "chichawatni--lahore"
-  plazas: Array<{ plazaId: string; name: string; fareOut: number | null; fareBack: number | null; verified: boolean }>;
+  plazas: Array<{ plazaId: string; name: string; fareOut: number | null; fareBack: number | null; verified: boolean; estimated?: boolean }>;
   tollTotalOut: number;
   tollTotalBack: number;
   asOf: string; // YYYY-MM-DD
@@ -216,6 +290,47 @@ export interface PlaceUsageRow {
   placeId: string; // key
   count: number;
   lastUsed: string; // ISO
+}
+
+/** v5 (2026-11-24): photos attached to a trip (deal proof, meter photo).
+ *  Stored as a Blob in its own table, LOCAL ONLY — never synced (a photo
+ *  would blow the 1 MB Firestore doc limit). The row survives app updates
+ *  and is deleted with its trip (the UI deletes both together). */
+export interface TripAttachmentRow {
+  id: string;
+  tripId: string;
+  name: string; // file name, or "Photo"
+  addedAt: string; // ISO
+  data: Blob;
+}
+
+/** v6 (2026-11-25): the SYNCED copy of a trip photo. The local Blob stays
+ *  in tripAttachments (never synced); this row carries the same photo as a
+ *  base64 data URL so it fits in a Firestore document (1 MB limit) and
+ *  syncs to the owner's other devices. Same id as the tripAttachments row
+ *  it mirrors, so the two tables never double-count a photo. */
+export interface TripPhotoSyncRow {
+  id: string;
+  tripId: string;
+  name: string;
+  addedAt: string; // ISO
+  dataUrl: string; // data:image/jpeg;base64,...
+  updatedAt: string; // ISO — the sync stamp (rowStamp)
+}
+
+/** v7 (2026-11-27): teach mode — answers the user taught the helper
+ *  ("Ye sawal samajh nahi aaya — iska jawab kya hona chahiye?").
+ *  `question` is stored NORMALISED (see normalizeMessage in
+ *  assistant.ts), so "Train kr skta ho khud ko?" and "train kar sakta
+ *  ho khud ko" are the same key. Plain JSON, so it syncs and backs up
+ *  like any other table. One row per question: re-teaching the same
+ *  question updates the answer instead of adding a duplicate. */
+export interface TaughtAnswerRow {
+  id: string;
+  question: string; // normalised question
+  answer: string; // the user's taught answer, verbatim
+  createdAt: string; // ISO
+  updatedAt: string; // ISO — the sync stamp (rowStamp)
 }
 
 export interface MetaRow {
@@ -238,6 +353,9 @@ export class CarDB extends Dexie {
   tollPlazas!: Table<TollPlazaRow, string>;
   routeTolls!: Table<RouteTollRow, string>;
   placeUsage!: Table<PlaceUsageRow, string>;
+  tripAttachments!: Table<TripAttachmentRow, string>;
+  tripPhotoSync!: Table<TripPhotoSyncRow, string>;
+  taughtAnswers!: Table<TaughtAnswerRow, string>;
 
   constructor(name = "car-calculator") {
     super(name);
@@ -311,6 +429,78 @@ export class CarDB extends Dexie {
       // No-op by design: Dexie creates the new (empty) tables from the
       // stores() definition above. No v3 row is read, written, or deleted.
     });
+    // v5 (2026-11-24): NEW table only — tripAttachments (local-only trip
+    // photos). Every v4 table keeps its exact v4 schema; the upgrade
+    // touches NO v4 row.
+    this.version(5).stores({
+      settings: "id",
+      cars: "id, name",
+      trips: "id, date, carId, [date+carId]",
+      expenses: "id, date, carId, [date+carId]",
+      settlements: "id, startDate, endDate, carId, createdAt",
+      settlementEdits: "id, settlementId",
+      routeOverrides: "routeId",
+      placesCustom: "id, name",
+      meta: "id",
+      drivers: "id, name",
+      placeAliases: "id, placeId",
+      tollPlazas: "id, name",
+      routeTolls: "routeId",
+      placeUsage: "placeId",
+      tripAttachments: "id, tripId",
+    }).upgrade(async () => {
+      // No-op by design: Dexie creates the new (empty) table. No v4 row
+      // is read, written, or deleted.
+    });
+    // v6 (2026-11-25): NEW table only — tripPhotoSync (synced base64 copy
+    // of a trip photo; the Blob stays local in tripAttachments). Every v5
+    // table keeps its exact v5 schema; the upgrade touches NO v5 row.
+    this.version(6).stores({
+      settings: "id",
+      cars: "id, name",
+      trips: "id, date, carId, [date+carId]",
+      expenses: "id, date, carId, [date+carId]",
+      settlements: "id, startDate, endDate, carId, createdAt",
+      settlementEdits: "id, settlementId",
+      routeOverrides: "routeId",
+      placesCustom: "id, name",
+      meta: "id",
+      drivers: "id, name",
+      placeAliases: "id, placeId",
+      tollPlazas: "id, name",
+      routeTolls: "routeId",
+      placeUsage: "placeId",
+      tripAttachments: "id, tripId",
+      tripPhotoSync: "id, tripId",
+    }).upgrade(async () => {
+      // No-op by design: Dexie creates the new (empty) table. No v5 row
+      // is read, written, or deleted.
+    });
+    // v7 (2026-11-27): NEW table only — taughtAnswers (teach mode:
+    // question → answer pairs the user taught the helper). Every v6
+    // table keeps its exact v6 schema; the upgrade touches NO v6 row.
+    this.version(7).stores({
+      settings: "id",
+      cars: "id, name",
+      trips: "id, date, carId, [date+carId]",
+      expenses: "id, date, carId, [date+carId]",
+      settlements: "id, startDate, endDate, carId, createdAt",
+      settlementEdits: "id, settlementId",
+      routeOverrides: "routeId",
+      placesCustom: "id, name",
+      meta: "id",
+      drivers: "id, name",
+      placeAliases: "id, placeId",
+      tollPlazas: "id, name",
+      routeTolls: "routeId",
+      placeUsage: "placeId",
+      tripAttachments: "id, tripId",
+      tripPhotoSync: "id, tripId",
+      taughtAnswers: "id, question",
+    }).upgrade(async () => {
+      // No-op by design: Dexie creates the new (empty) table. No v6 row
+      // is read, written, or deleted.
+    });
   }
 }
 
@@ -333,6 +523,10 @@ export async function getSettings(): Promise<SettingsRow> {
     driverPct: null, defaultCarId: null, lastBackupAt: null, persistenceGranted: null,
     ratePerKm: null, ratePerKmSetOn: null,
     avgKmpl: null, avgKmplSetOn: null,
+    carGivenOn: "2026-10-24",
+    odoGivenKm: null, odoLatestKm: null, odoLatestSetOn: null,
+    updatedAt: null,
+    drivingMode: "driver", selfModeSince: null,
   };
   await db.settings.put(fresh);
   return fresh;

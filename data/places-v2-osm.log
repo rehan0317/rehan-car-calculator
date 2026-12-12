@@ -1,0 +1,35 @@
+chichawatni: resume file exists (298 elements) — skip
+sahiwal: resume file exists (292 elements) — skip
+okara: resume file exists (568 elements) — skip
+pakpattan: resume file exists (410 elements) — skip
+arifwala: resume file exists (274 elements) — skip
+harappa: resume file exists (33 elements) — skip
+khanewal: resume file exists (217 elements) — skip
+mian-channu: resume file exists (106 elements) — skip
+vehari: resume file exists (12 elements) — skip
+burewala: resume file exists (52 elements) — skip
+toba-tek-singh: resume file exists (99 elements) — skip
+faisalabad: resume file exists (248 elements) — skip
+jhang: resume file exists (60 elements) — skip
+depalpur: querying radius 25000m ...
+depalpur: SAVED 214 elements
+renala-khurd: querying radius 20000m ...
+renala-khurd: SAVED 110 elements
+lahore: querying radius 25000m ...
+lahore: SAVED 534 elements
+islamabad: querying radius 25000m ...
+islamabad: SAVED 365 elements
+multan: querying radius 25000m ...
+multan: SAVED 240 elements
+rawalpindi: querying radius 20000m ...
+rawalpindi: SAVED 301 elements
+sargodha: querying radius 20000m ...
+sargodha: SAVED 112 elements
+sheikhupura: querying radius 20000m ...
+sheikhupura: SAVED 236 elements
+gujranwala: querying radius 20000m ...
+  gujranwala: attempt 1 failed (curl 0, '# 502 Gateway Timeout\n\nThis Overpass API server is currently'); backoff 30s
+  gujranwala: attempt 2 failed (curl 0, '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC'); backoff 60s
+  gujranwala: attempt 3 failed (curl 28, ''); backoff 120s
+gujranwala: SAVED 287 elements
+OSM stage done

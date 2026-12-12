@@ -1,0 +1,1360 @@
+{
+  "generated": "2026-11-27",
+  "evalSet": {
+    "entries": 58,
+    "romanUrdu": 56,
+    "hard": 8
+  },
+  "candidates": {
+    "keyword-baseline": {
+      "overall": {
+        "n": 58,
+        "correct": 55,
+        "acc": 0.9483
+      },
+      "romanUrdu": {
+        "n": 56,
+        "correct": 53,
+        "acc": 0.9464
+      },
+      "hard": {
+        "n": 8,
+        "correct": 5,
+        "acc": 0.625
+      },
+      "english": {
+        "n": 2,
+        "correct": 2,
+        "acc": 1
+      },
+      "avgLatencyMs": 12.536
+    },
+    "nlpjs": {
+      "overall": {
+        "n": 58,
+        "correct": 48,
+        "acc": 0.8276
+      },
+      "romanUrdu": {
+        "n": 56,
+        "correct": 47,
+        "acc": 0.8393
+      },
+      "hard": {
+        "n": 8,
+        "correct": 4,
+        "acc": 0.5
+      },
+      "english": {
+        "n": 2,
+        "correct": 1,
+        "acc": 0.5
+      },
+      "avgLatencyMs": 3.215,
+      "trainMs": 704
+    },
+    "minilm-l6-v2-q8": {
+      "overall": {
+        "n": 58,
+        "correct": 42,
+        "acc": 0.7241
+      },
+      "romanUrdu": {
+        "n": 56,
+        "correct": 41,
+        "acc": 0.7321
+      },
+      "hard": {
+        "n": 8,
+        "correct": 3,
+        "acc": 0.375
+      },
+      "english": {
+        "n": 2,
+        "correct": 1,
+        "acc": 0.5
+      },
+      "avgLatencyMs": 8.593,
+      "loadMs": 18969,
+      "centroidMs": 3395
+    }
+  },
+  "perMessage": [
+    {
+      "id": "01",
+      "message": "saving summary batao",
+      "expectedIntent": "summary",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "summary",
+        "raw": "summary",
+        "score": 0.9827
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "unknown",
+        "topScore": 0.4899
+      }
+    },
+    {
+      "id": "02",
+      "message": "is month ki saving kitni",
+      "expectedIntent": "summary-month",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "summary-month",
+        "raw": "summary-month",
+        "score": 1
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "summary-month",
+        "topScore": 0.6304
+      }
+    },
+    {
+      "id": "03",
+      "message": "is week ki saving kitni",
+      "expectedIntent": "summary-week",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "summary-week",
+        "raw": "summary-week",
+        "score": 1
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "summary-week",
+        "topScore": 0.5428
+      }
+    },
+    {
+      "id": "04",
+      "message": "Sumry btao",
+      "expectedIntent": "summary",
+      "hard": true,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": false,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": false,
+        "predicted": "unknown",
+        "raw": "None",
+        "score": 1
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "unknown",
+        "topScore": 0.4523
+      }
+    },
+    {
+      "id": "05",
+      "message": "driver ko kitna dena hai",
+      "expectedIntent": "driver",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "driver",
+        "raw": "driver",
+        "score": 0.9274
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "driver",
+        "topScore": 0.9091
+      }
+    },
+    {
+      "id": "06",
+      "message": "driver ko kitna dena baaki hai",
+      "expectedIntent": "driver-owed",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "driver-owed",
+        "raw": "driver-owed",
+        "score": 1
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "driver-owed",
+        "topScore": 0.9269
+      }
+    },
+    {
+      "id": "07",
+      "message": "hamza ka hisab kitna bacha",
+      "expectedIntent": "driver-owed",
+      "hard": true,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": false,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": false,
+        "predicted": "unknown",
+        "raw": "None",
+        "score": 1
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "summary",
+        "topScore": 0.737
+      }
+    },
+    {
+      "id": "08",
+      "message": "pending trips kitni hain",
+      "expectedIntent": "pending",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "pending",
+        "raw": "pending",
+        "score": 0.7735
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "pending",
+        "topScore": 0.7753
+      }
+    },
+    {
+      "id": "09",
+      "message": "rate kitna laga",
+      "expectedIntent": "rate",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "rate",
+        "raw": "rate",
+        "score": 0.9609
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "rate",
+        "topScore": 0.723
+      }
+    },
+    {
+      "id": "10",
+      "message": "petrol price kya hai",
+      "expectedIntent": "petrol",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "petrol",
+        "raw": "petrol",
+        "score": 0.9264
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "petrol",
+        "topScore": 0.8067
+      }
+    },
+    {
+      "id": "11",
+      "message": "petrol kab update hua",
+      "expectedIntent": "petrol-updated",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "petrol-updated",
+        "raw": "petrol-updated",
+        "score": 0.9738
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "petrol-updated",
+        "topScore": 0.8226
+      }
+    },
+    {
+      "id": "12",
+      "message": "Lahore ka bill kitna",
+      "expectedIntent": "bill",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "bill",
+        "raw": "bill",
+        "score": 0.9992
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "bill",
+        "topScore": 0.7519
+      }
+    },
+    {
+      "id": "13",
+      "message": "Lahor ka bill kitna",
+      "expectedIntent": "bill",
+      "hard": true,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "bill",
+        "raw": "bill",
+        "score": 0.9992
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "bill",
+        "topScore": 0.7789
+      }
+    },
+    {
+      "id": "14",
+      "message": "rate 45 pe Multan ka bill bnao",
+      "expectedIntent": "bill",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "bill",
+        "raw": "bill",
+        "score": 0.9235
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "bill",
+        "topScore": 0.7096
+      }
+    },
+    {
+      "id": "15",
+      "message": "43 k hisab sa Lahore ka bill bnao",
+      "expectedIntent": "bill",
+      "hard": true,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "bill",
+        "raw": "bill",
+        "score": 0.9508
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "bill",
+        "topScore": 0.6596
+      }
+    },
+    {
+      "id": "16",
+      "message": "Jhang ka bill kitna",
+      "expectedIntent": "bill",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "bill",
+        "raw": "bill",
+        "score": 0.988
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "bill",
+        "topScore": 0.7995
+      }
+    },
+    {
+      "id": "17",
+      "message": "Faisalabad ka bill rate 43",
+      "expectedIntent": "bill",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "bill",
+        "raw": "bill",
+        "score": 0.9497
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "bill",
+        "topScore": 0.5651
+      }
+    },
+    {
+      "id": "18",
+      "message": "Islamabad ka bill kitna",
+      "expectedIntent": "bill",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "bill",
+        "raw": "bill",
+        "score": 0.9992
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "bill",
+        "topScore": 0.7276
+      }
+    },
+    {
+      "id": "19",
+      "message": "Lahore ka bill nahi kitna",
+      "expectedIntent": "unknown",
+      "hard": true,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": false,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": false,
+        "predicted": "bill",
+        "raw": "bill",
+        "score": 0.9994
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "bill",
+        "topScore": 0.7528
+      }
+    },
+    {
+      "id": "20",
+      "message": "kitni trips hain",
+      "expectedIntent": "trip-count",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "trip-count",
+        "raw": "trip-count",
+        "score": 0.9229
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "pending",
+        "topScore": 0.766
+      }
+    },
+    {
+      "id": "21",
+      "message": "Lahore ki trip",
+      "expectedIntent": "trip-search",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "trip-search",
+        "raw": "trip-search",
+        "score": 0.9373
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "trip-search",
+        "topScore": 0.6224
+      }
+    },
+    {
+      "id": "22",
+      "message": "Lahore",
+      "expectedIntent": "trip-search",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": false,
+        "predicted": "unknown",
+        "raw": "None",
+        "score": 1
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "trip-search",
+        "topScore": 0.3757
+      }
+    },
+    {
+      "id": "23",
+      "message": "Okara ki trip",
+      "expectedIntent": "trip-search",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "trip-search",
+        "raw": "trip-search",
+        "score": 0.9993
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "trip-search",
+        "topScore": 0.7518
+      }
+    },
+    {
+      "id": "24",
+      "message": "aakhri trip batao",
+      "expectedIntent": "latest-trip",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "latest-trip",
+        "raw": "latest-trip",
+        "score": 0.7432
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "latest-trip",
+        "topScore": 0.7206
+      }
+    },
+    {
+      "id": "25",
+      "message": "sab se lambi trip konsi hai",
+      "expectedIntent": "longest-trip",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "longest-trip",
+        "raw": "longest-trip",
+        "score": 0.9598
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "longest-trip",
+        "topScore": 0.8982
+      }
+    },
+    {
+      "id": "26",
+      "message": "sab se chhoti trip konsi",
+      "expectedIntent": "shortest-trip",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "shortest-trip",
+        "raw": "shortest-trip",
+        "score": 0.9975
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "shortest-trip",
+        "topScore": 0.9095
+      }
+    },
+    {
+      "id": "27",
+      "message": "Lahore trip ka fuel kitna laga",
+      "expectedIntent": "fuel",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "fuel",
+        "raw": "fuel",
+        "score": 1
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "fuel",
+        "topScore": 0.8031
+      }
+    },
+    {
+      "id": "28",
+      "message": "Lahore ka toll kitna",
+      "expectedIntent": "toll",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "toll",
+        "raw": "toll",
+        "score": 0.998
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "toll",
+        "topScore": 0.851
+      }
+    },
+    {
+      "id": "29",
+      "message": "total kharcha kitna hai",
+      "expectedIntent": "expense",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "expense",
+        "raw": "expense",
+        "score": 1
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "expense",
+        "topScore": 0.7808
+      }
+    },
+    {
+      "id": "30",
+      "message": "oil par kitna kharcha",
+      "expectedIntent": "expense",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "expense",
+        "raw": "expense",
+        "score": 0.6755
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "expense",
+        "topScore": 0.671
+      }
+    },
+    {
+      "id": "31",
+      "message": "sab se bara kharcha konsa hai",
+      "expectedIntent": "expense",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": false,
+        "predicted": "longest-trip",
+        "raw": "longest-trip",
+        "score": 0.8219
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "shortest-trip",
+        "topScore": 0.7629
+      }
+    },
+    {
+      "id": "32",
+      "message": "total deal kitni hui",
+      "expectedIntent": "deal",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "deal",
+        "raw": "deal",
+        "score": 0.9899
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "deal",
+        "topScore": 0.8538
+      }
+    },
+    {
+      "id": "33",
+      "message": "Hamza ki settlement batao",
+      "expectedIntent": "deal",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": false,
+        "predicted": "driver",
+        "raw": "driver",
+        "score": 0.713
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "unknown",
+        "topScore": 0.604
+      }
+    },
+    {
+      "id": "34",
+      "message": "mera hissa kitna bacha",
+      "expectedIntent": "owner",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "owner",
+        "raw": "owner",
+        "score": 0.8802
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "owner",
+        "topScore": 0.855
+      }
+    },
+    {
+      "id": "35",
+      "message": "average kitna hai",
+      "expectedIntent": "average",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "average",
+        "raw": "average",
+        "score": 0.9984
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "average",
+        "topScore": 0.7924
+      }
+    },
+    {
+      "id": "36",
+      "message": "gari kab mili thi",
+      "expectedIntent": "car-given",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "car-given",
+        "raw": "car-given",
+        "score": 1
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "car-given",
+        "topScore": 0.8193
+      }
+    },
+    {
+      "id": "37",
+      "message": "mera account sync ho raha hai",
+      "expectedIntent": "sync",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "sync",
+        "raw": "sync",
+        "score": 0.9905
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "sync",
+        "topScore": 0.8378
+      }
+    },
+    {
+      "id": "38",
+      "message": "backup kab liya tha",
+      "expectedIntent": "backup",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "backup",
+        "raw": "backup",
+        "score": 0.9983
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "backup",
+        "topScore": 0.8888
+      }
+    },
+    {
+      "id": "39",
+      "message": "salam",
+      "expectedIntent": "greeting",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "greeting",
+        "raw": "greeting",
+        "score": 1
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "greeting",
+        "topScore": 0.6417
+      }
+    },
+    {
+      "id": "40",
+      "message": "kasa ho",
+      "expectedIntent": "smalltalk",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "smalltalk",
+        "raw": "smalltalk",
+        "score": 1
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "expense",
+        "topScore": 0.6734
+      }
+    },
+    {
+      "id": "41",
+      "message": "shukriya",
+      "expectedIntent": "smalltalk",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "smalltalk",
+        "raw": "smalltalk",
+        "score": 1
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "smalltalk",
+        "topScore": 0.6011
+      }
+    },
+    {
+      "id": "42",
+      "message": "tum kaun ho",
+      "expectedIntent": "smalltalk",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "smalltalk",
+        "raw": "smalltalk",
+        "score": 0.9172
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "capabilities",
+        "topScore": 0.8156
+      }
+    },
+    {
+      "id": "43",
+      "message": "tum kya kar sakte ho",
+      "expectedIntent": "capabilities",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "capabilities",
+        "raw": "capabilities",
+        "score": 1
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "capabilities",
+        "topScore": 0.9069
+      }
+    },
+    {
+      "id": "44",
+      "message": "trip add karo Chichawatni se Jhang 100 km rate 43",
+      "expectedIntent": "add-trip",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "addTrip"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "add-trip",
+        "raw": "add-trip",
+        "score": 0.8477
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "add-trip",
+        "topScore": 0.8639
+      }
+    },
+    {
+      "id": "45",
+      "message": "expense 500 oil",
+      "expectedIntent": "add-expense",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "addExpense"
+      },
+      "nlpjs": {
+        "pass": false,
+        "predicted": "delete-expense",
+        "raw": "delete-expense",
+        "score": 0.6225
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "delete-expense",
+        "topScore": 0.4815
+      }
+    },
+    {
+      "id": "46",
+      "message": "Lahore wali trip edit karo rate 45",
+      "expectedIntent": "edit-trip",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "editTrip"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "edit-trip",
+        "raw": "edit-trip",
+        "score": 0.9861
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "edit-trip",
+        "topScore": 0.8302
+      }
+    },
+    {
+      "id": "47",
+      "message": "Lahore wali trip hatao",
+      "expectedIntent": "delete-trip",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "deleteTrip"
+      },
+      "nlpjs": {
+        "pass": false,
+        "predicted": "unknown",
+        "raw": "None",
+        "score": 1
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "trip-search",
+        "topScore": 0.7165
+      }
+    },
+    {
+      "id": "48",
+      "message": "kharcha 2000 delete karo",
+      "expectedIntent": "delete-expense",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "deleteExpense"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "delete-expense",
+        "raw": "delete-expense",
+        "score": 0.9434
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "delete-expense",
+        "topScore": 0.7263
+      }
+    },
+    {
+      "id": "49",
+      "message": "Train kr skta ho khud ko?",
+      "expectedIntent": "unknown",
+      "hard": true,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": false,
+        "predicted": "smalltalk",
+        "raw": "smalltalk",
+        "score": 0.7874
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "expense",
+        "topScore": 0.6358
+      }
+    },
+    {
+      "id": "50",
+      "message": "Kea?",
+      "expectedIntent": "unknown",
+      "hard": true,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "unknown",
+        "raw": "None",
+        "score": 1
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "driver",
+        "topScore": 0.4769
+      }
+    },
+    {
+      "id": "51",
+      "message": "kuch ajeeb sawal xyz",
+      "expectedIntent": "unknown",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "unknown",
+        "raw": "None",
+        "score": 1
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "expense",
+        "topScore": 0.4139
+      }
+    },
+    {
+      "id": "52",
+      "message": "total km kitne hain",
+      "expectedIntent": "km",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "km",
+        "raw": "km",
+        "score": 0.7873
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "km",
+        "topScore": 0.7675
+      }
+    },
+    {
+      "id": "53",
+      "message": "fuel kitna?",
+      "expectedIntent": "fuel",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "fuel",
+        "raw": "fuel",
+        "score": 0.9781
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "fuel",
+        "topScore": 0.7819
+      }
+    },
+    {
+      "id": "54",
+      "message": "toll kitna?",
+      "expectedIntent": "toll",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "toll",
+        "raw": "toll",
+        "score": 0.9997
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "toll",
+        "topScore": 0.7902
+      }
+    },
+    {
+      "id": "55",
+      "message": "saving kitni?",
+      "expectedIntent": "summary",
+      "hard": false,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "summary",
+        "raw": "summary",
+        "score": 0.9992
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "trip-count",
+        "topScore": 0.5016
+      }
+    },
+    {
+      "id": "56",
+      "message": "Lahore ka bill btao",
+      "expectedIntent": "bill",
+      "hard": true,
+      "romanUrdu": true,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "bill",
+        "raw": "bill",
+        "score": 0.9861
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "bill",
+        "topScore": 0.7136
+      }
+    },
+    {
+      "id": "57",
+      "message": "What is the petrol price?",
+      "expectedIntent": "petrol",
+      "hard": false,
+      "romanUrdu": false,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": true,
+        "predicted": "petrol",
+        "raw": "petrol",
+        "score": 0.5874
+      },
+      "minilm": {
+        "pass": true,
+        "predicted": "petrol",
+        "topScore": 0.5803
+      }
+    },
+    {
+      "id": "58",
+      "message": "How many trips are there?",
+      "expectedIntent": "trip-count",
+      "hard": false,
+      "romanUrdu": false,
+      "baseline": {
+        "pass": true,
+        "action": "answer"
+      },
+      "nlpjs": {
+        "pass": false,
+        "predicted": "unknown",
+        "raw": "None",
+        "score": 1
+      },
+      "minilm": {
+        "pass": false,
+        "predicted": "trip-search",
+        "topScore": 0.4199
+      }
+    }
+  ]
+}

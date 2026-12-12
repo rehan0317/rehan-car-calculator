@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { gotoClean, pickTo, setRates, openTollSheet, expectNoHorizontalScroll, expectResultCardVisible } from "./helpers";
+import { gotoClean, pickTo, setRates, openTollSheet, expectNoHorizontalScroll, expectMiniBillVisible } from "./helpers";
 
 /** Screenshot QA: EVERY screen at both required sizes (360x640, 320x568).
  *  Saved under docs/screenshots-v2/<WxH>/ — inspect each one by eye for
@@ -20,18 +20,29 @@ test("quote screen (Sahiwal, rates set, result card + toll row)", async ({ page 
   await pickTo(page, "Sahiwal");
   await setRates(page);
   await expect(page.getByTestId("quote-result")).toContainText("94.46 km");
-  await expectResultCardVisible(page);
+  await expectMiniBillVisible(page);
   await expectNoHorizontalScroll(page);
   await shot(page, "01-quote");
 });
 
-test("toll breakdown sheet OPEN (Lahore, 5 unverified plazas)", async ({ page }) => {
+test("toll breakdown sheet OPEN (Lahore, 5 estimated plazas)", async ({ page }) => {
   await pickTo(page, "Lahore");
   await setRates(page);
   await openTollSheet(page);
-  await expect(page.getByTestId("toll-sheet")).toContainText("Fare not verified - enter");
+  await expect(page.getByTestId("toll-sheet")).toContainText("Estimate");
   await expectNoHorizontalScroll(page);
   await shot(page, "02-toll-sheet");
+});
+
+test("quote screen collapsed (route section minimized, manual km)", async ({ page }) => {
+  await pickTo(page, "Lahore");
+  await setRates(page);
+  await expect(page.getByTestId("quote-result")).toContainText("482 km");
+  await page.getByTestId("route-section-toggle").click();
+  await expect(page.getByTestId("from-input")).toBeHidden();
+  await expect(page.getByTestId("quote-result")).toBeVisible();
+  await expectNoHorizontalScroll(page);
+  await shot(page, "08-quote-collapsed");
 });
 
 test("trips screen (one saved trip)", async ({ page }) => {
@@ -48,7 +59,7 @@ test("trips screen (one saved trip)", async ({ page }) => {
 test("expenses screen (one expense)", async ({ page }) => {
   await page.getByRole("button", { name: "Expenses", exact: true }).click();
   await page.getByTestId("expense-amount").fill("4500");
-  await page.locator("select").selectOption("oil");
+  await page.getByTestId("expense-category-oil").click();
   await page.getByRole("button", { name: "Save expense" }).click();
   await expect(page.getByText("Expense saved.")).toBeVisible();
   await expectNoHorizontalScroll(page);
@@ -93,6 +104,19 @@ test("settlement screen (vector result + history open)", async ({ page }) => {
   await expect(page.locator("main")).toContainText("Vector Driver");
   await expectNoHorizontalScroll(page);
   await shot(page, "05-settlement", true);
+});
+
+test("picker with similar names ('22': nearby Sahiwal vs far Sheikhupura rows)", async ({ page }) => {
+  await page.getByTestId("to-input").click();
+  await page.getByTestId("to-input").fill("22");
+  const picker = page.locator(".picker");
+  // Audit 2026-12-12: numeric proximity ranking puts Chak 22/11L
+  // (Sahiwal) first; far چک 22 (Sheikhupura) stays distinguishable.
+  await expect(picker).toContainText("Chak 22/11L");
+  await expect(picker).toContainText("· Sahiwal ·");
+  await expect(picker).toContainText("· Sheikhupura ·");
+  await expectNoHorizontalScroll(page);
+  await shot(page, "07-picker-22");
 });
 
 test("more screen (saved routes + backup/restore + about, full page)", async ({ page }) => {

@@ -1,0 +1,33 @@
+admin core: list resume exists (66 relations)
+admin core: 66 relations listed
+admin north: list resume exists (218 relations)
+admin north: 218 relations listed
+admin multan: list resume exists (25 relations)
+admin multan: 25 relations listed
+admin: 270 unique admin relations
+admin geom chunk 0: resume exists (8 relations) — skip
+admin geom chunk 1: resume exists (8 relations) — skip
+admin geom chunk 2: resume exists (8 relations) — skip
+admin geom chunk 3: resume exists (8 relations) — skip
+admin geom chunk 4: resume exists (8 relations) — skip
+admin geom chunk 5: resume exists (8 relations) — skip
+admin geom chunk 6: resume exists (8 relations) — skip
+admin geom chunk 7: resume exists (8 relations) — skip
+admin geom chunk 8: resume exists (8 relations) — skip
+admin geom chunk 9: resume exists (8 relations) — skip
+admin geom chunk 10: resume exists (8 relations) — skip
+admin geom chunk 11: resume exists (8 relations) — skip
+admin geom chunk 12: resume exists (8 relations) — skip
+admin geom chunk 13: resume exists (8 relations) — skip
+admin geom chunk 14: resume exists (8 relations) — skip
+admin geom chunk 15: resume exists (8 relations) — skip
+admin geom chunk 16: resume exists (8 relations) — skip
+admin geom chunk 17: resume exists (8 relations) — skip
+admin geom chunk 18: resume exists (8 relations) — skip
+admin geom chunk 19: resume exists (8 relations) — skip
+admin geom chunk 20: resume exists (8 relations) — skip
+admin geom chunk 21: resume exists (8 relations) — skip
+admin geom chunk 22: resume exists (8 relations) — skip
+admin geom chunk 23 (8 relations) ...
+  admin-geom-23: attempt 1 failed (curl 0, '# 502 Gateway Timeout\n\nThis Overpass API server is currently'); backoff 30s
+  admin-geom-23: attempt 2 failed (curl 0, '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE html PUBLIC'); backoff 60s

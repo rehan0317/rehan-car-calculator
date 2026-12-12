@@ -22,7 +22,7 @@ test("H6 old trip keeps its snapshot when the rate changes", async ({ page }) =>
   await page.getByTestId("rate-per-km").fill("100");
   await page.getByTestId("rate-per-km").blur();
   await page.getByRole("button", { name: "Trips", exact: true }).click();
-  await expect(page.getByText("Rs 5,668")).toBeVisible(); // 94.46 km x 60, NOT x 100
+  await expect(page.getByText("Rs 5,668", { exact: true })).toBeVisible(); // 94.46 km x 60, NOT x 100
   await expect(page.getByText("Rs 9,446")).not.toBeVisible();
 });
 
@@ -84,6 +84,8 @@ test("H13 petrol price set 30 days ago shows an amber warning", async ({ page })
 // H14: route override survives reload (seed is read-only, override is separate).
 test("H14 edited km survives reload and is labelled as an override", async ({ page }) => {
   await page.getByRole("button", { name: "More", exact: true }).click();
+  // Saved routes section is closed by default — open it first.
+  await page.getByTestId("more-routes").click();
   await page.getByPlaceholder("Search routes…").fill("sahiwal");
   page.once("dialog", (d) => d.accept("50"));
   await page.locator(".card", { hasText: "chichawatni → sahiwal" }).first().locator("button", { hasText: "Edit km" }).click();
@@ -108,7 +110,8 @@ test("H15 offline unknown pair shows manual entry, never a guessed km", async ({
   // From = a village (not Chichawatni, not a hub), To = another village.
   await page.getByTestId("from-input").click();
   await page.getByTestId("from-input").fill("Chak 112/12");
-  await page.locator(".picker button", { hasText: "Chak No 112/12.L" }).first().click();
+  await page.locator(".picker-main", { hasText: "Chak 112/12L" }).first().click();
+  await page.getByTestId("use-place").click();
   await pickTo(page, "Harappa");
   await expect(page.locator("main")).toContainText("Enter km manually");
   await expect(page.getByTestId("quote-result")).toContainText("—");

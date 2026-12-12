@@ -139,6 +139,9 @@ export interface QuoteV2Input {
   tollIncluded: boolean;
   /** Optional extra owner cost (Rs). Default 0. */
   extraCost?: number | null;
+  /** Agreed booking amount (Rs) when the deal closed at a price other
+   *  than the estimate. Null/undefined = estimate mode (unchanged). */
+  manualAmount?: number | null;
 }
 
 export interface QuoteV2Result {
@@ -148,11 +151,20 @@ export interface QuoteV2Result {
   fuelLitresDisplay: number;
   fuelCost: number; // whole PKR
   toll: number; // whole PKR actually charged (0 when excluded)
-  rent: number; // whole PKR: rate x km
-  totalBill: number; // whole PKR: rent + toll
+  rent: number; // whole PKR: rate x km, or manualAmount - toll when agreed
+  totalBill: number; // whole PKR: rent + toll, or the manual amount itself
   myCost: number; // whole PKR: fuel + toll + extraCost
-  saving: number; // whole PKR: totalBill - myCost
+  saving: number; // whole PKR: totalBill - myCost (can be negative)
   extraCost: number; // whole PKR applied
+  /** Agreed booking amount applied, whole PKR; null in estimate mode. */
+  manualAmount: number | null;
+  /** Estimate before any manual adjustment (rate x km / + toll). */
+  estimateRent: number;
+  estimateBill: number;
+  /** manualAmount - estimateBill; null in estimate mode. */
+  manualDiff: number | null;
+  /** Agreed rent per km; null in estimate mode. */
+  effectiveRatePerKm: number | null;
 }
 
 /**
@@ -171,6 +183,11 @@ export interface QuoteV2Result {
  * from every total.
  * ASSUMPTION (spec is silent on extraCost): extraCost is an OWNER cost, so
  * it adds to myCost and reduces saving; totalBill is unchanged (rent + toll).
+ * MANUAL BOOKING (2026-12-12): when manualAmount is given, the deal closed
+ * at that total instead of the estimate — totalBill = manualAmount,
+ * rent (agreed) = manualAmount - toll, saving = manualAmount - myCost
+ * (fuel/toll/extra unchanged; saving can go negative and is shown as-is).
+ * The estimate values ride along so the UI can show the difference.
  * Same { result, errors } shape as v1 calcQuote; empty is NOT 0.
  */
 export function calcQuoteV2(input: QuoteV2Input): { result: QuoteV2Result | null; errors: ValidationError[] } {
@@ -200,21 +217,33 @@ export function calcQuoteV2(input: QuoteV2Input): { result: QuoteV2Result | null
   const tollOut = opt(input.tollOut, "tollOut", "Toll out");
   const tollBack = opt(input.tollBack, "tollBack", "Toll back");
   const extraCost = opt(input.extraCost ?? null, "extraCost", "Extra cost");
+  const manualRaw = input.manualAmount ?? null;
+  if (manualRaw !== null && (!Number.isFinite(manualRaw) || manualRaw <= 0))
+    errors.push({ field: "manualAmount", message: "Booking amount must be more than 0" });
   if (errors.length > 0) return { result: null, errors };
 
   // Fuel: keep litres exact, round ONLY the PKR cost at the end (see v1 note).
   const fuelLitres = totalKm / kmpl;
   const fuelCost = roundPKR(fuelLitres * price);
-  const rent = roundPKR(rate * totalKm);
+  const estimateRent = roundPKR(rate * totalKm);
   const toll = input.tollIncluded ? tollOut + (input.isReturn ? tollBack : 0) : 0;
-  const totalBill = rent + toll;
+  const estimateBill = estimateRent + toll;
   const myCost = fuelCost + toll + extraCost;
+  // Manual booking: the agreed total replaces the estimate bill; fuel,
+  // toll and extra cost are untouched, so saving absorbs the whole
+  // difference (and can go negative — shown honestly, never clamped).
+  const manualAmount = manualRaw !== null ? roundPKR(manualRaw) : null;
+  const rent = manualAmount !== null ? manualAmount - toll : estimateRent;
+  const totalBill = manualAmount !== null ? manualAmount : estimateBill;
   const saving = totalBill - myCost;
 
   return {
     result: {
       totalKm, kmWasOverridden, fuelLitres, fuelLitresDisplay: round2(fuelLitres),
       fuelCost, toll, rent, totalBill, myCost, saving, extraCost,
+      manualAmount, estimateRent, estimateBill,
+      manualDiff: manualAmount !== null ? manualAmount - estimateBill : null,
+      effectiveRatePerKm: manualAmount !== null && totalKm > 0 ? rent / totalKm : null,
     },
     errors: [],
   };
@@ -252,6 +281,108 @@ export function calcSettlement(input: SettlementInput): SettlementResult {
   // Owner is ALWAYS the remainder, so driver + owner === net exactly.
   const ownerShare = net - driverShare;
   return { allowableExpenses, net, driverShare, ownerShare, negativeNetWarning: net < 0 };
+}
+
+// ---------- manual settlement (owner's bookkeeping, 2026-11-11) ----------
+
+export interface ManualSettlementInput {
+  /** Total deal amount (Rs), optional — the owner may type only the saving. */
+  total: number | null;
+  /** Fuel expense (Rs), optional. */
+  fuel: number | null;
+  /** Other expenses (Rs), optional — toll + other car expenses. */
+  other: number | null;
+  /** Saving typed directly (Rs), optional. When given it WINS over the
+   *  computed total − expenses (the owner's typed number is authoritative). */
+  saving: number | null;
+  /** Driver percent, 0..100. */
+  driverPct: number;
+}
+
+export interface ManualSettlementResult {
+  total: number | null;
+  expenses: number; // whole PKR: fuel + other
+  saving: number; // whole PKR
+  savingTyped: boolean; // true when the saving was typed, not computed
+  driverShare: number; // whole PKR
+  ownerShare: number; // whole PKR; driver + owner === saving exactly
+  negativeSavingWarning: boolean;
+}
+
+/**
+ * calcManualSettlement — the owner's hisaab.
+ *   expenses = (fuel ?? 0) + (other ?? 0)
+ *   saving   = typed saving ?? (total !== null ? total − expenses : null)
+ *   driver   = saving <= 0 ? 0 : floor(saving × pct / 100)
+ *   owner    = saving − driver   (owner is ALWAYS the remainder, so the
+ *   two sum to the saving exactly — no rounding gap of even Rs 1)
+ * Returns null when there is nothing to compute from (an expense but no
+ * total and no typed saving), when any money input is negative, or when
+ * pct is outside 0..100. All inputs empty = an empty period = Rs 0 (not
+ * null — the old screen showed Rs 0 for an empty period too; H7).
+ * Negative saving: driver 0 by default, owner absorbs the loss
+ * (same convention as calcSettlement).
+ */
+export function calcManualSettlement(input: ManualSettlementInput): ManualSettlementResult | null {
+  const { total, fuel, other, saving, driverPct } = input;
+  if (driverPct < 0 || driverPct > 100) return null;
+  for (const v of [total, fuel, other, saving]) {
+    if (v !== null && (v < 0 || !Number.isFinite(v))) return null;
+  }
+  const expenses = roundPKR((fuel ?? 0) + (other ?? 0));
+  const savingTyped = saving !== null;
+  const computed = total !== null ? roundPKR(total - expenses) : null;
+  const finalSaving = savingTyped ? roundPKR(saving as number) : computed;
+  if (finalSaving === null) {
+    // Empty period (nothing typed at all): Rs 0, not "unknown" — an empty
+    // period genuinely settles to zero (the old screen showed Rs 0 here
+    // too; H7). Partial input (an expense but no total/saving) stays null:
+    // expenses without a deal mean nothing.
+    if (total === null && fuel === null && other === null) {
+      return { total: null, expenses: 0, saving: 0, savingTyped: false, driverShare: 0, ownerShare: 0, negativeSavingWarning: false };
+    }
+    return null;
+  }
+  const driverShare = finalSaving <= 0 ? 0 : Math.floor((finalSaving * driverPct) / 100);
+  const ownerShare = finalSaving - driverShare;
+  return {
+    total, expenses, saving: finalSaving, savingTyped,
+    driverShare, ownerShare, negativeSavingWarning: finalSaving < 0,
+  };
+}
+
+/** Settlement prefill (2026-12-03): what the Settlement screen fills
+ *  Total / Fuel / Other from, for the period's unsettled trips and
+ *  expenses. Petrol fills are ACTUAL fuel (Fuelio/Drivvo rule: real
+ *  fill-ups beat the trip estimate), so when any unsettled petrol
+ *  expense exists in the period, Fuel is the sum of the fills, not the
+ *  sum of the trip fuel estimates. And a petrol fill is fuel, never
+ *  "Other" — it must not also land in Other or the same fuel is
+ *  counted twice. The Fuel field stays editable: a typed value always
+ *  wins over this prefill (the screen's manualDirty guard). */
+export interface SettlementPrefillInput {
+  trips: Array<{ totalQuote: number; fuelCost: number; toll: number }>;
+  expenses: Array<{ amount: number; allowable: boolean; category: string }>;
+}
+
+export interface SettlementPrefill {
+  income: number;
+  fuel: number;
+  other: number;
+  /** Sum of the unsettled petrol fills (0 when there are none). */
+  petrolFuel: number;
+}
+
+export function settlementPrefill(trips: SettlementPrefillInput["trips"], expenses: SettlementPrefillInput["expenses"]): SettlementPrefill {
+  const income = trips.reduce((s, t) => s + t.totalQuote, 0);
+  const tripFuel = trips.reduce((s, t) => s + t.fuelCost, 0);
+  const petrolFuel = expenses
+    .filter((x) => x.allowable && x.category === "petrol")
+    .reduce((s, x) => s + x.amount, 0);
+  const fuel = petrolFuel > 0 ? petrolFuel : tripFuel;
+  const other = trips.reduce((s, t) => s + t.toll, 0) +
+    expenses.filter((x) => x.allowable && x.category !== "petrol").reduce((s, x) => s + x.amount, 0);
+  return { income, fuel, other, petrolFuel };
 }
 
 /** Double-count guard: every source row may appear in at most one settlement.

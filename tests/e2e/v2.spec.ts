@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
-import { gotoClean, pickTo, setRates, openTollSheet, expectNoHorizontalScroll, expectResultCardVisible } from "./helpers";
+import { gotoClean, pickTo, setRates, openTollSheet, expectNoHorizontalScroll } from "./helpers";
 
 /** v2 flows: toll sheet, alias search, add place, settlement vector,
  *  expenses guard, stale-price / tariff-age warnings, VERIFY flags,
@@ -20,27 +20,41 @@ test("(d) toll sheet: Multan verified plaza + Lahore unverified plazas + chevron
   await expect(page.getByTestId("toll-row")).toContainText("1 plaza - Rs 100");
   await expect(page.locator(".tollrow-main .chev")).toBeVisible();
   await openTollSheet(page);
-  await expect(page.getByTestId("toll-sheet")).toContainText("Unnamed toll plaza");
+  // Plaza names are editable inputs since the 2026-11-23 fix round — the
+  // unnamed Multan plaza shows as an empty input with the "Unnamed toll
+  // plaza" placeholder, not as text. (toContainText never sees placeholders.)
+  await expect(page.getByTestId("toll-sheet").locator("input[placeholder*='Unnamed toll plaza']").first()).toBeVisible();
   await expect(page.getByTestId("toll-sheet")).toContainText("Verified");
   await expect(page.getByTestId("toll-sheet-total")).toContainText("Rs 100");
   await expect(page.getByTestId("toll-sheet-total")).toContainText("Rs 200"); // return total
   await page.getByRole("button", { name: "Close without saving" }).click();
 
-  // Lahore: 5 plazas, none verified — per-plaza "Fare not verified", no Rs 0.
+  // Lahore: 5 plazas, 4 estimated Rs 100 + LRR entry Rs 70 (owner rule
+  // 2026-11-11; LRR is Rs 70 per ENTRY, charged once per route) —
+  // per-plaza "Estimate" badges, totals Rs 470 / Rs 940, never Rs 0 and
+  // never "Fare not verified".
   await pickTo(page, "Lahore");
   await openTollSheet(page);
   const sheet = page.getByTestId("toll-sheet");
-  await expect(sheet).toContainText("Fare not verified - enter");
+  await expect(sheet).toContainText("Estimate");
+  await expect(sheet).not.toContainText("Fare not verified");
   await expect(sheet).not.toContainText("Rs 0");
-  await expect(page.getByTestId("toll-sheet-total")).toContainText("fare not verified");
-  await expect(page.getByTestId("toll-sheet-total")).toContainText("have no fare yet");
+  await expect(page.getByTestId("toll-sheet-total")).toContainText("Rs 470 (estimate)");
+  await expect(page.getByTestId("toll-sheet-total")).toContainText("Rs 940 (estimate)");
   await expectNoHorizontalScroll(page);
 });
 
-test("(d2) saving tolls with NO fares entered keeps 'Fare not verified', never Rs 0", async ({ page }) => {
+test("(d2) clearing every estimated fare brings back 'Fare not verified', never Rs 0", async ({ page }) => {
   await pickTo(page, "Lahore");
   await setRates(page);
   await openTollSheet(page);
+  // Clear all 5 estimated fares (out + back on each plaza) and save.
+  const plazas = page.locator(".sheet .plaza");
+  for (let i = 0; i < 5; i++) {
+    const box = plazas.nth(i);
+    await box.locator('input[inputmode="decimal"]').nth(0).fill("");
+    await box.locator('input[inputmode="decimal"]').nth(1).fill("");
+  }
   await page.getByTestId("save-tolls").click();
   await expect(page.getByTestId("toll-row")).toContainText("fare not verified");
   await expect(page.getByTestId("toll-row")).not.toContainText("Rs 0");
@@ -56,19 +70,21 @@ test("(d2) saving tolls with NO fares entered keeps 'Fare not verified', never R
 test("(e) alias search: '112' finds Chak 112/12L; 'Add popular name' works", async ({ page }) => {
   await page.getByTestId("to-input").click();
   await page.getByTestId("to-input").fill("112");
-  await expect(page.locator(".picker", { hasText: "Chak No 112/12.L" })).toBeVisible();
-  await page.locator(".picker button", { hasText: "Chak No 112/12.L" }).first().click();
-  await expect(page.getByTestId("total-km-override")).toHaveValue("18.4", { timeout: 10_000 }); // 9.2 km x 2 (seed route chichawatni--osm-4427361666)
+  await expect(page.locator(".picker", { hasText: "Chak 112/12L" })).toBeVisible();
+  await page.locator(".picker-main", { hasText: "Chak 112/12L" }).first().click();
+  await page.getByTestId("use-place").click();
+  await expect(page.getByTestId("total-km-override")).toHaveValue("18.3", { timeout: 10_000 }); // 9.15 km x 2 (seed route chichawatni--chak-one-hundred-twelve-twelve-left)
 
-  // Add a popular name for it, then find it by that name.
+  // Add a popular name for it (place sheet), then find it by that name.
   await page.getByTestId("to-input").click();
   await page.getByTestId("to-input").fill("112");
-  await page.locator(".picker-row", { hasText: "Chak No 112/12.L" }).locator(".mini").click();
+  await page.locator(".picker-main", { hasText: "Chak 112/12L" }).first().click();
+  await page.locator(".place-sheet .mini").click();
   await page.locator(".alias-form input").fill("Bara Chak");
   await page.locator(".alias-form button", { hasText: "Save" }).click();
   await expect(page.getByText(/Popular name "Bara Chak" saved/)).toBeVisible();
   await page.getByTestId("to-input").fill("Bara");
-  await expect(page.locator(".picker", { hasText: "Chak No 112/12.L" })).toBeVisible();
+  await expect(page.locator(".picker", { hasText: "Chak 112/12L" })).toBeVisible();
 });
 
 test("(l) Add place: name + km, then it quotes", async ({ page }) => {
@@ -126,13 +142,13 @@ test("(j) settlement spec vector: 50000 / 12000 / 3000 -> driver 10500, owner 24
   await expect(page.locator("main")).toContainText("Rs 10,500");
 });
 
-test("(k) expenses double-count guard: no fuel/toll category exists", async ({ page }) => {
+test("(k) expenses double-count guard: toll is never entered here — petrol fills are fuel, not Other", async ({ page }) => {
   await page.getByRole("button", { name: "Expenses", exact: true }).click();
-  const options = await page.locator("select option").allTextContents();
-  expect(options).toEqual(["Maintenance", "Repair", "Oil", "Tyre", "Insurance", "Other"]);
-  await expect(page.locator("main")).toContainText("Trip fuel and toll are never entered here");
+  const labels = await page.locator(".chip-grid .chip span").allTextContents();
+  expect(labels).toEqual(["Maintenance", "Repair", "Oil", "Petrol", "Tyre", "Insurance", "Food", "Other"]);
+  await expect(page.locator("main")).toContainText("Petrol fills go here — a settlement counts them as Fuel, not Other");
   await page.getByTestId("expense-amount").fill("4500");
-  await page.locator("select").selectOption("oil");
+  await page.getByTestId("expense-category-oil").click();
   await page.getByRole("button", { name: "Save expense" }).click();
   await expect(page.getByText("Expense saved.")).toBeVisible();
   await expect(page.locator("main")).toContainText("Rs 4,500");
@@ -181,6 +197,8 @@ test("flagged routes show VERIFY WITH ODOMETER on Quote and in More", async ({ p
   await expect(page.getByTestId("route-flag")).toContainText("VERIFY WITH ODOMETER");
   await expect(page.getByTestId("route-flag")).toContainText("339.28 km");
   await page.getByRole("button", { name: "More", exact: true }).click();
+  // Saved routes section is closed by default — open it first.
+  await page.getByTestId("more-routes").click();
   await page.getByPlaceholder("Search routes…").fill("sargodha");
   await expect(page.locator(".card", { hasText: "chichawatni → sargodha" })).toContainText("VERIFY WITH ODOMETER");
 });
@@ -195,9 +213,14 @@ test("no car name anywhere in the rendered UI", async ({ page }) => {
   expect(bodyText).not.toContain("Cultus");
 });
 
-test("search '112' over 17,328 places is fast (timed)", async ({ page }) => {
-  const t0 = Date.now();
+test("search '112' over 21,610 places is fast (timed)", async ({ page }) => {
+  // Warm up first: the first keystroke also downloads/parses the ~23 MB
+  // seed, a one-time load cost — not search speed. Time the second search.
   await page.getByTestId("to-input").click();
+  await page.getByTestId("to-input").fill("11");
+  await expect(page.locator(".picker-row").first()).toBeVisible({ timeout: 10_000 });
+  await page.getByTestId("to-input").fill("");
+  const t0 = Date.now();
   await page.getByTestId("to-input").fill("112");
   await expect(page.locator(".picker-row").first()).toBeVisible({ timeout: 10_000 });
   const ms = Date.now() - t0;

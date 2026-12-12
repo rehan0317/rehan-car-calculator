@@ -27,10 +27,23 @@ export function placeType(p: Place): string {
   return p.type ?? p.category;
 }
 
+/** Disambiguation line for a place, e.g. "Tehsil Chichawatni, Sahiwal".
+ *  Never invents a tehsil/district the seed does not carry: tehsil missing
+ *  -> district only; district missing -> tehsil only; both missing (custom
+ *  places) -> "" and the UI shows no line at all. */
+export function placeLocation(p: { tehsil?: string | null; district?: string | null }): string {
+  const t = (p.tehsil ?? "").trim();
+  const d = (p.district ?? "").trim();
+  if (t && d) return `Tehsil ${t}, ${d}`;
+  if (t) return `Tehsil ${t}`;
+  if (d) return d;
+  return "";
+}
+
 /** Optional per-route tolls as shipped in the seed (added by the data agent;
  *  absent for now — every route ships without it until toll data lands). */
 export interface SeedRouteTolls {
-  plazas: Array<{ name: string; fareOut: number | null; fareBack: number | null; verified: boolean }>;
+  plazas: Array<{ id?: string; name: string | null; fareOut: number | null; fareBack: number | null; verified: boolean; estimated?: boolean }>;
   totalOut: number | null;
   totalBack: number | null;
   asOf: string | null;
@@ -64,6 +77,11 @@ export interface ResolvedRoute {
   toId: string;
   toName: string;
   km: number;
+  /** Seed (saved-route) km for this pair, even when a user override is
+   *  driving `km` — the Quote screen shows it next to any override so a
+   *  stale/accidental override can never hide. Null when the pair has
+   *  no seed route (custom places). */
+  seedKm: number | null;
   /** e.g. "Source: OSRM, checked 2026-11-09" | "Manual, edited 2026-11-09" | "User override, edited ..." */
   sourceLabel: string;
   isOverride: boolean;
@@ -130,6 +148,26 @@ export async function loadPlaces(): Promise<Place[]> {
 
 export async function loadSeedRoutes(): Promise<SeedRoute[]> {
   if (routesCache) return routesCache;
+  // v2 seed is SHARDED: routes-seed.json is 26.8 MB, over GitHub's 25 MB
+  // web-upload limit (and the MCP push-files ~5 MB limit), so the seed ships
+  // as two files, each well under 25 MB. Fetch both in parallel and merge —
+  // the merged table is identical to the single file (same 27,960 routes).
+  // Fallback to the single file when shards are absent (local dev / a host
+  // without the size limit). Both shards are precached by Workbox, so this
+  // works offline after first install.
+  try {
+    const [a, b] = await Promise.all([
+      fetch(`${import.meta.env.BASE_URL}data/routes-seed-part1.json`),
+      fetch(`${import.meta.env.BASE_URL}data/routes-seed-part2.json`),
+    ]);
+    if (a.ok && b.ok) {
+      const seed: SeedRoute[] = [...(await a.json()), ...(await b.json())];
+      routesCache = seed;
+      return seed;
+    }
+  } catch {
+    // Fall through to the single-file load below.
+  }
   const res = await fetch(`${import.meta.env.BASE_URL}data/routes-seed.json`);
   if (!res.ok) throw new Error(`routes-seed.json failed: ${res.status}`);
   const seed: SeedRoute[] = await res.json();
@@ -157,7 +195,7 @@ export async function resolveRoute(fromId: string, toId: string, places: Place[]
     const ratio = straightKm ? roadStraightRatio(ov.km, straightKm) : null;
     const seedForTolls = (await loadSeedRoutes()).find((r) => r.id === id);
     return {
-      id, fromId, fromName, toId, toName, km: ov.km,
+      id, fromId, fromName, toId, toName, km: ov.km, seedKm: seedForTolls?.km ?? null,
       sourceLabel: ov.source, isOverride: true, isDeleted: ov.deleted,
       straightKm, ratio, ratioFlag: ratio !== null && ratio > 2.0,
       tolls: seedForTolls?.tolls ?? null,
@@ -168,7 +206,7 @@ export async function resolveRoute(fromId: string, toId: string, places: Place[]
   if (!seed) return null;
   const ratio = straightKm ? roadStraightRatio(seed.km, straightKm) : seed.road_straight_ratio;
   return {
-    id, fromId, fromName, toId, toName, km: seed.km,
+    id, fromId, fromName, toId, toName, km: seed.km, seedKm: seed.km,
     sourceLabel: `Source: ${seed.source}, checked ${seed.fetched_at}`,
     isOverride: false, isDeleted: false,
     straightKm, ratio, ratioFlag: ratio !== null && ratio > 2.0,

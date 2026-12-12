@@ -160,6 +160,8 @@ function v3Fixture(): Record<string, unknown[]> {
 
 const V3_TABLES = ["settings", "cars", "trips", "expenses", "settlements", "settlementEdits", "routeOverrides", "placesCustom", "meta"] as const;
 const V4_TABLES = ["drivers", "placeAliases", "tollPlazas", "routeTolls", "placeUsage"] as const;
+const V5_TABLES = [...V4_TABLES, "tripAttachments"] as const;
+const V7_TABLES = [...V5_TABLES, "tripPhotoSync", "taughtAnswers"] as const;
 
 async function populateV3(name: string, fixture: Record<string, unknown[]>): Promise<void> {
   const v3 = new V3DB(name);
@@ -170,54 +172,56 @@ async function populateV3(name: string, fixture: Record<string, unknown[]>): Pro
   v3.close();
 }
 
-describe("schema migration v3 -> v4 on a populated DB", () => {
+describe("schema migration v3 -> v7 on a populated DB", () => {
   it("keeps every v3 row byte-identical and creates the new tables empty", async () => {
     const name = "mig-test-v3";
     const fixture = v3Fixture();
     await CarDB.delete(name).catch(() => undefined);
     await populateV3(name, fixture);
 
-    const v4 = new CarDB(name);
-    await v4.open();
-    expect(v4.verno).toBe(4);
-    expect(v4.verno).toBe(SCHEMA_VERSION);
+    const v5 = new CarDB(name);
+    await v5.open();
+    expect(v5.verno).toBe(7);
+    expect(v5.verno).toBe(SCHEMA_VERSION);
 
     // Zero row loss: identical counts in every v3 table...
     for (const t of V3_TABLES) {
-      expect(await (v4 as any)[t].count(), `${t} count changed`).toBe(fixture[t].length);
+      expect(await (v5 as any)[t].count(), `${t} count changed`).toBe(fixture[t].length);
     }
     // ...and identical field values (deep-equal against the fixture rows).
     for (const t of V3_TABLES) {
-      const after = await (v4 as any)[t].toArray();
+      const after = await (v5 as any)[t].toArray();
       const before = [...fixture[t]].sort((a: any, b: any) => String(a.id ?? a.routeId).localeCompare(String(b.id ?? b.routeId)));
       const sortedAfter = [...after].sort((a: any, b: any) => String(a.id ?? a.routeId).localeCompare(String(b.id ?? b.routeId)));
       expect(sortedAfter).toEqual(before);
     }
     // Old trips keep their v1 stored numbers (snapshots, never recomputed)
     // and gain NO v4 fields.
-    const trip1 = await v4.trips.get("t-1");
+    const trip1 = await v5.trips.get("t-1");
     expect(trip1?.totalQuote).toBe(28862);
     expect(trip1?.estimatedSaving).toBe(17226);
     expect("tollPlazas" in trip1!).toBe(false);
     expect("tollIncluded" in trip1!).toBe(false);
     expect("extraCost" in trip1!).toBe(false);
     // Settings row gains NO ratePerKm key from the migration itself.
-    const settings = await v4.settings.get("app");
+    const settings = await v5.settings.get("app");
     expect(settings?.petrolPricePerLitre).toBe(270);
     expect(settings?.driverPct).toBe(30);
     expect("ratePerKm" in settings!).toBe(false);
     expect("ratePerKmSetOn" in settings!).toBe(false);
+    expect("odoGivenKm" in settings!).toBe(false);
+    expect("odoLatestKm" in settings!).toBe(false);
     // New tables exist and start empty.
-    for (const t of V4_TABLES) {
-      expect(await (v4 as any)[t].count(), `${t} should start empty`).toBe(0);
+    for (const t of V7_TABLES) {
+      expect(await (v5 as any)[t].count(), `${t} should start empty`).toBe(0);
     }
-    v4.close();
+    v5.close();
     await CarDB.delete(name);
   });
 });
 
-describe("backup v3 -> v4 restore", () => {
-  it("a v3 backup validates and restores cleanly into the v4 app; new tables stay empty", async () => {
+describe("backup v3 -> v7 restore", () => {
+  it("a v3 backup validates and restores cleanly into the v7 app; new tables stay empty", async () => {
     const fixture = v3Fixture();
     const file: BackupFile = {
       app: "chichawatni-car-calculator", appVersion: "1.0.1",
@@ -231,13 +235,13 @@ describe("backup v3 -> v4 restore", () => {
     expect(v.counts?.drivers).toBe(0); // v3 file has no v4 tables
     expect(v.counts?.routeTolls).toBe(0);
 
-    // Restore into the v4 app (replace mode): all v3 rows land, v4 tables empty.
+    // Restore into the v7 app (replace mode): all v3 rows land, new tables empty.
     await CarDB.delete("car-calculator").catch(() => undefined);
     await applyBackup(file, "replace");
     for (const t of V3_TABLES) {
       expect(await (db as any)[t].count(), `${t} count after restore`).toBe(fixture[t].length);
     }
-    for (const t of V4_TABLES) {
+    for (const t of V7_TABLES) {
       expect(await (db as any)[t].count(), `${t} should stay empty after v3 restore`).toBe(0);
     }
     const trip = await db.trips.get("t-1");
@@ -259,6 +263,9 @@ describe("settings remember avg km/L (v2, no car row needed)", () => {
     const fresh = await getSettings();
     expect(fresh.avgKmpl).toBe(null);
     expect(fresh.avgKmplSetOn).toBe(null);
+    // Driving mode (2026-12-03): fresh rows default to driver mode.
+    expect(fresh.drivingMode).toBe("driver");
+    expect(fresh.selfModeSince).toBe(null);
     // Same update persistKmpl in App.tsx does (settings first, no car row).
     await db.settings.update("app", { avgKmpl: 12, avgKmplSetOn: "2026-11-10" });
     const after = await getSettings();
