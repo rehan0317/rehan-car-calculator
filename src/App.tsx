@@ -22,6 +22,41 @@ const fmtRate = (n: number) => `Rs ${roundRate(n)}/km`;
 const fmtNum = (n: number | null) => (n === null ? "" : String(n));
 const fmtDateShort = (iso: string) => { const [y, m, d] = iso.split("-").map(Number); return new Date(y, (m || 1) - 1, d || 1).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); };
 
+/** Money figure for the hero spots (bill, saving, totals): the "Rs" is a
+ *  small quiet prefix and the digits carry the weight, so a glance reads
+ *  the number. textContent stays exactly fmtRs(n) ("Rs 21,666"), so every
+ *  copy, search and test sees the same string as before. */
+function Money(props: { n: number; class?: string }) {
+  const s = fmtRs(props.n);
+  return <span class={props.class ? `money ${props.class}` : "money"}><span class="money-cur">Rs</span>{" "}{s.slice(3)}</span>;
+}
+
+/** Chevron icon (one stroke family with the rest of the app). */
+function Chevron(props: { open?: boolean; dir?: "down" | "right" }) {
+  const rot = props.dir === "right" ? (props.open ? 90 : 0) : (props.open ? 180 : 0);
+  return (
+    <svg class="chev-ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style={{ transform: `rotate(${rot}deg)` }}>
+      {props.dir === "right" ? <path d="M9 6l6 6-6 6" /> : <path d="M6 9l6 6 6-6" />}
+    </svg>
+  );
+}
+
+/** Helper text behind an (i): long explanations stay one tap away instead
+ *  of crowding every form. The text stays in the DOM (hidden), so nothing
+ *  is lost — tap (i) and it opens right under the field. */
+function InfoTip(props: { label: string; children: any; testId?: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <div class="infotip">
+      <button type="button" class={open ? "infotip-btn open" : "infotip-btn"} aria-expanded={open} aria-label={`About ${props.label}`} data-testid={props.testId} onClick={() => setOpen(!open)}>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5.5M12 7.6v.4" /></svg>
+        <span>{props.label}</span>
+      </button>
+      <div class="infotip-body" hidden={!open}>{props.children}</div>
+    </div>
+  );
+}
+
 /** Auto-dismissing toast: every screen's confirmation message (`Trip
  *  saved.` / `Expense saved.` / `Settlement saved.` / `Restore done…` /
  *  `Route hidden.` …) renders through this, instead of a static green
@@ -550,9 +585,11 @@ export default function App() {
 
   return (
     <div class="app">
-      <header><h1>Rehan Car Calculator</h1><span><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z" fill="#D4AF37" /><circle cx="12" cy="9" r="2.5" fill="#FBF6EC" /></svg>Chichawatni</span>
+      <header class="appbar">
+        <span class="appbar-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16.5h14M6.2 11l1.6-4.2A2 2 0 0 1 9.7 5.5h4.6a2 2 0 0 1 1.9 1.3L17.8 11" /><path d="M4 16.5v-3.2A2.3 2.3 0 0 1 6.3 11h11.4a2.3 2.3 0 0 1 2.3 2.3v3.2" /><path d="M6 16.5V19M18 16.5V19" /><circle cx="7.5" cy="13.8" r=".6" fill="currentColor" /><circle cx="16.5" cy="13.8" r=".6" fill="currentColor" /></svg></span>
+        <div class="appbar-title"><h1>Rehan Car Calculator</h1><span class="appbar-loc"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z" fill="currentColor" /><circle cx="12" cy="9" r="2.5" fill="var(--surface)" /></svg>Chichawatni</span></div>
         {backupStale && tab !== "more" && (
-          <button type="button" class="backup-pill" data-testid="backup-pill" onClick={doBackupNow} title="Download a backup copy now"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2.5 20h19L12 3z" /><path d="M12 10v4.5M12 17.5v.5" /></svg>{backupAge === null ? "Backup now" : `Backup · ${backupAge}d`}</button>
+          <button type="button" class="backup-pill" data-testid="backup-pill" onClick={doBackupNow} title="Download a backup copy now"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14" /></svg>{backupAge === null ? <>Backup<span class="pill-extra"> now</span></> : `Backup · ${backupAge}d`}</button>
         )}
       </header>
       {loadError && <div class="warn" role="alert">Could not load saved routes: {loadError}. Manual km entry still works.</div>}
@@ -563,12 +600,12 @@ export default function App() {
       {tab === "summary" && <SummaryScreen trips={trips} settings={settings} expenses={expenses} carGivenOn={settings?.carGivenOn ?? DEFAULT_CAR_GIVEN_ON} onChanged={refresh} />}
       {tab === "more" && <MoreScreen settings={settings} seedCount={seedCount} onChanged={refresh} setTab={setTab} authUser={authUser} syncStatus={syncStatus} onSyncNow={async () => { if (authUser) await runSync(authUser.uid); }} />}
       <nav class="bottombar" aria-label="Sections">
-        <button class={tab === "quote" ? "active" : ""} onClick={() => setTab("quote")}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z" /><path d="M9 8h6M9 12h6" /></svg>Quote</button>
-        <button class={tab === "trips" ? "active" : ""} onClick={() => setTab("trips")}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5" /><circle cx="18" cy="5" r="2.5" /><path d="M8.5 19H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5" /></svg>Trips</button>
-        <button class={tab === "expenses" ? "active" : ""} onClick={() => setTab("expenses")}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2" /><path d="M3 10h18M16 15h2" /></svg>Expenses</button>
-        <button class={tab === "settlements" ? "active" : ""} onClick={() => setTab("settlements")}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3" /><path d="M3.5 19c.7-2.8 2.8-4.5 5.5-4.5s4.8 1.7 5.5 4.5" /><circle cx="17" cy="9" r="2.5" /><path d="M16 14.7c2.3.3 4 1.8 4.5 4.3" /></svg>Settlement</button>
-        <button class={tab === "summary" ? "active" : ""} onClick={() => setTab("summary")}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18" /><path d="M7 20v-7" /><path d="M12 20V6" /><path d="M17 20v-4" /></svg>Summary</button>
-        <button class={tab === "more" ? "active" : ""} onClick={() => setTab("more")}><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg>More</button>
+        <button class={tab === "quote" ? "active" : ""} aria-current={tab === "quote" ? "page" : undefined} onClick={() => setTab("quote")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z" /><path d="M9 8h6M9 12h6" /></svg></span><span class="nav-label">Quote</span></button>
+        <button class={tab === "trips" ? "active" : ""} aria-current={tab === "trips" ? "page" : undefined} onClick={() => setTab("trips")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5" /><circle cx="18" cy="5" r="2.5" /><path d="M8.5 19H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5" /></svg></span><span class="nav-label">Trips</span></button>
+        <button class={tab === "expenses" ? "active" : ""} aria-current={tab === "expenses" ? "page" : undefined} onClick={() => setTab("expenses")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2" /><path d="M3 10h18M16 15h2" /></svg></span><span class="nav-label">Expenses</span></button>
+        <button class={tab === "settlements" ? "active" : ""} aria-current={tab === "settlements" ? "page" : undefined} onClick={() => setTab("settlements")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3" /><path d="M3.5 19c.7-2.8 2.8-4.5 5.5-4.5s4.8 1.7 5.5 4.5" /><circle cx="17" cy="9" r="2.5" /><path d="M16 14.7c2.3.3 4 1.8 4.5 4.3" /></svg></span><span class="nav-label">Settlement</span></button>
+        <button class={tab === "summary" ? "active" : ""} aria-current={tab === "summary" ? "page" : undefined} onClick={() => setTab("summary")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18" /><path d="M7 20v-7" /><path d="M12 20V6" /><path d="M17 20v-4" /></svg></span><span class="nav-label">Summary</span></button>
+        <button class={tab === "more" ? "active" : ""} aria-current={tab === "more" ? "page" : undefined} onClick={() => setTab("more")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg></span><span class="nav-label">More</span></button>
       </nav>
       {updateReady && (
         <div class="update-banner" data-testid="update-banner" role="status">
@@ -826,7 +863,7 @@ function HelperChat(props: { trips: TripRow[]; expenses: ExpenseRow[]; settings:
   return (
     <>
       {!open && (
-        <button type="button" class="helper-fab" data-testid="helper-fab" aria-label="Ask helper" onClick={() => setOpen(true)}>?</button>
+        <button type="button" class="helper-fab" data-testid="helper-fab" aria-label="Ask helper" onClick={() => setOpen(true)}><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5z" /><path d="M9.8 9.4a2.3 2.3 0 0 1 4.4.9c0 1.5-2.2 1.9-2.2 3.2M12 16.3v.2" /></svg></button>
       )}
       {open && (
         <div class="helper-sheet" data-testid="helper-sheet" role="dialog" aria-label="Helper">
@@ -1529,7 +1566,7 @@ function QuoteScreen(props: {
         <button type="button" class="route-toggle" data-testid="route-section-toggle" aria-expanded={routeOpen} onClick={() => { if (routeOpen) setOpenPicker(null); setRouteOpen(!routeOpen); }}>
           <span>Route</span>
           {from && to && <span class="route-summary">{from.name} → {to.name}</span>}
-          <span class="chev" aria-hidden="true">{routeOpen ? "▾" : "▸"}</span>
+          <span class="chev" aria-hidden="true"><Chevron open={routeOpen} /></span>
         </button>
         {routeOpen && (
           <>
@@ -1613,7 +1650,7 @@ function QuoteScreen(props: {
             <span class="toll-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V10a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v11" /><path d="M2 21h20" /><path d="M16 8h4" /><path d="M9 12h2M9 16h2" /></svg></span>
             <span>Toll</span>
             <b>{tollPlazas.length === 0 ? "No toll plazas" : tollFaresKnown ? `${tollPlazas.length} plaza${tollPlazas.length > 1 ? "s" : ""} - ${fmtRs(tollOut)}${anyEstimated ? " (estimate)" : ""}` : `${tollPlazas.length} plaza${tollPlazas.length > 1 ? "s" : ""} · fare not verified`}</b>
-            <span class="chev" aria-hidden="true">›</span>
+            <span class="chev" aria-hidden="true"><Chevron dir="right" /></span>
           </button>
           <label class="switch"><input type="checkbox" data-testid="toll-include" checked={tollIncluded} onChange={(e) => setTollIncluded((e.target as HTMLInputElement).checked)} /><span>{tollIncluded ? "Included" : "Excluded"}</span></label>
         </div>
@@ -1629,8 +1666,10 @@ function QuoteScreen(props: {
           <button type="button" class="mini" data-testid="km-override-reset" onClick={() => void resetKmOverride()}>Reset to saved route</button>
         </p>
       )}
-      <p class="hint">An extra owner cost for this trip (not fuel, not toll). It lowers your saving, not the bill.</p>
-      <p class="hint">Total bill (manual): if the trip was agreed at a fixed total, type that whole bill at the top — rent, saving and the difference from the estimate set themselves. Leave empty for the estimate.</p>
+      <div class="infotip-row">
+        <InfoTip label="Agreed total bill" testId="info-manual-amount"><p class="hint">Total bill (manual): if the trip was agreed at a fixed total, type that whole bill at the top — rent, saving and the difference from the estimate set themselves. Leave empty for the estimate.</p></InfoTip>
+        <InfoTip label="Extra cost" testId="info-extra-cost"><p class="hint">An extra owner cost for this trip (not fuel, not toll). It lowers your saving, not the bill.</p></InfoTip>
+      </div>
       {route?.flag && <p class="warn" role="alert" data-testid="route-flag">{route.flag}</p>}
       {routeMsg && <p class={routeMsg.startsWith("Warning:") ? "warn" : "hint"} role={routeMsg.startsWith("Warning:") ? "alert" : undefined}>{routeMsg}</p>}
       {tollAsOf && <p class="asof">Toll rates as of {tollAsOf}{tollSource ? ` · ${tollSource}` : ""}</p>}
@@ -1655,7 +1694,7 @@ function QuoteScreen(props: {
             <div><span>{result?.manualAmount != null ? "Rent (agreed)" : "Rent"}</span><b>{result ? fmtRs(result.rent) : "—"}</b></div>
           </div>
           <div class="receipt-footer">
-            <div class="bill"><span>{result?.manualAmount != null ? "Total bill (manual)" : "Total bill"}</span><b>{result ? fmtRs(result.totalBill) : "—"}</b></div>
+            <div class="bill"><span>{result?.manualAmount != null ? "Total bill (manual)" : "Total bill"}</span><b>{result ? <Money n={result.totalBill} /> : "—"}</b></div>
             {result?.manualAmount != null && result.manualDiff !== null && (
               <div class="manual-diff" data-testid="manual-diff">
                 <span>{result.manualDiff === 0
@@ -1664,7 +1703,7 @@ function QuoteScreen(props: {
               </div>
             )}
             <div class="foot-div" aria-hidden="true" />
-            <div class={result && result.saving < 0 ? "saving negative" : "saving"}><span>Your saving</span><b>{result ? fmtRs(result.saving) : "—"}</b></div>
+            <div class={result && result.saving < 0 ? "saving negative" : "saving"}><span>Your saving</span><b>{result ? <Money n={result.saving} /> : "—"}</b></div>
           </div>
         </section>
       </>)}
@@ -1676,7 +1715,7 @@ function QuoteScreen(props: {
       {result && miniBillVisible && !savedMsg && (
         <div class="mini-bill" data-testid="mini-bill" role="status">
           <span>Bill <b>{fmtRs(result.totalBill)}</b> · Saving <b>{fmtRs(result.saving)}</b></span>
-          <button type="button" onClick={() => resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })}>View ▾</button>
+          <button type="button" onClick={() => resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" })}>View<Chevron /></button>
         </div>
       )}
 
@@ -1761,6 +1800,12 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
   const [mPetrol, setMPetrol] = useState("");
   const [mAvg, setMAvg] = useState("");
   const [mMsg, setMMsg] = useState("");
+  // The manual form folds shut (remembered on this phone) so the trip
+  // list is one tap away; open by default, nothing inside it changed.
+  const [formOpen, setFormOpen] = useState<boolean>(() => {
+    try { const v = localStorage.getItem("carapp.trips.formOpen"); return v === null ? true : v === "1"; } catch { return true; }
+  });
+  const toggleForm = () => setFormOpen((o) => { const n = !o; try { localStorage.setItem("carapp.trips.formOpen", n ? "1" : "0"); } catch { /* ignore */ } return n; });
   const rateTouched = useRef(false);
   const petrolTouched = useRef(false);
   const avgTouched = useRef(false);
@@ -1909,8 +1954,13 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
         </div>
       </div>
       <div class="form-sheet" data-testid="manual-trip-form">
-        <b>Add a trip manually</b>
-        <p class="hint">After the accounts are done — no notepad needed. Same detailing and maths as the Quote screen: type the agreed total bill and the rest sets itself.</p>
+        <button type="button" class="route-toggle form-toggle" data-testid="manual-trip-toggle" aria-expanded={formOpen} onClick={toggleForm}>
+          <span class="form-toggle-ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg></span>
+          <span>Add a trip manually</span>
+          <span class="chev" aria-hidden="true"><Chevron open={formOpen} /></span>
+        </button>
+        {formOpen && (<>
+        <InfoTip label="When to use this"><p class="hint">After the accounts are done — no notepad needed. Same detailing and maths as the Quote screen: type the agreed total bill and the rest sets itself.</p></InfoTip>
         <div class="grid2">
           <label class="field"><span>From</span><input type="text" data-testid="manual-trip-from" value={mFrom} onInput={(e) => setMFrom((e.target as HTMLInputElement).value)} /></label>
           <label class="field"><span>To</span><input type="text" data-testid="manual-trip-to" value={mTo} onInput={(e) => setMTo((e.target as HTMLInputElement).value)} placeholder="Where did it go?" /></label>
@@ -1958,6 +2008,7 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
         )}
         <button type="button" class="primary" data-testid="manual-trip-save" onClick={saveManualTrip}>Save trip</button>
         {mMsg && <p class="hint">{mMsg}</p>}
+        </>)}
       </div>
       {msg && <Toast msg={msg} clear={() => setMsg("")} />}
       {props.trips.length === 0 && (
@@ -1971,16 +2022,17 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
       {props.trips.length > 0 && filtered.length === 0 && <p>No trips match your search.</p>}
       {filtered.map((t) => (
         <article class="card trip-card" key={t.id}>
-          <div class="trip-row1"><span class="trip-route">{t.fromName} → {t.toName}</span><b class="trip-bill">{fmtRs(t.totalQuote)}</b></div>
+          <div class="trip-row1"><span class="trip-route">{t.fromName} → {t.toName}</span><b class="trip-bill"><Money n={t.totalQuote} /></b></div>
           <div class="trip-row2"><span>{t.date} · {t.totalKm} km ({t.isReturn ? "return" : "one-way"}) · {t.totalKm > 0 ? fmtRate(t.totalQuote / t.totalKm) : "—"}</span><span class={t.estimatedSaving < 0 ? "saving-pill negative" : "saving-pill"}>Saving {fmtRs(t.estimatedSaving)}</span></div>
           <small>Rent {fmtRs(t.customerRent)} · Fuel {fmtRs(t.fuelCost)} · Toll {fmtRs(t.toll)}</small>
           <small>{t.routeSource}{t.kmOverridden ? " · km overridden" : ""}{t.tollIncluded === false ? " · toll excluded" : ""}{t.extraCost ? ` · Extra cost ${fmtRs(t.extraCost)}` : ""}</small>
-          <div class="row">
+          <div class="row trip-foot">
             {settledIds.has(t.id) ? <span class="badge-ok">Settled</span> : <span class="badge">Not settled</span>}
             {t.manualAmount != null && <span class="badge-manual" data-testid="trip-manual-tag">manual</span>}
             {(photoCounts.get(t.id) ?? 0) > 0 && <button type="button" class="mini" onClick={() => viewPhoto(t.id)}>Photo ({photoCounts.get(t.id)})</button>}
+            <span class="spacer" />
+            <button type="button" class="mini danger trip-delete" onClick={async () => { if (confirm(`Delete trip ${t.fromName} → ${t.toName}?`)) { await db.trips.delete(t.id); await db.tripAttachments.where("tripId").equals(t.id).delete(); const doomedPhotos = await db.tripPhotoSync.where("tripId").equals(t.id).toArray(); await db.tripPhotoSync.where("tripId").equals(t.id).delete(); for (const ph of doomedPhotos) await recordDelete("tripPhotos", ph.id); await recordDelete("trips", t.id); props.onChanged(); } }}>Delete</button>
           </div>
-          <button type="button" class="mini danger" onClick={async () => { if (confirm(`Delete trip ${t.fromName} → ${t.toName}?`)) { await db.trips.delete(t.id); await db.tripAttachments.where("tripId").equals(t.id).delete(); const doomedPhotos = await db.tripPhotoSync.where("tripId").equals(t.id).toArray(); await db.tripPhotoSync.where("tripId").equals(t.id).delete(); for (const ph of doomedPhotos) await recordDelete("tripPhotos", ph.id); await recordDelete("trips", t.id); props.onChanged(); } }}>Delete</button>
         </article>
       ))}
       {viewingPhoto && (
@@ -2086,9 +2138,19 @@ function ExpensesScreen(props: { expenses: ExpenseRow[]; cars: CarRow[]; setting
         {editingId && <button type="button" data-testid="cancel-edit-expense" onClick={cancelEdit}>Cancel edit</button>}
       </div>
       {msg && <Toast msg={msg} clear={() => setMsg("")} />}
-      <p class="hint">Total (all expenses): <b>{fmtRs(total)}</b> · Petrol fills go here — a settlement counts them as Fuel, not Other. Toll still lives on the trip.</p>
-      <button type="button" onClick={async () => { await exportCsv("expenses"); }}>Export expenses CSV</button>
-      {props.expenses.length === 0 && <p class="hint">No expenses yet.</p>}
+      <div class="screen-head list-head">
+        <h3>All expenses</h3>
+        {props.expenses.length > 0 && <span class="count-pill">{props.expenses.length}</span>}
+        <button type="button" class="outline-btn" onClick={async () => { await exportCsv("expenses"); }}>Export expenses CSV</button>
+      </div>
+      <p class="stat-line">Total (all expenses): <b><Money n={total} /></b></p>
+      <InfoTip label="Petrol and toll"><p class="hint">Petrol fills go here — a settlement counts them as Fuel, not Other. Toll still lives on the trip.</p></InfoTip>
+      {props.expenses.length === 0 && (
+        <div class="empty">
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2" /><path d="M3 10h18M16 15h2" /></svg>
+          <p class="hint">No expenses yet.</p>
+        </div>
+      )}
       {props.expenses.length > 0 && (
         <div class="expense-sheet">
           {props.expenses.map((x) => {
@@ -2410,7 +2472,13 @@ function SettlementsScreen(props: { trips: TripRow[]; expenses: ExpenseRow[]; se
       <p class="hint" data-testid="settlement-cycle-line">Month {cyclePosition(props.carGivenOn).monthN} · Week {cyclePosition(props.carGivenOn).weekM} since the car was given ({fmtDateShort(props.carGivenOn)}) — this {preset === "month" ? "month" : preset === "week" ? "week" : "period"}: {fmtDateShort(start)} → {fmtDateShort(end)}</p>
       <p class="cycle-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" /><path d="M3 10h18M8 3v4M16 3v4" /></svg>{fmtDateShort(start)} → {fmtDateShort(end)}</p>
       <button type="button" class="collapse-toggle" data-testid="settlement-form-toggle" aria-expanded={!formCollapsed} onClick={() => setFormCollapsed(!formCollapsed)}>
-        {formCollapsed ? "▸" : "▾"} Settlement form — {fmtDateShort(start)} → {fmtDateShort(end)} · Total {totalNum !== null ? fmtRs(totalNum) : "—"} · Saving {calc ? fmtRs(calc.saving) : "—"} · Driver {calc ? fmtRs(calc.driverShare) : "—"} / Owner {calc ? fmtRs(calc.ownerShare) : "—"}
+        <span class="ct-head"><span class="vh">{formCollapsed ? "▸" : "▾"} </span><span class="ct-title">Settlement form</span><span class="ct-period"><span class="vh"> — </span>{fmtDateShort(start)} → {fmtDateShort(end)}</span><span class="chev" aria-hidden="true"><Chevron open={!formCollapsed} /></span></span>
+        <span class="ct-stats">
+          <span><small>Total</small> <b>{totalNum !== null ? fmtRs(totalNum) : "—"}</b></span>
+          <span><small>Saving</small> <b>{calc ? fmtRs(calc.saving) : "—"}</b></span>
+          <span><small>Driver</small> <b>{calc ? fmtRs(calc.driverShare) : "—"}</b></span>
+          <span><small>Owner</small> <b>{calc ? fmtRs(calc.ownerShare) : "—"}</b></span>
+        </span>
       </button>
       {!formCollapsed && (<>
       <div class="toggle">
@@ -2457,7 +2525,7 @@ function SettlementsScreen(props: { trips: TripRow[]; expenses: ExpenseRow[]; se
         </div>
         </>)}
       </div>
-      <p class="hint">Saving is auto-filled from total − expenses. Type the saving yourself and your number wins. Clear the field to go back to auto.</p>
+      <InfoTip label="How the saving fills in"><p class="hint">Saving is auto-filled from total − expenses. Type the saving yourself and your number wins. Clear the field to go back to auto.</p></InfoTip>
       {petrolFuel > 0 && <p class="hint">Fuel is from your petrol fills (actual) — not the trip estimate.</p>}
       {dupeCheck.length > 0 && <div class="warn">Data problem: {dupeCheck.length} trip/expense(s) appear in more than one settlement: {dupeCheck.join(", ")}. Do not save until this is fixed.</div>}
       <p class="hint">{freshTrips.length} trip(s), {freshExp.length} expense(s) in range, not yet settled. Total, fuel and other are filled from them — edit the numbers, or type the saving directly.</p>
@@ -2471,8 +2539,8 @@ function SettlementsScreen(props: { trips: TripRow[]; expenses: ExpenseRow[]; se
           <div><span>Saving</span><b>{fmtRs(calc.saving)}</b></div>
           <div><span>Driver %</span><b>{effPct !== null ? `${effPct}%` : "—"}</b></div>
           <div class="split-score">
-            <div class="split-driver"><span>Driver gets</span><b>{fmtRs(calc.driverShare)}</b></div>
-            <div class="split-owner"><span>Owner keeps</span><b>{fmtRs(calc.ownerShare)}</b></div>
+            <div class="split-driver"><span>Driver gets</span><b><Money n={calc.driverShare} /></b></div>
+            <div class="split-owner"><span>Owner keeps</span><b><Money n={calc.ownerShare} /></b></div>
           </div>
           {calc.negativeSavingWarning && <div class="warn">Warning: saving is negative (expenses are more than the total). Driver share is 0 by default — the owner absorbs the loss.</div>}
         </div>
@@ -2814,7 +2882,7 @@ function SummaryScreen(props: { trips: TripRow[]; settings: SettingsRow | null; 
       <p class="hint" data-testid="summary-cycle-line">Month {cyclePosition(props.carGivenOn).monthN} · Week {cyclePosition(props.carGivenOn).weekM} since the car was given ({fmtDateShort(props.carGivenOn)}){range ? ` · ${formatRangeShort(range)}` : ""}</p>
       <div class={t.netSaving < 0 ? "summary-hero negative" : "summary-hero"} data-testid="summary-hero">
         <div class="hero-label">Your saving so far</div>
-        <div class="hero-figure">{fmtRs(animNet)}</div>
+        <div class="hero-figure"><Money n={animNet} /></div>
         <div class="hero-strip">Owner keeps {fmtRs(t.ownerKeeps)} − Expenses {fmtRs(t.expensesCounted)}</div>
       </div>
       <div class="result summary-breakdown" data-testid="summary-result">
@@ -2974,7 +3042,7 @@ function MoreSection(props: { title: string; testId: string; summary?: string; d
         <button type="button" class="route-toggle" data-testid={props.testId} aria-expanded={open} onClick={toggle}>
           <span>{props.title}</span>
           {props.summary && <span class="route-summary">{props.summary}</span>}
-          <span class="chev" aria-hidden="true">{open ? "▾" : "▸"}</span>
+          <span class="chev" aria-hidden="true"><Chevron open={open} /></span>
         </button>
       </h2>
       {open && props.children}
@@ -3091,11 +3159,11 @@ function MoreScreen(props: { settings: SettingsRow | null; seedCount: number; on
         <label class="field"><span>Car given to the driver on</span>
           <input type="date" data-testid="car-given-on" value={props.settings?.carGivenOn ?? DEFAULT_CAR_GIVEN_ON} onChange={async (e) => { const v = (e.target as HTMLInputElement).value; if (!v) return; await db.settings.update("app", { carGivenOn: v, updatedAt: new Date().toISOString() }); props.onChanged(); }} />
         </label>
-        <p class="hint">Your month and week run from this day (24th → 23rd), not the calendar month. Change it only if the car was given on a different day.</p>
+        <InfoTip label="Why this date matters"><p class="hint">Your month and week run from this day (24th → 23rd), not the calendar month. Change it only if the car was given on a different day.</p></InfoTip>
         <NumField label="Reading when given" value={odoGiven} onChange={setOdoGiven} onBlur={() => saveOdo("given")} testId="odo-given" suffix="km" />
         <NumField label="Latest reading" value={odoLatest} onChange={setOdoLatest} onBlur={() => saveOdo("latest")} testId="odo-latest" suffix="km" />
         {props.settings?.odoLatestSetOn && <p class="hint">Latest reading noted on {props.settings.odoLatestSetOn}.</p>}
-        <p class="hint">The meter readings drive the Summary card: total km, total deal, the rate the deals actually achieved, and the saving at the intended rate.</p>
+        <InfoTip label="What the readings do"><p class="hint">The meter readings drive the Summary card: total km, total deal, the rate the deals actually achieved, and the saving at the intended rate.</p></InfoTip>
       </div>
       </MoreSection>
       <MoreSection title="Backup & restore" testId="more-backup" summary={lastBackup ? `Last backup: ${lastBackup}` : "No backup yet"}>
