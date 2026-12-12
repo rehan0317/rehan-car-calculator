@@ -170,7 +170,8 @@ input[type="text"], input[type="date"], input[type="number"], input[type="email"
 }
 input::placeholder { color: var(--on-surface-muted); opacity: 1; }
 input:focus-visible, select:focus-visible { outline: none; border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }
-input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(0.8); opacity: 0.8; padding: 4px; }
+input[type="date"] { padding-right: 8px; min-width: 0; }
+input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(0.8); opacity: 0.8; padding: 2px; margin-left: 2px; }
 input[type="file"] { font-size: var(--fs-body-m); color: var(--on-surface-variant); min-height: var(--touch); }
 input[type="file"]::file-selector-button { font: inherit; font-weight: 600; min-height: 40px; padding: 0 16px; margin-right: 12px; border-radius: var(--r-full); border: 1px solid var(--outline); background: transparent; color: var(--primary); }
 .affix-wrap { position: relative; display: block; }
@@ -183,12 +184,12 @@ button {
   border-radius: var(--r-full); border: 1px solid var(--outline); background: transparent; color: var(--primary);
   cursor: pointer; transition: transform 90ms var(--ease), background-color 120ms var(--ease), opacity 90ms var(--ease);
 }
-button:hover { background-color: rgba(255, 126, 95, 0.08); }
+@media (hover: hover) { button:hover { background-color: rgba(255, 126, 95, 0.08); } }
 button:active { transform: scale(0.98); }
 button:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 button:disabled { cursor: not-allowed; background: var(--surface-3); color: var(--on-surface-muted); border-color: transparent; }
 button.primary { background: var(--primary); color: var(--on-primary); border-color: var(--primary); font-weight: 700; font-size: var(--fs-body); min-height: 52px; }
-button.primary:hover { background: var(--primary-press); }
+@media (hover: hover) { button.primary:hover { background: var(--primary-press); } }
 button.primary:disabled { background: var(--surface-3); border-color: var(--surface-3); color: var(--on-surface-muted); }
 .outline-btn { background: transparent; border: 1px solid var(--outline); color: var(--primary); font-weight: 600; min-height: 40px; padding: 0 var(--s4); position: relative; }
 .outline-btn::after { content: ""; position: absolute; inset: -4px 0; }
