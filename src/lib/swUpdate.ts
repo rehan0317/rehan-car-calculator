@@ -55,19 +55,66 @@ export function watchServiceWorkerUpdate(onUpdateReady: () => void): () => void 
   };
 }
 
-/** Force one update check right now. True when a new worker is already
- * installing/waiting; the watcher still raises the banner when it finishes
- * installing, so a "false" here only means "nothing found yet". */
-export async function forceUpdateCheck(): Promise<boolean> {
-  if (!("serviceWorker" in navigator)) return false;
+export type UpdateCheckResult = "latest" | "ready" | "downloading" | "timeout" | "unsupported";
+
+/** Force one update check right now — and ALWAYS finish (2026-12-13).
+ *
+ *  Bug seen on the live app: "Checking for update…" never ended.
+ *  reg.update() only resolves after the new worker has finished
+ *  INSTALLING, and installing means precaching ~21 MB of seed data; on a
+ *  slow connection that takes minutes, or never ends offline. Now the
+ *  check races three things and settles on the first:
+ *  - a worker already waiting → "ready" (show Reload),
+ *  - `updatefound` / an installing worker → "downloading" (the banner
+ *    appears by itself once it is installed),
+ *  - update() resolved with nothing new → "latest",
+ *  - nothing within `timeoutMs` → "timeout" (honest message, retry).
+ *  `container` is injectable for unit tests. */
+export async function checkForUpdate(
+  container: { getRegistration: () => Promise<any> } | undefined = typeof navigator !== "undefined" && "serviceWorker" in navigator ? navigator.serviceWorker : undefined,
+  timeoutMs = 12_000,
+): Promise<UpdateCheckResult> {
+  if (!container) return "unsupported";
+  let reg: any;
   try {
-    const reg = await navigator.serviceWorker.getRegistration();
-    if (!reg) return false;
-    await reg.update();
-    return !!(reg.waiting || reg.installing);
+    reg = await withTimeout(container.getRegistration(), timeoutMs);
   } catch {
-    return false;
+    return "timeout";
   }
+  if (!reg) return "unsupported";
+  if (reg.waiting) return "ready";
+  if (reg.installing) return "downloading";
+  return new Promise<UpdateCheckResult>((resolve) => {
+    let done = false;
+    const finish = (r: UpdateCheckResult) => {
+      if (done) return;
+      done = true;
+      clearTimeout(timer);
+      try { reg.removeEventListener?.("updatefound", onFound); } catch { /* ignore */ }
+      resolve(r);
+    };
+    const onFound = () => finish(reg.waiting ? "ready" : "downloading");
+    const timer = setTimeout(() => finish(reg.waiting ? "ready" : reg.installing ? "downloading" : "timeout"), timeoutMs);
+    try { reg.addEventListener?.("updatefound", onFound); } catch { /* ignore */ }
+    Promise.resolve()
+      .then(() => reg.update())
+      .then(() => finish(reg.waiting ? "ready" : reg.installing ? "downloading" : "latest"))
+      .catch(() => finish(reg.waiting ? "ready" : "timeout"));
+  });
+}
+
+function withTimeout<T>(p: Promise<T>, ms: number): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error("timeout")), ms);
+    p.then((v) => { clearTimeout(t); resolve(v); }, (e) => { clearTimeout(t); reject(e); });
+  });
+}
+
+/** Old boolean form, kept for callers: true when a new worker is
+ *  installing or waiting. */
+export async function forceUpdateCheck(): Promise<boolean> {
+  const r = await checkForUpdate();
+  return r === "ready" || r === "downloading";
 }
 
 /** Tell the waiting worker to take over, then reload once it does. */

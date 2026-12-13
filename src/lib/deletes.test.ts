@@ -29,8 +29,8 @@ async function loadDevice(d: Dump | null) {
   if (!d) return;
   for (const t of db.tables) if (d[t.name]?.length) await t.bulkPut(d[t.name]);
 }
-const trip = (id: string, extra: any = {}) => ({ id, date: "2026-12-10", carId: "", fromName: "Chichawatni", toName: "Lahore", totalKm: 482, toll: 940, totalQuote: 21666, createdAt: "2026-12-10T08:00:00.000Z", updatedAt: "2026-12-10T08:00:00.000Z", ...extra });
-const expense = (id: string, amount = 1000) => ({ id, date: "2026-12-10", carId: "", carName: "", category: "oil", amount, allowable: true, note: "Oil", createdAt: "2026-12-10T09:00:00.000Z" });
+const trip = (id: string, extra: any = {}): any => ({ id, date: "2026-12-10", carId: "", fromName: "Chichawatni", toName: "Lahore", totalKm: 482, toll: 940, totalQuote: 21666, createdAt: "2026-12-10T08:00:00.000Z", updatedAt: "2026-12-10T08:00:00.000Z", ...extra });
+const expense = (id: string, amount = 1000): any => ({ id, date: "2026-12-10", carId: "", carName: "", category: "oil", amount, allowable: true, note: "Oil", createdAt: "2026-12-10T09:00:00.000Z" });
 const cloudHas = (col: string, id: string) => cloud.has(`users/${UID}/${col}/${id}`);
 
 beforeEach(async () => {

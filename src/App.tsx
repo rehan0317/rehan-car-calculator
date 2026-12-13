@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
-import { currentAuthUid, logInWithEmail, logOut, signUpWithEmail, watchAuth, type AuthUserInfo } from "./lib/auth";
-import { authErrorMessage, getLastSyncAt, recordDelete, syncNow, MAX_PHOTO_SYNC_CHARS } from "./lib/sync";
+import { currentAuthUid, logInWithEmail, logOut, sendPasswordReset, signUpWithEmail, watchAuth, type AuthUserInfo } from "./lib/auth";
+import { AutoSync, statusView, type SyncState as AutoSyncState } from "./lib/autoSync";
+import { announceUndo, deleteCustomPlace as deleteCustomPlaceUndoable, deleteExpense, deleteSettlement as deleteSettlementUndoable, deleteTrip, emitUndone, onUndoable, onUndone, putSynced, putWithUndo, resetRouteOverride, undoBundle, UNDO_WINDOW_MS, type UndoBundle } from "./lib/deletes";
+import { authErrorMessage, countUnsynced, getLastSyncAt, recordDelete, syncNow, MAX_PHOTO_SYNC_CHARS } from "./lib/sync";
 import { calcQuoteV2, calcManualSettlement, findDoubleCountedIds, haversineKm, parseInput, roundPKR, round2, settlementPrefill, type QuoteV2Input } from "./lib/calc";
 import { db, getSettings, requestPersistence, todayISO, uid, daysSince, APP_VERSION, SCHEMA_VERSION, type CarRow, type DriverRow, type ExpenseRow, type RouteOverrideRow, type SettlementRow, type SettingsRow, type TaughtAnswerRow, type TripRow } from "./lib/db";
 import { periodRange, summarize, type SummaryPeriod } from "./lib/summary";
@@ -8,10 +10,10 @@ import { computeOdometer, pendingStats, roundRate, settledTripIds } from "./lib/
 import { cycleMonthRange, cyclePosition, cycleWeekRange, formatRangeShort, DEFAULT_CAR_GIVEN_ON } from "./lib/cycle";
 import { loadPlaces, loadSeedRoutes, resolveRoute, liveLookupKm, routeId, invalidatePlacesCache, placeType, placeLocation, type Place, type ResolvedRoute, type SeedRoute } from "./lib/routes";
 import { normalise, searchPlaces } from "./lib/search";
-import { applyBackup, buildBackup, downloadText, exportCsv, shareBackup, validateBackup, type BackupFile } from "./lib/backup";
+import { applyBackup, buildBackup, deletedRowsInBackup, downloadText, exportCsv, hasUserData, listLocalSnapshots, restoreLocalSnapshot, saveLocalSnapshot, shareBackup, validateBackup, type BackupFile, type SnapshotInfo } from "./lib/backup";
 import { loadQuoteDraft, saveQuoteDraft, type QuoteDraft } from "./lib/quoteDraft";
 import { fetchLatestPetrolPrice } from "./lib/petrol";
-import { watchServiceWorkerUpdate, applyServiceWorkerUpdate, forceUpdateCheck } from "./lib/swUpdate";
+import { watchServiceWorkerUpdate, applyServiceWorkerUpdate, checkForUpdate } from "./lib/swUpdate";
 import { buildTimeISO, formatBuildStamp } from "./lib/version";
 import { handleHelperMessage, resolveHelperAction, createHelperContext, HELPER_CHIPS, UNKNOWN_TEXT, type HelperAction, type HelperContext, type HelperData, type PendingCommand } from "./lib/assistant";
 
@@ -25,6 +27,13 @@ const fmtDateShort = (iso: string) => { const [y, m, d] = iso.split("-").map(Num
  *  small quiet prefix and the digits carry the weight, so a glance reads
  *  the number. textContent stays exactly fmtRs(n) ("Rs 21,666"), so every
  *  copy, search and test sees the same string as before. */
+/** Money that counts up/down to its new value (2026-12-13, alive UI):
+ *  350 ms ease-out via useAnimatedNumber; instant under reduced motion. */
+function CountMoney(props: { n: number; class?: string }) {
+  const v = useAnimatedNumber(props.n);
+  return <Money n={v} class={props.class ? `count-up ${props.class}` : "count-up"} />;
+}
+
 function Money(props: { n: number; class?: string }) {
   const s = fmtRs(props.n);
   return <span class={props.class ? `money ${props.class}` : "money"}><span class="money-cur">Rs</span>{" "}{s.slice(3)}</span>;
@@ -485,11 +494,71 @@ export default function App() {
   const [usage, setUsage] = useState<Map<string, number>>(new Map());
   const [seedCount, setSeedCount] = useState(0);
   const [loadError, setLoadError] = useState("");
+  const [loaded, setLoaded] = useState(false);
   // Cloud sync (2026-11-23): email+password login + Firestore. Offline-first
   // stays — the app works fully signed out; sync only runs when signed in.
+  // 2026-12-13: WHEN a sync runs is owned by the AutoSync controller
+  // (lib/autoSync.ts): on sign-in / app open, back online, back in view,
+  // 4 s after any change, retry with backoff — never blocking the UI.
   const [authUser, setAuthUser] = useState<{ uid: string; email: string | null } | null>(null);
-  const [syncStatus, setSyncStatus] = useState("");
-  const syncTimer = useRef<number | null>(null);
+  const [sync, setSync] = useState<AutoSyncState | null>(null);
+  const [nowTick, setNowTick] = useState(Date.now());
+  const [undos, setUndos] = useState<Array<{ b: UndoBundle; until: number }>>([]);
+  const [focusAccount, setFocusAccount] = useState(0);
+  const refreshRef = useRef<(fromSync?: boolean) => Promise<void>>(async () => {});
+  const ctl = useRef<AutoSync | null>(null);
+  if (!ctl.current) {
+    ctl.current = new AutoSync({
+      sync: (uid) => syncNow(uid),
+      isOnline: () => (typeof navigator === "undefined" ? true : navigator.onLine !== false),
+      now: () => Date.now(),
+      setTimer: (fn, ms) => window.setTimeout(fn, ms),
+      clearTimer: (h) => window.clearTimeout(h as number),
+      onState: (st) => setSync(st),
+      onSynced: () => { void refreshRef.current(true); },
+      hasSyncedBefore: async (uid) => (await db.meta.get("sync:uid"))?.value === uid,
+      beforeFirstSync: async () => {
+        // Safety net: the first sync of an account on a phone that already
+        // holds data keeps a local copy first (More > Backup & restore >
+        // Safety copies), so a surprise merge can be undone.
+        try { if (await hasUserData()) await saveLocalSnapshot("Before the first sync on this phone"); } catch { /* storage full — sync anyway, it never deletes untombstoned rows */ }
+      },
+    });
+  }
+  useEffect(() => {
+    const c = ctl.current!;
+    const on = () => c.goOnline();
+    const off = () => c.goOffline();
+    const vis = () => { if (document.visibilityState === "visible") c.appVisible(); };
+    window.addEventListener("online", on);
+    window.addEventListener("offline", off);
+    document.addEventListener("visibilitychange", vis);
+    const tick = window.setInterval(() => setNowTick(Date.now()), 30_000);
+    return () => { window.removeEventListener("online", on); window.removeEventListener("offline", off); document.removeEventListener("visibilitychange", vis); window.clearInterval(tick); c.dispose(); };
+  }, []);
+  // Undo snackbar (2026-12-13): every delete announces an UndoBundle. The
+  // change-sync is held until the undo window ends, so a tombstone only
+  // reaches the cloud once the owner had his chance to undo (and an undo
+  // after a sync still wins — see lib/tombstones.ts).
+  useEffect(() => onUndoable((b) => {
+    const until = Date.now() + UNDO_WINDOW_MS;
+    setUndos((cur) => [...cur, { b, until }].slice(-3));
+    ctl.current?.hold(until);
+  }), []);
+  const dropUndo = (id: string) => {
+    setUndos((cur) => {
+      const next = cur.filter((u) => u.b.id !== id);
+      if (!next.length) ctl.current?.release();
+      return next;
+    });
+  };
+  const doUndo = async (b: UndoBundle) => {
+    dropUndo(b.id);
+    await undoBundle(b);
+    emitUndone(b);
+    await refresh();
+  };
+  const syncStatus = sync ? statusView(sync, nowTick).text : "";
   // Update banner (2026-11-23): the PWA only checked for a new service
   // worker on load, so the owner had to refresh again and again to see a
   // deploy. The watcher checks while the app is open; one tap applies it.
@@ -502,28 +571,14 @@ export default function App() {
     setTrips(await db.trips.orderBy("date").reverse().toArray());
     setExpenses(await db.expenses.orderBy("date").reverse().toArray());
     setSeedCount((await loadSeedRoutes()).length);
-    // Debounced auto-sync: 10s after the last local change, push it up
-    // (only when signed in, and never re-triggered by a sync's own refresh).
-    if (!fromSync && authUser) {
-      if (syncTimer.current) window.clearTimeout(syncTimer.current);
-      const uid = authUser.uid;
-      syncTimer.current = window.setTimeout(() => {
-        if (currentAuthUid() === uid) runSync(uid);
-      }, 10000);
-    }
+    setLoaded(true);
+    // Debounced auto-backup after any local change (never re-triggered by
+    // a sync's own refresh). Signed out, the controller ignores it.
+    if (!fromSync) ctl.current?.notifyChange();
   };
+  refreshRef.current = refresh;
 
-  const runSync = async (uid: string) => {
-    setSyncStatus("Syncing…");
-    try {
-      const r = await syncNow(uid);
-      const at = new Date().toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
-      setSyncStatus(`Synced ${at} · ${r.uploaded} up · ${r.downloaded} down${r.deleted ? ` · ${r.deleted} deleted` : ""}`);
-      await refresh(true);
-    } catch (e) {
-      setSyncStatus("Sync failed — check internet, then tap Sync now.");
-    }
-  };
+  const runSync = async () => { await ctl.current?.syncNowManual(); };
 
   // Signed-in state drives sync: on sign-in (or on app start when the
   // login is remembered) the phone's data syncs up first, then downloads.
@@ -532,15 +587,10 @@ export default function App() {
   useEffect(() => {
     let unsub: (() => void) | null = null;
     let cancelled = false;
+    getLastSyncAt().then((last) => { if (!ctl.current?.current.email) setSync((st) => st ?? { phase: "signedOut", email: null, lastSyncAt: last, pending: false, failures: 0, nextRetryAt: null, lastResult: null, error: null }); }).catch(() => {});
     watchAuth(async (u: AuthUserInfo | null) => {
       setAuthUser(u ? { uid: u.uid, email: u.email } : null);
-      if (u) {
-        const last = await getLastSyncAt();
-        setSyncStatus(last ? `Signed in — last synced ${last.slice(0, 16).replace("T", " ")}` : "Signed in — first sync…");
-        await runSync(u.uid);
-      } else {
-        setSyncStatus("");
-      }
+      ctl.current?.setUser(u ? { uid: u.uid, email: u.email } : null, await getLastSyncAt());
     }).then((off) => { if (cancelled) off(); else unsub = off; }).catch(() => { /* offline first load: stays signed out, app works */ });
     return () => { cancelled = true; unsub?.(); };
   }, []);
@@ -591,17 +641,29 @@ export default function App() {
       <header class="appbar">
         <span class="appbar-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16.5h14M6.2 11l1.6-4.2A2 2 0 0 1 9.7 5.5h4.6a2 2 0 0 1 1.9 1.3L17.8 11" /><path d="M4 16.5v-3.2A2.3 2.3 0 0 1 6.3 11h11.4a2.3 2.3 0 0 1 2.3 2.3v3.2" /><path d="M6 16.5V19M18 16.5V19" /><circle cx="7.5" cy="13.8" r=".6" fill="currentColor" /><circle cx="16.5" cy="13.8" r=".6" fill="currentColor" /></svg></span>
         <div class="appbar-title"><h1>Rehan Car Calculator</h1><span class="appbar-loc"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z" fill="currentColor" /><circle cx="12" cy="9" r="2.5" fill="var(--surface)" /></svg>Chichawatni</span></div>
-        {backupStale && tab !== "more" && (
+        {/* Backup chip (2026-12-13). Signed out: the one-tap file-backup
+            pill stays exactly as before while the file backup is stale;
+            otherwise a small "Not backed up" nudge opens the account.
+            Signed in: the live cloud-backup state (tap to retry on error). */}
+        {!authUser && backupStale && tab !== "more" ? (
           <button type="button" class="backup-pill" data-testid="backup-pill" onClick={doBackupNow} title="Download a backup copy now"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14" /></svg>{backupAge === null ? <>Backup<span class="pill-extra"> now</span></> : `Backup · ${backupAge}d`}</button>
-        )}
+        ) : (sync && (authUser || trips.length + expenses.length > 0)) ? (
+          <SyncChip view={statusView(sync, nowTick, { hasData: trips.length + expenses.length > 0 })} onTap={(action) => {
+            if (action === "retry") void runSync();
+            else if (action === "signin") { setTab("more"); setFocusAccount((n) => n + 1); }
+            else setTab("more");
+          }} />
+        ) : null}
       </header>
       {loadError && <div class="warn" role="alert">Could not load saved routes: {loadError}. Manual km entry still works.</div>}
+      <div class="tab-view" key={tab} data-loaded={loaded ? "1" : "0"}>
       {tab === "quote" && <QuoteScreen places={places} cars={cars} settings={settings} usage={usage} bumpUsage={bumpUsage} onSaved={refresh} onReloadPlaces={reloadPlaces} onSettingsChanged={refresh} />}
-      {tab === "trips" && <TripsScreen trips={trips} settings={settings} onChanged={refresh} setTab={setTab} />}
+      {tab === "trips" && <TripsScreen trips={trips} settings={settings} onChanged={refresh} setTab={setTab} loaded={loaded} />}
       {tab === "expenses" && <ExpensesScreen expenses={expenses} cars={cars} settings={settings} onChanged={refresh} />}
       {tab === "settlements" && <SettlementsScreen trips={trips} expenses={expenses} settings={settings} carGivenOn={settings?.carGivenOn ?? DEFAULT_CAR_GIVEN_ON} onChanged={refresh} />}
       {tab === "summary" && <SummaryScreen trips={trips} settings={settings} expenses={expenses} carGivenOn={settings?.carGivenOn ?? DEFAULT_CAR_GIVEN_ON} onChanged={refresh} />}
-      {tab === "more" && <MoreScreen settings={settings} seedCount={seedCount} onChanged={refresh} setTab={setTab} authUser={authUser} syncStatus={syncStatus} onSyncNow={async () => { if (authUser) await runSync(authUser.uid); }} />}
+      {tab === "more" && <MoreScreen settings={settings} seedCount={seedCount} onChanged={refresh} setTab={setTab} authUser={authUser} syncStatus={syncStatus} onSyncNow={runSync} sync={sync} nowTick={nowTick} focusAccount={focusAccount} hasData={trips.length + expenses.length > 0} />}
+      </div>
       <nav class="bottombar" aria-label="Sections">
         <button class={tab === "quote" ? "active" : ""} aria-current={tab === "quote" ? "page" : undefined} onClick={() => setTab("quote")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z" /><path d="M9 8h6M9 12h6" /></svg></span><span class="nav-label">Quote</span></button>
         <button class={tab === "trips" ? "active" : ""} aria-current={tab === "trips" ? "page" : undefined} onClick={() => setTab("trips")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5" /><circle cx="18" cy="5" r="2.5" /><path d="M8.5 19H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5" /></svg></span><span class="nav-label">Trips</span></button>
@@ -614,6 +676,11 @@ export default function App() {
         <div class="update-banner" data-testid="update-banner" role="status">
           <span>A new version is ready.</span>
           <button type="button" class="primary" data-testid="update-now" onClick={() => applyServiceWorkerUpdate()}>Update now</button>
+        </div>
+      )}
+      {undos.length > 0 && (
+        <div class="snack-stack" aria-live="polite">
+          {undos.map((u) => <UndoSnack key={u.b.id} label={u.b.label} until={u.until} onUndo={() => doUndo(u.b)} onExpire={() => dropUndo(u.b.id)} />)}
         </div>
       )}
       <HelperChat trips={trips} expenses={expenses} settings={settings} syncStatus={syncStatus} places={places} onChanged={refresh} />
@@ -797,16 +864,10 @@ function HelperChat(props: { trips: TripRow[]; expenses: ExpenseRow[]; settings:
     setPendingConfirm(null);
     if (!a) return;
     if (a.type === "deleteTrip") {
-      await db.trips.delete(a.id);
-      await db.tripAttachments.where("tripId").equals(a.id).delete();
-      const doomedPhotos = await db.tripPhotoSync.where("tripId").equals(a.id).toArray();
-      await db.tripPhotoSync.where("tripId").equals(a.id).delete();
-      for (const ph of doomedPhotos) await recordDelete("tripPhotos", ph.id);
-      await recordDelete("trips", a.id);
+      announceUndo(await deleteTrip(a.id));
       say("Trip deleted.");
     } else if (a.type === "deleteExpense") {
-      await db.expenses.delete(a.id);
-      await recordDelete("expenses", a.id);
+      announceUndo(await deleteExpense(a.id));
       say("Expense deleted.");
     }
     props.onChanged();
@@ -969,6 +1030,13 @@ function QuoteScreen(props: {
   const [customPlaces, setCustomPlaces] = useState<any[]>([]);
   const loadCustomPlaces = () => db.placesCustom.toArray().then(setCustomPlaces);
   useEffect(() => { loadCustomPlaces(); }, []);
+  // After an Undo (place / km reset), reload the place + route caches.
+  useEffect(() => onUndone(async () => {
+    invalidatePlacesCache();
+    await props.onReloadPlaces();
+    await loadCustomPlaces();
+    void refreshPickerRoutes();
+  }), []);
   const [openPicker, setOpenPicker] = useState<"from" | "to" | null>(null);
   // Offline route facts for the Maps-style picker rows/place sheet:
   // seed routes merged with the owner's overrides (override wins,
@@ -1370,7 +1438,7 @@ function QuoteScreen(props: {
       setSavedMsg(`That km is far from the saved route (${Math.round(route.seedKm)} km) — used for this quote only, not saved.`);
       return;
     }
-    await db.routeOverrides.put({ routeId: route.id, fromId: route.fromId, fromName: route.fromName, toId: route.toId, toName: route.toName, km: oneWayKm, source: `User override, edited ${todayISO()}`, deleted: false, updatedAt: new Date().toISOString() });
+    await putSynced("routeOverrides", { routeId: route.id, fromId: route.fromId, fromName: route.fromName, toId: route.toId, toName: route.toName, km: oneWayKm, source: `User override, edited ${todayISO()}`, deleted: false, updatedAt: new Date().toISOString() });
     void refreshPickerRoutes();
     setSavedMsg("Route km override saved. Seed route unchanged.");
   };
@@ -1384,8 +1452,7 @@ function QuoteScreen(props: {
     setKmText(null);
     setTotalOverride("");
     if (route.isOverride) {
-      await db.routeOverrides.delete(route.id);
-      await recordDelete("routeOverrides", route.id);
+      announceUndo(await resetRouteOverride(route.id, "Km reset to the saved road km"));
     }
     const r = await resolveRoute(route.fromId, route.toId, places);
     if (r && !r.isDeleted) {
@@ -1456,7 +1523,7 @@ function QuoteScreen(props: {
     const id = `custom-${uid()}`;
     await db.placesCustom.add({ id, name, aliases: [], category: "custom", createdAt: new Date().toISOString() });
     if (km !== null && from) {
-      await db.routeOverrides.put({ routeId: routeId(from.id, id), fromId: from.id, fromName: from.name, toId: id, toName: name, km, source: `Manual, entered by user ${todayISO()}`, deleted: false, updatedAt: new Date().toISOString() });
+      await putSynced("routeOverrides", { routeId: routeId(from.id, id), fromId: from.id, fromName: from.name, toId: id, toName: name, km, source: `Manual, entered by user ${todayISO()}`, deleted: false, updatedAt: new Date().toISOString() });
     }
     setCustomPlaceName(""); setCustomPlaceKm(""); setCustomPlaceMsg("Place added. Pick it in the To field.");
     invalidatePlacesCache();
@@ -1466,20 +1533,10 @@ function QuoteScreen(props: {
   };
 
   const deleteCustomPlace = async (p: any) => {
-    await db.placesCustom.delete(p.id);
-    // Tombstone everything this place owns so sync never resurrects it
-    // (2026-11-25: this delete had no recordDelete — a deleted custom
-    // place came back on the next sync). Ids are uid()-based, so a later
-    // re-add gets fresh ids and no stale tombstone can hit it.
-    const doomedRoutes = await db.routeOverrides.filter((o: any) => o.toId === p.id).toArray();
-    // routeOverrides is keyed by routeId only (no toId index), so the
-    // manual route is dropped with a filter scan, not a where().
-    await db.routeOverrides.filter((o: any) => o.toId === p.id).delete();
-    const doomedAliases = await db.placeAliases.where("placeId").equals(p.id).toArray();
-    await db.placeAliases.where("placeId").equals(p.id).delete();
-    await recordDelete("placesCustom", p.id);
-    for (const o of doomedRoutes) await recordDelete("routeOverrides", o.routeId);
-    for (const a of doomedAliases) await recordDelete("placeAliases", a.id);
+    // Tombstones everything this place owns (place, its manual routes,
+    // its aliases) so sync never resurrects it — and keeps the full
+    // before-state for the Undo snackbar (lib/deletes.ts, 2026-12-13).
+    announceUndo(await deleteCustomPlaceUndoable(p.id, `Place deleted · ${p.name}`));
     if (to?.id === p.id) setTo(null);
     if (from?.id === p.id) setFrom(null);
     invalidatePlacesCache();
@@ -1697,7 +1754,7 @@ function QuoteScreen(props: {
             <div><span>{result?.manualAmount != null ? "Rent (agreed)" : "Rent"}</span><b>{result ? fmtRs(result.rent) : "—"}</b></div>
           </div>
           <div class="receipt-footer">
-            <div class="bill"><span>{result?.manualAmount != null ? "Total bill (manual)" : "Total bill"}</span><b>{result ? <Money n={result.totalBill} /> : "—"}</b></div>
+            <div class="bill"><span>{result?.manualAmount != null ? "Total bill (manual)" : "Total bill"}</span><b>{result ? <CountMoney n={result.totalBill} /> : "—"}</b></div>
             {result?.manualAmount != null && result.manualDiff !== null && (
               <div class="manual-diff" data-testid="manual-diff">
                 <span>{result.manualDiff === 0
@@ -1781,7 +1838,7 @@ function QuoteScreen(props: {
 
 // ---------------- Trips ----------------
 
-function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; onChanged: () => void; setTab: (t: "quote" | "trips" | "expenses" | "settlements" | "summary" | "more") => void }) {
+function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; onChanged: () => void; setTab: (t: "quote" | "trips" | "expenses" | "settlements" | "summary" | "more") => void; loaded?: boolean }) {
   const [q, setQ] = useState("");
   const [msg, setMsg] = useState("");
   // Manual trip entry (follow-up round 2026-11-23; detailing expanded
@@ -2014,7 +2071,10 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
         </>)}
       </div>
       {msg && <Toast msg={msg} clear={() => setMsg("")} />}
-      {props.trips.length === 0 && (
+      {props.loaded === false && props.trips.length === 0 && (
+        <div data-testid="trips-skeleton" aria-hidden="true">{[0, 1, 2].map((i) => <div class="skeleton-card" key={i}><span class="sk-line w60" /><span class="sk-line w90" /><span class="sk-line w40" /></div>)}</div>
+      )}
+      {props.loaded !== false && props.trips.length === 0 && (
         <div class="empty">
           <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg>
           <b>No trips yet</b>
@@ -2034,7 +2094,13 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
             {t.manualAmount != null && <span class="badge-manual" data-testid="trip-manual-tag">manual</span>}
             {(photoCounts.get(t.id) ?? 0) > 0 && <button type="button" class="mini" onClick={() => viewPhoto(t.id)}>Photo ({photoCounts.get(t.id)})</button>}
             <span class="spacer" />
-            <button type="button" class="mini danger trip-delete" onClick={async () => { if (confirm(`Delete trip ${t.fromName} → ${t.toName}?`)) { await db.trips.delete(t.id); await db.tripAttachments.where("tripId").equals(t.id).delete(); const doomedPhotos = await db.tripPhotoSync.where("tripId").equals(t.id).toArray(); await db.tripPhotoSync.where("tripId").equals(t.id).delete(); for (const ph of doomedPhotos) await recordDelete("tripPhotos", ph.id); await recordDelete("trips", t.id); props.onChanged(); } }}>Delete</button>
+            <button type="button" class="mini danger trip-delete" data-testid="delete-trip" onClick={async () => {
+              // 2026-12-13: no browser popup — delete at once, with a 15 s
+              // Undo snackbar that puts the trip, its photos and their
+              // synced copies back (lib/deletes.ts).
+              announceUndo(await deleteTrip(t.id, `Trip deleted · ${t.toName}`));
+              props.onChanged();
+            }}>Delete</button>
           </div>
         </article>
       ))}
@@ -2078,7 +2144,6 @@ function ExpensesScreen(props: { expenses: ExpenseRow[]; cars: CarRow[]; setting
   const [category, setCategory] = useState<ExpenseRow["category"]>("maintenance");
   const [note, setNote] = useState("");
   const [msg, setMsg] = useState("");
-  const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
   // Edit (2026-11-23, owner's request): like Settlement Edit — an Edit
   // button per row loads that expense into the form; Save becomes "Save
   // changes"; Cancel restores a blank form. db.expenses.update only
@@ -2090,7 +2155,7 @@ function ExpensesScreen(props: { expenses: ExpenseRow[]; cars: CarRow[]; setting
   const startEdit = (x: ExpenseRow) => {
     setEditingId(x.id);
     setAmount(String(x.amount)); setCategory(x.category); setDate(x.date); setNote(x.note);
-    setConfirmDeleteId(null); setMsg("");
+    setMsg("");
   };
   const cancelEdit = () => {
     setEditingId(null);
@@ -2146,7 +2211,7 @@ function ExpensesScreen(props: { expenses: ExpenseRow[]; cars: CarRow[]; setting
         {props.expenses.length > 0 && <span class="count-pill">{props.expenses.length}</span>}
         <button type="button" class="outline-btn" onClick={async () => { await exportCsv("expenses"); }}>Export expenses CSV</button>
       </div>
-      <p class="stat-line">Total (all expenses): <b><Money n={total} /></b></p>
+      <p class="stat-line">Total (all expenses): <b><CountMoney n={total} /></b></p>
       <InfoTip label="Petrol and toll"><p class="hint">Petrol fills go here — a settlement counts them as Fuel, not Other. Toll still lives on the trip.</p></InfoTip>
       {props.expenses.length === 0 && (
         <div class="empty">
@@ -2169,10 +2234,7 @@ function ExpensesScreen(props: { expenses: ExpenseRow[]; cars: CarRow[]; setting
               <span class="expense-main"><b>{x.category}</b><span>{x.note || "—"}</span><small>{x.date}{litres !== null ? ` · ≈ ${litres} L` : ""}</small></span>
               <b class="expense-amount">{fmtRs(x.amount)}</b>
               <button type="button" class="icon-btn" data-testid="edit-expense" aria-label="Edit expense" onClick={() => startEdit(x)}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z" /></svg></button>
-              <button type="button" class="icon-btn" data-testid="delete-expense" aria-label="Delete expense" onClick={() => setConfirmDeleteId(x.id)}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M6.5 7l1 13h9l1-13" /></svg></button>
-              {confirmDeleteId === x.id && (
-                <span class="row-confirm">Delete this expense? <button type="button" class="mini danger" data-testid="confirm-delete-expense" onClick={async () => { await db.expenses.delete(x.id); await recordDelete("expenses", x.id); setConfirmDeleteId(null); props.onChanged(); }}>Yes, delete</button>{" "}<button type="button" class="mini" data-testid="cancel-delete-expense" onClick={() => setConfirmDeleteId(null)}>Cancel</button></span>
-              )}
+              <button type="button" class="icon-btn" data-testid="delete-expense" aria-label="Delete expense" onClick={async () => { if (editingId === x.id) cancelEdit(); announceUndo(await deleteExpense(x.id)); props.onChanged(); }}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M6.5 7l1 13h9l1-13" /></svg></button>
             </article>
             );
           })}
@@ -2454,9 +2516,9 @@ function SettlementsScreen(props: { trips: TripRow[]; expenses: ExpenseRow[]; se
   };
 
   const deleteSettlement = async (id: string) => {
-    await db.settlements.delete(id);
-    await db.settlementEdits.where("settlementId").equals(id).delete();
-    await recordDelete("settlements", id);
+    // 2026-12-13: settlement + its edit history, each tombstoned (the
+    // edit rows used to come back from the cloud), with Undo.
+    announceUndo(await deleteSettlementUndoable(id));
     if (id === editingId) { preEdit.current = null; setEditingId(null); }
     setConfirmDeleteId(null);
     setMsg("Settlement deleted. Its trips and expenses are unsettled again and can be settled again.");
@@ -2584,10 +2646,7 @@ function SettlementsScreen(props: { trips: TripRow[]; expenses: ExpenseRow[]; se
               <div class="hist-footer">
                 <button type="button" class="mini" data-testid="edit-settlement" onClick={() => startEdit(s)}>Edit</button>
                 <span class="spacer" />
-                <button type="button" class="mini danger" data-testid="delete-settlement" onClick={() => setConfirmDeleteId(s.id)}>Delete</button>
-                {confirmDeleteId === s.id && (
-                  <span> Delete this settlement? <button type="button" class="mini danger" data-testid="confirm-delete-settlement" onClick={() => deleteSettlement(s.id)}>Yes, delete</button>{" "}<button type="button" class="mini" data-testid="cancel-delete-settlement" onClick={() => setConfirmDeleteId(null)}>Cancel</button></span>
-                )}
+                <button type="button" class="mini danger" data-testid="delete-settlement" onClick={() => deleteSettlement(s.id)}>Delete</button>
               </div>
             </article>
           );
@@ -2957,25 +3016,69 @@ function SummaryScreen(props: { trips: TripRow[]; settings: SettingsRow | null; 
 
 // ---------------- More: Saved Routes + Backup/Restore + About ----------------
 
-// ---------------- Account & sync (2026-11-23) ----------------
+// ---------------- Backup chip + Undo snackbar (2026-12-13) ----------------
+function SyncChip(props: { view: ReturnType<typeof statusView>; onTap: (action: "retry" | "signin" | "none") => void }) {
+  const v = props.view;
+  return (
+    <button type="button" class={`sync-chip tone-${v.tone}`} data-testid="sync-chip" data-tone={v.tone} title={v.text} aria-label={v.text} onClick={() => props.onTap(v.action)}>
+      <span class="sync-dot" aria-hidden="true" />
+      <span class="sync-chip-text">{v.chip}</span>
+    </button>
+  );
+}
+
+/** One snackbar per delete, above the bottom bar: label, a visible
+ *  countdown (seconds + a shrinking bar) and UNDO. Several quick deletes
+ *  stack (newest at the bottom, max 3), each with its own timer. */
+function UndoSnack(props: { label: string; until: number; onUndo: () => void; onExpire: () => void }) {
+  const [left, setLeft] = useState(() => Math.max(0, props.until - Date.now()));
+  const total = useRef(Math.max(1, props.until - Date.now()));
+  useEffect(() => {
+    const t = window.setInterval(() => {
+      const l = Math.max(0, props.until - Date.now());
+      setLeft(l);
+      if (l <= 0) { window.clearInterval(t); props.onExpire(); }
+    }, 250);
+    return () => window.clearInterval(t);
+  }, [props.until]);
+  const secs = Math.ceil(left / 1000);
+  return (
+    <div class="snackbar" role="status" data-testid="undo-snackbar">
+      <span class="snack-label">{props.label}</span>
+      <span class="snack-count" data-testid="undo-countdown" aria-label={`${secs} seconds left to undo`}>{secs}s</span>
+      <button type="button" class="snack-undo" data-testid="undo-btn" onClick={props.onUndo}>UNDO</button>
+      <span class="snack-bar" aria-hidden="true" style={{ animationDuration: `${total.current}ms` }} />
+    </div>
+  );
+}
+
+// ---------------- Account & sync (2026-11-23, hardened 2026-12-13) --------
 // Email+password login (Firebase Auth) + Firestore sync. The user creates
 // his own password here — it is never shown, stored, or sent anywhere
 // except the login service itself. Signed out, the app works exactly as
-// before on this phone's local data only.
-function AccountSection(props: { authUser: { uid: string; email: string | null } | null; syncStatus: string; onSyncNow: () => Promise<void> }) {
+// before on this phone's local data only. Log out NEVER deletes local
+// data; it warns first when changes have not reached the account yet.
+function AccountSection(props: { authUser: { uid: string; email: string | null } | null; syncStatus: string; onSyncNow: () => Promise<void>; sync: AutoSyncState | null; nowTick: number; hasData: boolean }) {
+  const [mode, setMode] = useState<"login" | "signup" | "reset">("login");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [showPw, setShowPw] = useState(false);
   const [error, setError] = useState("");
+  const [info, setInfo] = useState("");
   const [busy, setBusy] = useState(false);
+  const [logoutWarn, setLogoutWarn] = useState<number | null>(null);
+  const view = props.sync ? statusView(props.sync, props.nowTick, { hasData: props.hasData }) : null;
+  const offline = typeof navigator !== "undefined" && navigator.onLine === false;
 
-  const submit = async (mode: "signup" | "login") => {
+  const submit = async (m: "signup" | "login") => {
     const e = email.trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) { setError("That email doesn't look right — check it and try again."); return; }
     if (password.length < 6) { setError("Password must be at least 6 characters."); return; }
-    setError("");
+    if (typeof navigator !== "undefined" && navigator.onLine === false) { setError("No internet — check your connection and try again. Your data is safe on this phone."); return; }
+    setError(""); setInfo("");
     setBusy(true);
     try {
-      if (mode === "signup") await signUpWithEmail(e, password);
+      if (m === "signup") await signUpWithEmail(e, password);
       else await logInWithEmail(e, password);
       setPassword("");
     } catch (err) {
@@ -2985,37 +3088,124 @@ function AccountSection(props: { authUser: { uid: string; email: string | null }
     }
   };
 
-  return (
-    <>
-      <div class="backup-card">
-        {props.authUser ? (
-          <>
-            <div class="backup-status"><span class="status-dot ok-dot" aria-hidden="true" />Signed in as {props.authUser.email}</div>
-            <p class="hint" data-testid="auth-status">{props.syncStatus || "Your data syncs to your account."}</p>
+  const sendReset = async () => {
+    const e = email.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) { setError("Type the email you signed up with first."); return; }
+    if (typeof navigator !== "undefined" && navigator.onLine === false) { setError("No internet — check your connection and try again."); return; }
+    setError(""); setInfo("");
+    setBusy(true);
+    try {
+      await sendPasswordReset(e);
+      setInfo(`If ${e} has an account, a reset link is on its way. Check your inbox (and spam), set a new password, then log in here.`);
+    } catch (err: any) {
+      // Never reveal whether an email has an account.
+      if (String(err?.code ?? "") === "auth/user-not-found") setInfo(`If ${e} has an account, a reset link is on its way. Check your inbox (and spam), set a new password, then log in here.`);
+      else setError(authErrorMessage(err));
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const startLogout = async () => {
+    setBusy(true);
+    try {
+      // Try to back up first; then count what still has not reached the account.
+      if (!offline) { try { await props.onSyncNow(); } catch { /* counted below */ } }
+      const n = await countUnsynced();
+      if (n > 0) { setLogoutWarn(n); return; }
+      await logOut();
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  if (props.authUser) {
+    return (
+      <div class="backup-card account-card">
+        <div class="account-who"><span class="account-avatar" aria-hidden="true">{(props.authUser.email ?? "?").slice(0, 1).toUpperCase()}</span><span><small>Signed in as</small><b data-testid="account-email">{props.authUser.email}</b></span></div>
+        <div class={`sync-status-line tone-${view?.tone ?? "muted"}`} data-testid="auth-status"><span class="sync-dot" aria-hidden="true" />{view?.text ?? props.syncStatus}</div>
+        <p class="hint">Your data backs up to your account by itself — a few seconds after every change, when the app opens, and when the internet comes back.</p>
+        <div class="row">
+          <button type="button" class="primary" data-testid="sync-now" disabled={props.sync?.phase === "syncing"} onClick={props.onSyncNow}>{props.sync?.phase === "syncing" ? "Backing up…" : view?.action === "retry" ? "Retry backup" : "Back up now"}</button>
+          <button type="button" data-testid="auth-logout" disabled={busy} onClick={startLogout}>{busy ? "Please wait…" : "Log out"}</button>
+        </div>
+        {logoutWarn !== null && (
+          <div class="logout-warn" role="alert" data-testid="logout-warn">
+            <b>{logoutWarn === 1 ? "1 change has" : `${logoutWarn} changes have`} not reached your account yet.</b>
+            <p>{offline ? "You are offline. " : ""}They stay safe on this phone and back up the next time you log in here. Logging out never deletes anything on this phone.</p>
             <div class="row">
-              <button type="button" class="primary" data-testid="sync-now" onClick={props.onSyncNow}>Sync now</button>
-              <button type="button" data-testid="auth-logout" onClick={async () => { await logOut(); }}>Log out</button>
+              <button type="button" class="primary" data-testid="logout-cancel" onClick={() => { setLogoutWarn(null); void props.onSyncNow(); }}>Stay signed in</button>
+              <button type="button" data-testid="logout-anyway" onClick={async () => { setLogoutWarn(null); await logOut(); }}>Log out anyway</button>
             </div>
-            <p class="hint">Logging out keeps everything on this phone. Log in on any phone or PC to get your data back.</p>
-          </>
-        ) : (
-          <>
-            <p class="hint">One account for all your devices — sign up once, log in anywhere and your data comes back. Your password is yours only.</p>
-            <label class="field"><span>Email</span>
-              <input data-testid="auth-email" type="email" inputMode="email" autocomplete="email" value={email} onInput={(e) => setEmail((e.target as HTMLInputElement).value)} placeholder="you@example.com" />
-            </label>
-            <label class="field"><span>Password (at least 6 characters)</span>
-              <input data-testid="auth-password" type="password" autocomplete="current-password" value={password} onInput={(e) => setPassword((e.target as HTMLInputElement).value)} />
-            </label>
-            {error && <p class="warn" role="alert" data-testid="auth-error">{error}</p>}
-            <div class="row">
-              <button type="button" class="primary" data-testid="auth-signup" disabled={busy} onClick={() => submit("signup")}>{busy ? "Please wait…" : "Create account"}</button>
-              <button type="button" data-testid="auth-login" disabled={busy} onClick={() => submit("login")}>{busy ? "Please wait…" : "Log in"}</button>
-            </div>
-          </>
+          </div>
         )}
+        <p class="hint">Logging out keeps everything on this phone. Log in on any phone or PC to get your data back.</p>
       </div>
-    </>
+    );
+  }
+
+  return (
+    <div class="backup-card account-card">
+      <div class={`sync-status-line tone-${props.hasData ? "warn" : "muted"}`} data-testid="signed-out-status"><span class="sync-dot" aria-hidden="true" />{offline ? "Offline — you can still use the app. Sign in when the internet is back to back up." : props.hasData ? "Not signed in — sign in to back up. Your records are only on this phone." : "Not signed in — sign in to back up."}</div>
+      <div class="seg account-tabs" role="tablist">
+        <button type="button" role="tab" aria-selected={mode === "login"} class={mode === "login" ? "active" : ""} data-testid="auth-tab-login" onClick={() => { setMode("login"); setError(""); setInfo(""); }}>Log in</button>
+        <button type="button" role="tab" aria-selected={mode === "signup"} class={mode === "signup" ? "active" : ""} data-testid="auth-tab-signup" onClick={() => { setMode("signup"); setError(""); setInfo(""); }}>Create account</button>
+      </div>
+      <p class="hint">{mode === "reset" ? "Type your email and we'll send a link to set a new password." : "One account for all your devices — sign up once, log in anywhere and your data comes back. Your password is yours only."}</p>
+      <label class="field"><span>Email</span>
+        <input data-testid="auth-email" type="email" inputMode="email" autocomplete="email" value={email} onInput={(e) => setEmail((e.target as HTMLInputElement).value)} placeholder="you@example.com" />
+      </label>
+      {mode !== "reset" && (
+        <label class="field"><span>Password (at least 6 characters)</span>
+          <span class="pw-wrap">
+            <input data-testid="auth-password" type={showPw ? "text" : "password"} autocomplete={mode === "signup" ? "new-password" : "current-password"} value={password} onInput={(e) => setPassword((e.target as HTMLInputElement).value)} />
+            <button type="button" class="pw-toggle" data-testid="auth-show-password" aria-label={showPw ? "Hide password" : "Show password"} onClick={() => setShowPw((v) => !v)}>{showPw ? "Hide" : "Show"}</button>
+          </span>
+        </label>
+      )}
+      {error && <p class="warn" role="alert" data-testid="auth-error">{error}</p>}
+      {info && <p class="ok-note" role="status" data-testid="auth-info">{info}</p>}
+      {mode === "reset" ? (
+        <div class="row">
+          <button type="button" class="primary" data-testid="auth-reset-send" disabled={busy} onClick={sendReset}>{busy ? "Please wait…" : "Send reset link"}</button>
+          <button type="button" data-testid="auth-reset-back" onClick={() => { setMode("login"); setError(""); setInfo(""); }}>Back to log in</button>
+        </div>
+      ) : (
+        <>
+          <div class="row">
+            <button type="button" class={mode === "signup" ? "primary" : ""} data-testid="auth-signup" disabled={busy} onClick={() => { setMode("signup"); void submit("signup"); }}>{busy && mode === "signup" ? "Please wait…" : "Create account"}</button>
+            <button type="button" class={mode === "login" ? "primary" : ""} data-testid="auth-login" disabled={busy} onClick={() => { setMode("login"); void submit("login"); }}>{busy && mode === "login" ? "Please wait…" : "Log in"}</button>
+          </div>
+          <button type="button" class="link-btn" data-testid="auth-forgot" onClick={() => { setMode("reset"); setError(""); setInfo(""); }}>Forgot password?</button>
+        </>
+      )}
+    </div>
+  );
+}
+
+/** Local safety copies (2026-12-13): taken before a restore and before the
+ *  first sync of an account on a phone that already had data. Going back
+ *  to one is itself undoable (a new safety copy is taken first). */
+function SafetyCopies(props: { onChanged: () => void; setMsg: (m: string) => void }) {
+  const [snaps, setSnaps] = useState<SnapshotInfo[]>([]);
+  const [confirmId, setConfirmId] = useState<string | null>(null);
+  const load = () => listLocalSnapshots().then(setSnaps).catch(() => setSnaps([]));
+  useEffect(() => { load(); }, []);
+  if (!snaps.length) return <p class="hint" data-testid="safety-copies-empty">Safety copies: none yet. One is kept automatically before any restore and before the first sync on a phone that already has data.</p>;
+  return (
+    <div class="safety-copies" data-testid="safety-copies">
+      <b>Safety copies on this phone</b>
+      {snaps.map((sn) => (
+        <div class="safety-row" key={sn.id}>
+          <span><small>{sn.at.slice(0, 16).replace("T", " ")} UTC · {sn.reason}</small><span>{sn.trips} trips · {sn.expenses} expenses · {sn.settlements} settlements</span></span>
+          {confirmId === sn.id ? (
+            <span class="row-confirm">Replace current data with this copy? <button type="button" class="mini danger" data-testid="safety-restore-yes" onClick={async () => { setConfirmId(null); const ok = await restoreLocalSnapshot(sn.id); props.setMsg(ok ? "Safety copy restored. Your data from just before is kept as a new safety copy." : "That safety copy could not be read."); await load(); props.onChanged(); }}>Yes, go back</button> <button type="button" class="mini" onClick={() => setConfirmId(null)}>Cancel</button></span>
+          ) : (
+            <button type="button" class="mini" data-testid="safety-restore" onClick={() => setConfirmId(sn.id)}>Go back to this</button>
+          )}
+        </div>
+      ))}
+    </div>
   );
 }
 
@@ -3025,13 +3215,20 @@ function AccountSection(props: { authUser: { uid: string; email: string | null }
 // and the open/closed choice is remembered on this device. The h2 wraps
 // the toggle button so the section title stays a real heading (the
 // sync-auth test pins "Account & sync" as a heading).
-function MoreSection(props: { title: string; testId: string; summary?: string; defaultOpen?: boolean; children: any }) {
+function MoreSection(props: { title: string; testId: string; summary?: string; defaultOpen?: boolean; forceOpen?: number; children: any }) {
   const [open, setOpen] = useState(() => {
     try {
       const v = localStorage.getItem(`carapp.more.${props.testId}`);
       return v === null ? (props.defaultOpen ?? false) : v === "1";
     } catch { return props.defaultOpen ?? false; }
   });
+  // The app-bar "Not backed up" chip opens and scrolls to Account.
+  const secRef = useRef<HTMLElement | null>(null);
+  useEffect(() => {
+    if (!props.forceOpen) return;
+    setOpen(true);
+    window.setTimeout(() => secRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+  }, [props.forceOpen]);
   const toggle = () => {
     setOpen((o) => {
       const n = !o;
@@ -3040,7 +3237,7 @@ function MoreSection(props: { title: string; testId: string; summary?: string; d
     });
   };
   return (
-    <section>
+    <section ref={secRef as any}>
       <h2 class="more-sec-h">
         <button type="button" class="route-toggle" data-testid={props.testId} aria-expanded={open} onClick={toggle}>
           <span>{props.title}</span>
@@ -3053,14 +3250,14 @@ function MoreSection(props: { title: string; testId: string; summary?: string; d
   );
 }
 
-function MoreScreen(props: { settings: SettingsRow | null; seedCount: number; onChanged: () => void; setTab: (t: any) => void; authUser: { uid: string; email: string | null } | null; syncStatus: string; onSyncNow: () => Promise<void> }) {
+function MoreScreen(props: { settings: SettingsRow | null; seedCount: number; onChanged: () => void; setTab: (t: any) => void; authUser: { uid: string; email: string | null } | null; syncStatus: string; onSyncNow: () => Promise<void>; sync: AutoSyncState | null; nowTick: number; focusAccount: number; hasData: boolean }) {
   const [routes, setRoutes] = useState<any[]>([]);
   const [placeNames, setPlaceNames] = useState<Map<string, string>>(new Map());
   const [overrides, setOverrides] = useState<any[]>([]);
   const [routeQ, setRouteQ] = useState("");
   const [msg, setMsg] = useState("");
   const [confirmHideId, setConfirmHideId] = useState<string | null>(null);
-  const [updateCheck, setUpdateCheck] = useState<"idle" | "checking" | "latest" | "found" | "unsupported">("idle");
+  const [updateCheck, setUpdateCheck] = useState<"idle" | "checking" | "latest" | "found" | "downloading" | "timeout" | "unsupported">("idle");
   // Odometer readings (2026-11-24): drafts saved on blur (same no-re-stamp
   // rule as petrol — an unchanged value writes nothing).
   const [odoGiven, setOdoGiven] = useState("");
@@ -3096,6 +3293,7 @@ function MoreScreen(props: { settings: SettingsRow | null; seedCount: number; on
     setOverrides(ovs);
   };
   useEffect(() => { loadRoutes(); }, []);
+  useEffect(() => onUndone(() => { void loadRoutes(); }), []);
 
   const nameOf = (id: string) => placeNames.get(id) ?? "Unnamed place";
   const deletedIds = new Set(overrides.filter((o) => o.deleted).map((o) => o.routeId));
@@ -3124,8 +3322,12 @@ function MoreScreen(props: { settings: SettingsRow | null; seedCount: number; on
       const v = validateBackup(data);
       if (!v.ok) { setMsg(`Restore stopped: ${v.error}`); return; }
       if (!confirm(`Restore this backup? Counts: ${JSON.stringify(v.counts)}. Mode: ${mode}. Your current data is auto-saved as a download first.`)) return;
-      await applyBackup(data, mode);
-      setMsg("Restore done. Counts verified — check Trips and Expenses.");
+      // Deletes stick (2026-12-13): rows deleted AFTER this backup stay
+      // deleted unless the owner explicitly brings them back.
+      const gone = await deletedRowsInBackup(data);
+      const includeDeleted = gone.length > 0 && confirm(`This backup has ${gone.length} item${gone.length === 1 ? "" : "s"} you deleted later. Bring ${gone.length === 1 ? "it" : "them"} back too?\n\nOK = bring back · Cancel = keep deleted`);
+      const r = await applyBackup(data, mode, { includeDeleted });
+      setMsg(`Restore done. Counts verified — check Trips and Expenses.${r.skippedDeleted ? ` ${r.skippedDeleted} item${r.skippedDeleted === 1 ? "" : "s"} you deleted later stayed deleted.` : ""} A safety copy of your data from before is kept below.`);
       props.onChanged();
     } catch (e) { setMsg(`Restore failed: ${String(e)}`); }
   };
@@ -3133,29 +3335,31 @@ function MoreScreen(props: { settings: SettingsRow | null; seedCount: number; on
   const lastBackup = props.settings?.lastBackupAt ? props.settings.lastBackupAt.slice(0, 10) : null;
   const backupAge = daysSince(lastBackup);
   const backupFresh = lastBackup !== null && backupAge !== null && backupAge < 7;
+  const cloudView = props.sync ? statusView(props.sync, props.nowTick, { hasData: props.hasData }) : null;
+  const cloudCurrent = !!props.authUser && !!props.sync?.lastSyncAt && props.nowTick - Date.parse(props.sync.lastSyncAt) < 7 * 86400000;
 
   const shownRoutes = visibleRoutes.filter((r) => !routeQ || `${nameOf(r.from)} ${nameOf(r.to)}`.toLowerCase().includes(routeQ.toLowerCase())).slice(0, 30);
 
   // Hide a seed route: a soft-delete override (the seed itself is never
   // touched). Hidden routes stay restorable below.
   const hideRoute = async (r: any) => {
-    await db.routeOverrides.put({ routeId: r.id, fromId: r.from, fromName: nameOf(r.from), toId: r.to, toName: nameOf(r.to), km: r.km, source: `Hidden by user ${todayISO()}`, deleted: true, updatedAt: new Date().toISOString() });
+    announceUndo(await putWithUndo("routeOverrides", { routeId: r.id, fromId: r.from, fromName: nameOf(r.from), toId: r.to, toName: nameOf(r.to), km: r.km, source: `Hidden by user ${todayISO()}`, deleted: true, updatedAt: new Date().toISOString() }, "Route hidden"));
     setConfirmHideId(null);
     setMsg("Route hidden. You can restore it from Hidden routes below.");
     await loadRoutes();
   };
   const restoreRoute = async (r: any) => {
     const ov = overrides.find((o) => o.routeId === r.id);
-    if (ov) await db.routeOverrides.put({ ...ov, deleted: false, source: `Restored by user ${todayISO()}`, updatedAt: new Date().toISOString() });
-    else await db.routeOverrides.delete(r.id);
+    if (ov) await putSynced("routeOverrides", { ...ov, deleted: false, source: `Restored by user ${todayISO()}`, updatedAt: new Date().toISOString() });
+    else { await db.routeOverrides.delete(r.id); await recordDelete("routeOverrides", r.id); }
     setMsg("Route restored.");
     await loadRoutes();
   };
 
   return (
     <main>
-      <MoreSection title="Account & sync" testId="more-account" defaultOpen summary={props.authUser ? `Signed in as ${props.authUser.email}` : undefined}>
-        <AccountSection authUser={props.authUser} syncStatus={props.syncStatus} onSyncNow={props.onSyncNow} />
+      <MoreSection title="Account & sync" testId="more-account" defaultOpen forceOpen={props.focusAccount} summary={props.authUser ? `Signed in as ${props.authUser.email}` : undefined}>
+        <AccountSection authUser={props.authUser} syncStatus={props.syncStatus} onSyncNow={props.onSyncNow} sync={props.sync} nowTick={props.nowTick} hasData={props.hasData} />
       </MoreSection>
       <MoreSection title="Car" testId="more-car" defaultOpen summary={`Given ${fmtDateShort(props.settings?.carGivenOn ?? DEFAULT_CAR_GIVEN_ON)}`}>
       <div class="backup-card">
@@ -3169,10 +3373,16 @@ function MoreScreen(props: { settings: SettingsRow | null; seedCount: number; on
         <InfoTip label="What the readings do"><p class="hint">The meter readings drive the Summary card: total km, total deal, the rate the deals actually achieved, and the saving at the intended rate.</p></InfoTip>
       </div>
       </MoreSection>
-      <MoreSection title="Backup & restore" testId="more-backup" summary={lastBackup ? `Last backup: ${lastBackup}` : "No backup yet"}>
+      <MoreSection title="Backup & restore" testId="more-backup" summary={cloudView && props.authUser ? `Cloud: ${cloudView.chip}` : lastBackup ? `Last backup: ${lastBackup}` : "No backup yet"}>
       <div class="backup-card">
-        <div class="backup-status"><span class={backupFresh ? "status-dot ok-dot" : "status-dot warn-dot"} aria-hidden="true" />Last backup: {lastBackup ?? "never"}</div>
-        {!backupFresh && <div class="backup-strip">{lastBackup === null ? "No backup yet — clearing browser data or uninstalling can delete your records." : `Last backup is ${backupAge} days old — keep a fresh copy outside this phone.`}</div>}
+        {/* 2026-12-13: the live app showed only the FILE date ("Last backup:
+            2026-12-07") while the account was syncing every few seconds.
+            Now the cloud backup time comes first; the file copy is the
+            optional extra. */}
+        {props.authUser && cloudView && <div class={`sync-status-line tone-${cloudView.tone}`} data-testid="cloud-backup-line"><span class="sync-dot" aria-hidden="true" />Cloud backup: {cloudView.text}</div>}
+        <div class="backup-status"><span class={backupFresh || cloudCurrent ? "status-dot ok-dot" : "status-dot warn-dot"} aria-hidden="true" />{props.authUser ? "File backup" : "Last backup"}: {lastBackup ?? "never"}</div>
+        {!backupFresh && cloudCurrent && <p class="hint">Your account backup is current. A downloaded file is optional extra safety.</p>}
+        {!backupFresh && !cloudCurrent && <div class="backup-strip">{lastBackup === null ? "No backup yet — clearing browser data or uninstalling can delete your records." : `Last backup is ${backupAge} days old — keep a fresh copy outside this phone.`}</div>}
         <p class="hint">Storage persistence: {props.settings?.persistenceGranted === true ? "granted by the browser" : props.settings?.persistenceGranted === false ? "NOT granted — the browser may clear data under storage pressure" : "unknown (not checked yet)"}.</p>
         <div class="row"><button type="button" class="primary" onClick={doBackup}>Download backup (JSON)</button><button type="button" onClick={doShare}>Share backup (Drive / WhatsApp)</button></div>
         <button type="button" onClick={async () => { await exportCsv("trips"); await exportCsv("expenses"); }}>Export CSVs</button>
@@ -3180,6 +3390,7 @@ function MoreScreen(props: { settings: SettingsRow | null; seedCount: number; on
           <input type="file" accept="application/json,.json" onChange={async (e) => { const f = (e.target as HTMLInputElement).files?.[0]; if (f) await doRestore(f, "replace"); }} />
         </label>
         <p class="hint">Restore replaces this phone's data with the backup file. Your current data is saved as a download first, so nothing is lost.</p>
+        <SafetyCopies onChanged={props.onChanged} setMsg={setMsg} />
       </div>
       </MoreSection>
       {msg && <Toast msg={msg} clear={() => setMsg("")} />}
@@ -3197,15 +3408,12 @@ function MoreScreen(props: { settings: SettingsRow | null; seedCount: number; on
             const v = prompt(`Edit km for ${nameOf(r.from)} → ${nameOf(r.to)} (current ${r.km} km). Enter the real road km:`);
             const n = v === null ? null : parseInput(v);
             if (n === null || n <= 0) return;
-            await db.routeOverrides.put({ routeId: r.id, fromId: r.from, fromName: nameOf(r.from), toId: r.to, toName: nameOf(r.to), km: n, source: `User override, edited ${todayISO()}`, deleted: false, updatedAt: new Date().toISOString() });
+            await putSynced("routeOverrides", { routeId: r.id, fromId: r.from, fromName: nameOf(r.from), toId: r.to, toName: nameOf(r.to), km: n, source: `User override, edited ${todayISO()}`, deleted: false, updatedAt: new Date().toISOString() });
             setMsg("Route override saved. Seed route unchanged.");
             await loadRoutes();
           }}>Edit km</button>
-          <button type="button" class="mini danger" data-testid="delete-route" onClick={() => setConfirmHideId(r.id)}>Delete</button>
+          <button type="button" class="mini danger" data-testid="delete-route" onClick={() => hideRoute(r)}>Delete</button>
           </div>
-          {confirmHideId === r.id && (
-            <span> Hide this route? <button type="button" class="mini danger" data-testid="confirm-delete-route" onClick={() => hideRoute(r)}>Yes, hide</button>{" "}<button type="button" class="mini" data-testid="cancel-delete-route" onClick={() => setConfirmHideId(null)}>Cancel</button></span>
-          )}
         </article>
       ))}
       </div>
@@ -3230,13 +3438,16 @@ function MoreScreen(props: { settings: SettingsRow | null; seedCount: number; on
           <button type="button" className="mini" data-testid="check-update" disabled={updateCheck === "checking"} onClick={async () => {
             if (!("serviceWorker" in navigator)) { setUpdateCheck("unsupported"); return; }
             setUpdateCheck("checking");
-            const found = await forceUpdateCheck();
-            setUpdateCheck(found ? "found" : "latest");
+            // Always finishes (2026-12-13): up to date / ready / downloading / timeout.
+            const r = await checkForUpdate();
+            setUpdateCheck(r === "ready" ? "found" : r === "downloading" ? "downloading" : r === "timeout" ? "timeout" : r === "unsupported" ? "unsupported" : "latest");
           }}>Check for update</button>{" "}
           {updateCheck === "checking" && <span data-testid="check-update-status">Checking for update…</span>}
-          {updateCheck === "latest" && <span data-testid="check-update-status">You are on the latest version.</span>}
+          {updateCheck === "latest" && <span data-testid="check-update-status">You're up to date — you are on the latest version.</span>}
+          {updateCheck === "downloading" && <span data-testid="check-update-status">A new version is downloading — a "new version is ready" bar appears by itself when it's done.</span>}
+          {updateCheck === "timeout" && <span data-testid="check-update-status">Couldn't check right now — the internet looks slow. Try again in a minute.</span>}
           {updateCheck === "unsupported" && <span data-testid="check-update-status">Updates are not available in this browser — open the link in Chrome.</span>}
-          {updateCheck === "found" && <span data-testid="check-update-status">A new version is ready. <button type="button" className="mini" data-testid="check-update-now" onClick={applyServiceWorkerUpdate}>Update now</button></span>}
+          {updateCheck === "found" && <span data-testid="check-update-status">Update ready — a new version is ready. <button type="button" className="mini" data-testid="check-update-now" onClick={applyServiceWorkerUpdate}>Reload</button></span>}
         </p>
       </div>
     </main>

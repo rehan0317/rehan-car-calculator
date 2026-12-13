@@ -154,3 +154,9 @@ export function announceUndo(b: UndoBundle): void { for (const fn of listeners) 
 
 /** How long the Undo snackbar stays (ms). Rehan: ~15 s, between 10 and 20. */
 export const UNDO_WINDOW_MS = 15_000;
+
+// ---- Undone bus: screens with their own lists reload after an undo.
+type UndoneListener = (b: UndoBundle) => void;
+const undoneListeners = new Set<UndoneListener>();
+export function onUndone(fn: UndoneListener): () => void { undoneListeners.add(fn); return () => { undoneListeners.delete(fn); }; }
+export function emitUndone(b: UndoBundle): void { for (const fn of undoneListeners) fn(b); }
