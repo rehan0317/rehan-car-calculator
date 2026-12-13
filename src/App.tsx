@@ -6,7 +6,8 @@ import { authErrorMessage, countUnsynced, getLastSyncAt, recordDelete, syncNow, 
 import { calcQuoteV2, calcManualSettlement, findDoubleCountedIds, haversineKm, parseInput, roundPKR, round2, settlementPrefill, type QuoteV2Input } from "./lib/calc";
 import { db, getSettings, requestPersistence, todayISO, uid, daysSince, APP_VERSION, SCHEMA_VERSION, type CarRow, type DriverRow, type ExpenseRow, type RouteOverrideRow, type SettlementRow, type SettingsRow, type TaughtAnswerRow, type TripRow } from "./lib/db";
 import { periodRange, summarize, type SummaryPeriod } from "./lib/summary";
-import { computeOdometer, pendingStats, roundRate, settledTripIds } from "./lib/odometer";
+import { computeOdometer, pendingStats, roundRate } from "./lib/odometer";
+import { buildQuickSettlement, settlementByTrip } from "./lib/quickSettle";
 import { cycleMonthRange, cyclePosition, cycleWeekRange, formatRangeShort, DEFAULT_CAR_GIVEN_ON } from "./lib/cycle";
 import { loadPlaces, loadSeedRoutes, resolveRoute, liveLookupKm, routeId, invalidatePlacesCache, placeType, placeLocation, type Place, type ResolvedRoute, type SeedRoute } from "./lib/routes";
 import { normalise, searchPlaces } from "./lib/search";
@@ -1884,13 +1885,21 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
   // local-only tripAttachments table. Reloaded whenever the trip list
   // changes (a settlement is made on another tab, so the badges refresh
   // on the next visit / refresh).
-  const [settledIds, setSettledIds] = useState<Set<string>>(new Set());
+  // Quick settle (live 12 Dec 2026, source recovered 13 Dec): the
+  // settlement each trip sits in, so a card can offer "Mark settled" or
+  // (quick-settled only) "Undo — mark not settled"; drivers feed the
+  // driver + % a one-tap settle splits with (lib/quickSettle.ts).
+  const [settledBy, setSettledBy] = useState<Map<string, SettlementRow>>(new Map());
+  const [drivers, setDrivers] = useState<DriverRow[]>([]);
   const [photoCounts, setPhotoCounts] = useState<Map<string, number>>(new Map());
   const [viewingPhoto, setViewingPhoto] = useState<{ src: string; blobUrl: string | null } | null>(null);
+  const loadSettled = async () => {
+    setSettledBy(settlementByTrip(await db.settlements.toArray()));
+    setDrivers(await db.drivers.toArray());
+  };
   useEffect(() => {
     (async () => {
-      const s = await db.settlements.toArray();
-      setSettledIds(settledTripIds(s));
+      await loadSettled();
       const atts = await db.tripAttachments.toArray();
       const synced = await db.tripPhotoSync.toArray();
       // The same photo lives in both tables under one id — count distinct ids.
@@ -1904,6 +1913,39 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
       setPhotoCounts(m);
     })();
   }, [props.trips]);
+  const markSettled = async (t: TripRow) => {
+    if (settledBy.has(t.id)) return;
+    const mode = props.settings?.drivingMode ?? "driver";
+    // Read fresh: a settlement made on another tab or phone since the
+    // list loaded must not get a second, double-counting row.
+    const all = await db.settlements.toArray();
+    const out = buildQuickSettlement(t, mode, all, await db.drivers.toArray());
+    if (out.kind === "already") { await loadSettled(); props.onChanged(); return; }
+    if (out.kind === "no-driver") { setMsg("Driver hisab: name the driver once on the Settlement screen first — then Mark settled can split the saving."); return; }
+    if (out.kind === "calc") { setMsg("Could not settle this trip — check it on the Settlement screen."); return; }
+    // putSynced: the id is deterministic (qs-<tripId>), so settling again
+    // after an undo clears that undo's tombstone instead of being
+    // deleted by the next sync.
+    await putSynced("settlements", out.row);
+    setMsg(mode === "self"
+      ? `Hisab ho gaya — settled. Saving ${fmtRs(out.row.net)} is now in Summary.`
+      : `Hisab ho gaya — settled with ${out.driver.name} (${out.driver.pct}%). Owner keeps ${fmtRs(out.row.ownerShare)}, driver ${fmtRs(out.row.driverShare)} — now in Summary.`);
+    await loadSettled();
+    props.onChanged();
+  };
+  const markNotSettled = async (t: TripRow) => {
+    const s = settledBy.get(t.id);
+    if (!s || !s.quickSettle) return;
+    // Deletes the quick settlement AND its edit history, each tombstoned
+    // (the live build deleted the edits without tombstones, so they could
+    // come back from the cloud), with the usual 15 s Undo.
+    // The live build's toast ("Marked not settled again — its saving left
+    // the Summary big number.") sat under the Undo snackbar in this
+    // design, so the snackbar alone carries the message here.
+    announceUndo(await deleteSettlementUndoable(s.id, `Marked not settled · ${t.toName}`));
+    await loadSettled();
+    props.onChanged();
+  };
   // In-app viewer (2026-11-25): window.open() cannot open data: URLs in
   // Chrome, and synced photos arrive as base64 — so the photo opens
   // full-screen inside the app instead of a new tab, for local and
@@ -2100,7 +2142,7 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
           <small>Rent {fmtRs(t.customerRent)} · Fuel {fmtRs(t.fuelCost)} · Toll {fmtRs(t.toll)}</small>
           <small>{t.routeSource}{t.kmOverridden ? " · km overridden" : ""}{t.tollIncluded === false ? " · toll excluded" : ""}{t.extraCost ? ` · Extra cost ${fmtRs(t.extraCost)}` : ""}</small>
           <div class="row trip-foot">
-            {settledIds.has(t.id) ? <span class="badge-ok">Settled</span> : <span class="badge">Not settled</span>}
+            {settledBy.has(t.id) ? <span class="badge-ok">Settled</span> : <span class="badge">Not settled</span>}
             {t.manualAmount != null && <span class="badge-manual" data-testid="trip-manual-tag">manual</span>}
             {(photoCounts.get(t.id) ?? 0) > 0 && <button type="button" class="mini" onClick={() => viewPhoto(t.id)}>Photo ({photoCounts.get(t.id)})</button>}
             <span class="spacer" />
@@ -2112,6 +2154,18 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
               props.onChanged();
             }}>Delete</button>
           </div>
+          {!settledBy.has(t.id) && (
+            <button type="button" class="settle-btn" data-testid="trip-mark-settled" onClick={() => markSettled(t)}>
+              Mark settled — hisab ho gaya
+              <small>{(props.settings?.drivingMode ?? "driver") === "self" ? `Saving ${fmtRs(t.estimatedSaving)} joins Summary` : `Saving ${fmtRs(t.estimatedSaving)} splits with the driver, owner share joins Summary`}</small>
+            </button>
+          )}
+          {settledBy.get(t.id)?.quickSettle && (
+            <button type="button" class="mini settle-undo" data-testid="trip-mark-unsettled" onClick={() => markNotSettled(t)}>Undo — mark not settled</button>
+          )}
+          {settledBy.has(t.id) && !settledBy.get(t.id)?.quickSettle && (
+            <small>Settled in a settlement — to undo, delete that settlement in Settlement → History.</small>
+          )}
         </article>
       ))}
       {viewingPhoto && (
@@ -2836,7 +2890,9 @@ function SummaryScreen(props: { trips: TripRow[]; settings: SettingsRow | null; 
   // Odometer card (2026-11-24): all-time, from the meter readings — the
   // period pills do not split it (readings are cumulative).
   const odo = computeOdometer(settlements, props.expenses, props.trips, props.settings);
-  const pend = pendingStats(settlements, props.trips);
+  // Period-aware since the live 12 Dec 2026 build: the strip counts the
+  // period's unsettled trips and names how many sit outside it.
+  const pend = pendingStats(settlements, props.trips, range);
   const shownExpenses = props.expenses.filter((x) => !range || (x.date >= range.start && x.date <= range.end));
 
   // Donut + ranked categories (2026-12-06 iteration 2): EVERY category is
@@ -2964,6 +3020,27 @@ function SummaryScreen(props: { trips: TripRow[]; settings: SettingsRow | null; 
         <div class="expense-row-sum"><span>Expenses counted</span><b>{t.expensesCounted > 0 ? `− ${fmtRs(t.expensesCounted)}` : fmtRs(0)}</b></div>
         <div class="net-row"><span>Net saving</span><b>{fmtRs(t.netSaving)}</b></div>
       </div>
+      {/* Unsettled strip (pending trips 2026-11-24; moved under the
+          breakdown + period-aware in the live 12 Dec 2026 build): trips
+          whose account is still open. Their saving is UNSPLIT — the
+          driver share is only known once the trip is settled. */}
+      {(pend.count > 0 || (pend.outsideCount ?? 0) > 0) && (
+        <div class="result summary-pending-strip" data-testid="summary-pending">
+          {pend.count > 0 ? (
+            <>
+              <div class="net-row"><span>Not settled yet ({pend.count} trip{pend.count > 1 ? "s" : ""})</span><b>{fmtRs(pend.saving)}</b></div>
+              <div><span>Unsettled trips · Bill</span><b>{pend.count} · {fmtRs(pend.bill)}</b></div>
+              <div><span>Km</span><b>{pend.km} km</b></div>
+              <p class="hint">{props.settings?.drivingMode === "self" ? "Khud hisab — settle a trip (Trips tab → Mark settled) and its whole saving joins Owner keeps above. The big number counts settled trips only." : "Settle a trip (Trips tab → Mark settled, or the Settlement screen) and the owner share joins Owner keeps above. The big number counts settled trips only."}</p>
+            </>
+          ) : (
+            <div class="net-row"><span>Not settled yet</span><b>{fmtRs(0)} in this period</b></div>
+          )}
+          {(pend.outsideCount ?? 0) > 0 && (
+            <p class="hint" data-testid="summary-pending-outside">+ {pend.outsideCount} more unsettled trip{(pend.outsideCount ?? 0) > 1 ? "s" : ""} outside this period — pick All to see {(pend.outsideCount ?? 0) > 1 ? "them" : "it"}.</p>
+          )}
+        </div>
+      )}
       {shownExpenses.length > 0 && (
         <>
           <p class="warn-callout">Already counted inside a settlement? Untick it here so it is not counted twice.</p>
@@ -3007,16 +3084,6 @@ function SummaryScreen(props: { trips: TripRow[]; settings: SettingsRow | null; 
           <p class="hint">Add the meter readings — More → Car section, "Reading when given" and "Latest reading" — and the total km, deal and rate work themselves out.</p>
         )}
       </div>
-      {/* Pending trips (2026-11-24): trips whose account with the driver
-          is still open. Their saving is shown UNSPLIT — the driver share
-          is only known once the settlement is made. */}
-      {pend.count > 0 && (
-        <div class="result" data-testid="summary-pending">
-          <div class="net-row"><span>Not settled yet ({pend.count} trip{pend.count > 1 ? "s" : ""})</span><b>{fmtRs(pend.saving)}</b></div>
-          <div><span>Km · Bill</span><b>{pend.km} km · {fmtRs(pend.bill)}</b></div>
-          <p class="hint">{props.settings?.drivingMode === "self" ? "Khud hisab — the whole saving joins Owner keeps once settled. The big number (Your saving so far) counts settled trips only." : "This saving is not split with the driver yet — it joins Owner keeps once settled. The big number (Your saving so far) counts settled trips only."}</p>
-        </div>
-      )}
       <p class="hint" data-testid="summary-counts">{t.settlementCount} settlement(s) · {t.expenseCount} expense(s) in period</p>
       {t.settlementCount === 0 && <p class="hint">No settlements saved yet.</p>}
       {shownExpenses.length === 0 && <p class="hint">No expenses yet.</p>}

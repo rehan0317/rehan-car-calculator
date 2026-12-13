@@ -80,7 +80,9 @@ test("pending trips: Trips badges Settled / Not settled, Summary pending section
   const pend = page.getByTestId("summary-pending");
   await expect(pend).toContainText("Not settled yet (1 trip)");
   await expect(pend).toContainText("Rs 4,000");
-  await expect(pend).toContainText("276 km · Rs 12,000");
+  // Live layout since 12 Dec 2026 (unsettled strip): count · bill, then km.
+  await expect(pend).toContainText("1 · Rs 12,000");
+  await expect(pend).toContainText("276 km");
   await page.getByRole("button", { name: "Settlement", exact: true }).click();
   await expect(page.locator(".settlement-card", { hasText: "Hamza" }).first()).toContainText("Rate Rs 45/km (482 km)");
   await expectNoHorizontalScroll(page);

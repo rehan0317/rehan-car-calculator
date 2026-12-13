@@ -102,19 +102,26 @@ export interface PendingStats {
   bill: number;
   saving: number;
   trips: TripRow[];
+  /** Unsettled trips left out by the period filter (0 without one).
+   *  Optional so hand-built PendingStats (Helper) need not set it. */
+  outsideCount?: number;
 }
 
 /** Trips whose account with the driver is still open (not in any
  *  settlement). Their saving is shown UNSPLIT — the driver share is
- *  only known once the settlement is made. */
-export function pendingStats(settlements: SettlementRow[], trips: TripRow[]): PendingStats {
+ *  only known once the settlement is made. `range` (Summary period,
+ *  live 12 Dec 2026) keeps only trips dated inside it and counts the
+ *  rest in outsideCount; without it every unsettled trip counts. */
+export function pendingStats(settlements: SettlementRow[], trips: TripRow[], range: { start: string; end: string } | null = null): PendingStats {
   const settled = settledTripIds(settlements);
-  const pending = trips.filter((t) => !settled.has(t.id));
+  const all = trips.filter((t) => !settled.has(t.id));
+  const pending = range ? all.filter((t) => t.date >= range.start && t.date <= range.end) : all;
   return {
     count: pending.length,
     km: pending.reduce((s, t) => s + (t.totalKm || 0), 0),
     bill: pending.reduce((s, t) => s + (t.totalQuote || 0), 0),
     saving: pending.reduce((s, t) => s + (t.estimatedSaving || 0), 0),
     trips: pending,
+    outsideCount: all.length - pending.length,
   };
 }
