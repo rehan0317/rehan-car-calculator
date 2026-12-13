@@ -38,6 +38,11 @@ describe("normalise: Roman Urdu chak forms (places v3)", () => {
     expect(normalise("12/11 Left")).toBe("12 11 l");
     expect(normalise("9/11 right")).toBe("9 11 r");
   });
+  it("Roman phase numbers and 'Ph' = Phase", () => {
+    expect(normalise("DHA Phase VI")).toBe(normalise("DHA Phase 6"));
+    expect(normalise("dha ph 6")).toBe(normalise("DHA Phase 6"));
+    expect(normalise("Sector IV")).toBe(normalise("sector 4"));
+  });
   it("keeps 'no' when it is a word, not a chak-number prefix", () => {
     expect(normalise("Noor Masjid")).toBe("nur masjid");
   });
@@ -151,6 +156,30 @@ describe("area + city context (Maps-style 'Gulberg Lahore')", () => {
   });
 });
 
+describe("places v3 additions are findable", () => {
+  it("DHA phases by every common form", async () => {
+    const seed = await realSeed();
+    for (const q of ["dha phase 6", "DHA 6", "defence phase 6", "dha phase vi", "dha ph 6"]) {
+      const top = searchPlaces(q, seed, 3, { origin: hub })[0];
+      expect(top?.item.name, q).toMatch(/^DHA Phase (6|VI)/);
+    }
+    expect(searchPlaces("dha phase 1 lahore", seed, 3, { origin: hub })[0].item.name).toBe("DHA Phase 1");
+  });
+  it("hospitals, airports, markets inside cities", async () => {
+    const seed = await realSeed();
+    expect(searchPlaces("shaukat khanum", seed, 3, { origin: hub })[0].item.name).toMatch(/^Shaukat Khanum/);
+    expect(searchPlaces("mayo hospital", seed, 3, { origin: hub })[0].item.name).toBe("Mayo Hospital");
+    expect(searchPlaces("allied hospital", seed, 3, { origin: hub })[0].item.district).toBe("Faisalabad");
+    expect(searchPlaces("liberty market", seed, 3, { origin: hub })[0].item.name).toBe("Liberty Market");
+    expect(searchPlaces("islamabad airport", seed, 3, { origin: hub })[0].item.name).toBe("Islamabad International Airport");
+  });
+  it("new areas show 'Area/Hospital in <city>'", async () => {
+    const seed = await realSeed();
+    const mayo = searchPlaces("mayo hospital", seed, 1, { origin: hub })[0].item;
+    expect(placeMeta(mayo, seed, { km: 237.19, approx: true }, hub).secondary).toBe("Hospital in Lahore · ~237 km");
+  });
+});
+
 describe("ranking: recency, usage, proximity", () => {
   const places = [
     { id: "a", name: "Islampura", aliases: [], category: "village", lat: 31.5, lon: 74.3 }, // far
@@ -209,9 +238,11 @@ describe("grouping + row metadata", () => {
   });
   it("real seed: Gulberg (Lahore) is an area whose parent is Lahore", async () => {
     const seed = await realSeed();
+    // Faisalabad also has a Gulberg (places v3) and is nearer, so both
+    // show; each row says which city it is in.
     const hits = searchPlaces("gulberg", seed, 5, { origin: hub });
-    const g = hits[0].item;
-    expect(g.district).toBe("Lahore");
+    const g = hits.slice(0, 3).map((h) => h.item).find((p) => p.district === "Lahore")!;
+    expect(g).toBeTruthy();
     expect(parentMap(seed).get(g.id)).toBe("lahore");
     const meta = placeMeta(g, seed, { km: 211.39, approx: false }, hub);
     expect(meta.secondary).toBe("Area in Lahore · 211 km");

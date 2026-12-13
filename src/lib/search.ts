@@ -69,6 +69,8 @@ function phoneticFold(s: string): string {
     .replace(/([a-z])\1+/g, "$1");
 }
 
+const ROMAN: Record<string, string> = { i: "1", ii: "2", iii: "3", iv: "4", v: "5", vi: "6", vii: "7", viii: "8", ix: "9", x: "10" };
+
 /** Normalise: lowercase, strip diacritics, collapse separators, expand chak
  *  forms, then phonetic-fold Roman Urdu spelling variants.
  *  "Chak 123 9L" -> "chak 123 9l"; "123/9-L" -> "123 9 l"; "Chicha Watni" -> "chicha watni". */
@@ -86,6 +88,11 @@ export function normalise(q: string): string {
       // "No" / "Number" before a chak number is noise: "Chak No 12/11-L"
       // = "Chak 12/11L". Only dropped when a digit follows.
       .replace(/\b(no|nmbr|number|num|nambar)\s+(?=\d)/g, "")
+      // Housing phases/sectors in Roman numerals: "DHA Phase VI" = "DHA
+      // Phase 6"; "Ph 6" = "Phase 6".
+      .replace(/\b(phase|ph|sector|block)\s+(x|ix|viii|vii|vi|v|iv|iii|ii|i)\b/g,
+        (_m, w: string, r: string) => `${w === "ph" ? "phase" : w} ${ROMAN[r]}`)
+      .replace(/\bph\s*(?=\d)/g, "phase ")
       // Canal-colony suffixes: Left/Right = L/R ("12/11 Left" = "12/11L").
       .replace(/(\d)\s*(left)\b/g, "$1 l")
       .replace(/(\d)\s*(right)\b/g, "$1 r")
@@ -348,7 +355,7 @@ function editAllowance(len: number): number {
 type Scored = [number, MatchTier];
 const NO_MATCH: Scored = [-1, "suggest"];
 
-function scoreName(q: string, qtokens: string[], qj: string, nn: string, ntokens: string[], nj: string, isAlias: boolean): Scored {
+function scoreName(q: string, qtokens: string[], qj: string, nn: string, ntokens: string[], nj: string, isAlias: boolean, allowFuzzy = true): Scored {
   if (!nn) return NO_MATCH;
   if (nn === q) return [100, "exact"];
   // Space-insensitive exact: "chicha watni" = "chichawatni".
@@ -380,6 +387,7 @@ function scoreName(q: string, qtokens: string[], qj: string, nn: string, ntokens
     // Numbers are identity, not spelling: no fuzzy for chak numbers.
     return NO_MATCH;
   }
+  if (!allowFuzzy) return NO_MATCH;
   // Spelling-tolerant tier: every query token must exact/prefix-match a
   // name token or be within a small edit distance of one. Alphabetic
   // tokens only, length >= 3. Cheap pre-filter before edit distance:
@@ -504,14 +512,32 @@ export function searchPlaces<T extends SearchablePlace>(
   const qtokens = tokenise(q);
   const qj = q.replace(/ /g, "");
   const numericQuery = qtokens.every((t) => /^[0-9]+$/.test(t) || t === "chak" || t === "no");
-  const hits: SearchHit<T>[] = [];
-  for (const p of indexPlaces(places)) {
+  const indexed = indexPlaces(places);
+  // Two passes for speed: the typo-tolerant tiers (edit distance) are the
+  // expensive part. When the cheap pass already fills the list with
+  // word-prefix-or-better matches (base >= 76), no typo match (max ~70
+  // after boosts) could rank among them, so the fuzzy pass is skipped.
+  const first = runPass(false);
+  if (first.filter((h) => h.base >= 76).length >= limit) {
+    return finish(first);
+  }
+  return finish(runPass(true));
+
+  function finish(list: Array<SearchHit<T> & { base: number }>): SearchHit<T>[] {
+    const out = list.map(({ base: _b, ...h }) => h as SearchHit<T>);
+    out.sort(compareSearchHits);
+    return out.slice(0, limit);
+  }
+
+  function runPass(allowFuzzy: boolean): Array<SearchHit<T> & { base: number }> {
+  const hits: Array<SearchHit<T> & { base: number }> = [];
+  for (const p of indexed) {
     if (!eligible(p.item)) continue;
     let best = -1;
     let bestTier: MatchTier = "suggest";
     let matchedText = p.item.name;
     for (let ni = 0; ni < p.names.length; ni++) {
-      let [score, tier] = scoreName(q, qtokens, qj, p.names[ni], p.tokens[ni], p.joined[ni], ni > 0);
+      let [score, tier] = scoreName(q, qtokens, qj, p.names[ni], p.tokens[ni], p.joined[ni], ni > 0, allowFuzzy);
       // Context name only counts when the query needs it (has more
       // words than the name alone), so "gulberg" never double-scores.
       if (ni >= p.contextFrom) {
@@ -545,13 +571,13 @@ export function searchPlaces<T extends SearchablePlace>(
         else if (d <= 30) boosted += 15;
         else if (d <= 60) boosted += 6;
       }
-      const hit = makeHit(p.item, boosted, matchedText, bestTier);
+      const hit = { ...makeHit(p.item, boosted, matchedText, bestTier), base: best };
       hit.score += personalBoost(options, p.item, hit.distanceKm);
       if (withinDistance(hit)) hits.push(hit);
     }
   }
-  hits.sort(compareSearchHits);
-  return hits.slice(0, limit);
+  return hits;
+  }
 }
 
 /** Consonant skeleton: vowels and y/h-glides dropped ("fesalabad" -> "fslbd"). */
