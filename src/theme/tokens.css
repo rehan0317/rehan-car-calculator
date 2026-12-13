@@ -1,0 +1,180 @@
+/* Rehan Car Calculator — design tokens (UI premium pass, 2026-12-13).
+ *
+ * THE ONLY FILE TO EDIT TO RE-SKIN THE APP. Component rules in
+ * styles.css read these names; none of them carry a raw colour.
+ *
+ * Shipped direction: A "Graphite" — neutral graphite surfaces lit by
+ * hairlines (Linear / Arc precision), Geist for every role with tabular
+ * figures for money, coral kept for the one thing to press and for
+ * selection, gold kept for place pins. Alternates B "Midnight" and
+ * C "Ink" live in ./directions-alt.css: to switch, import that file
+ * after this one in styles.css and set <html data-ui="b"> (or "c").
+ */
+
+/* Geist (SIL OFL 1.1, Vercel), variable 400–800, Latin subset (29 KB
+ * woff2). Bundled by Vite, so the service worker precaches it and the
+ * app stays fully offline. font-display: swap — text never waits. */
+@font-face {
+  font-family: "Geist";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("./fonts/geist-latin-var.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Metric-matched fallback: the phone's own Roboto stretched to Geist's
+ * width, so the swap does not move the layout. */
+@font-face {
+  font-family: "Geist Fallback";
+  src: local("Roboto"), local("Arial");
+  size-adjust: 103%;
+  ascent-override: 98%;
+  descent-override: 28%;
+  line-gap-override: 0%;
+}
+
+:root {
+  color-scheme: dark;
+
+  /* ---- Surfaces (tonal elevation, low → high) ---- */
+  --surface: #0B0C0F;
+  --surface-1: #141519;
+  --surface-2: #1A1B20;
+  --surface-3: #212329;
+  --surface-4: #2B2D34;
+  --outline: #43464F;
+  --outline-variant: #25272D;
+
+  /* ---- Ink ---- */
+  --on-surface: #F4F2EE;
+  --on-surface-variant: #BCBEC5;
+  --on-surface-muted: #92959E;
+
+  /* ---- Brand roles ---- */
+  --primary: #FF7E5F;            /* accent: links, selection, focus, icons */
+  --primary-press: #FF9478;
+  --on-primary: #2B0A02;
+  --primary-container: #3A1E17;
+  --on-primary-container: #FFDBD1;
+  --secondary-container: #24262D;
+  --on-secondary-container: #E7E8EC;
+  --tertiary: #E6C364;           /* gold: place pins, stars, cycle */
+  --tertiary-container: #2F2812;
+  --on-tertiary-container: #F6E2A8;
+  --teal: #5ED6C5;
+
+  /* ---- Status roles ---- */
+  --success: #7BD88F;
+  --success-container: #12261A;
+  --on-success-container: #BDF2C9;
+  --warning: #F2B648;
+  --warning-container: #2E230D;
+  --on-warning-container: #FFE2A6;
+  --error: #FF8A80;
+  --error-container: #3A1718;
+  --on-error-container: #FFDAD6;
+  --info-container: #18233A;
+  --on-info-container: #C3D6F7;
+  /* status borders (full borders, never one-sided bars) */
+  --success-line: rgba(123, 216, 143, 0.28);
+  --warning-line: rgba(242, 182, 72, 0.32);
+  --error-line: rgba(255, 138, 128, 0.36);
+  --info-line: rgba(195, 214, 247, 0.22);
+
+  /* ---- Component roles (what each piece is painted with) ---- */
+  --card-bg: var(--surface-1);
+  --card-border: var(--outline-variant);
+  --card-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.035);   /* edge light, not a halo */
+  --field-bg: var(--surface-2);
+  --field-border: var(--outline-variant);
+  --field-border-hover: var(--outline);
+  --cta-bg: var(--primary);              /* the one filled button per screen */
+  --cta-bg-press: var(--primary-press);
+  --cta-ink: var(--on-primary);
+  --cta-shadow: 0 1px 0 rgba(255, 255, 255, 0.18) inset, 0 6px 18px -6px rgba(255, 126, 95, 0.45);
+  --seg-track: var(--surface-1);          /* segmented control track */
+  --seg-thumb: var(--surface-4);          /* selected segment */
+  --seg-thumb-ink: var(--on-surface);
+  --seg-thumb-icon: var(--primary);
+  --chip-sel-bg: var(--primary-container);
+  --chip-sel-border: rgba(255, 126, 95, 0.55);
+  --chip-sel-ink: var(--on-primary-container);
+  --hover-tint: rgba(255, 255, 255, 0.045);
+  --press-tint: rgba(255, 255, 255, 0.08);
+  --accent-tint: rgba(255, 126, 95, 0.1);
+  --nav-bg: rgba(14, 15, 19, 0.88);
+  --nav-blur: saturate(140%) blur(18px);
+  --nav-active-bg: var(--primary-container);
+  --nav-active-ink: var(--primary);
+  --sheet-bg: var(--surface-1);
+  --backdrop: rgba(3, 4, 6, 0.66);
+  --float-bg: #26282F;                    /* mini-bill, update banner */
+  --float-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --toast-bg: #F1EFEA;                    /* light snackbar on dark app */
+  --toast-ink: #17181C;
+  --toast-ink-muted: #5A5D66;
+  --toast-action: #B23A17;
+  --toast-ok: #1E7A3A;
+  --hero-bg: linear-gradient(160deg, #3A1E17 0%, #1D1412 62%, #16120F 100%);
+  --hero-ink: var(--on-primary-container);
+  --hero-bg-neg: linear-gradient(160deg, #3D1719 0%, #1C1213 70%);
+  --ticket-notch: var(--surface);
+
+  /* ---- Compatibility aliases (inline SVG + older rules read these) ---- */
+  --bg-canvas: var(--surface);
+  --bg-surface: var(--surface-1);
+  --bg-surface-sub: var(--surface-2);
+  --bg-track: var(--surface-3);
+  --coral: var(--primary);
+  --coral-press: var(--primary-press);
+  --gold: var(--tertiary);
+  --ink: var(--on-surface);
+  --ink-secondary: var(--on-surface-variant);
+  --ink-muted: var(--on-surface-muted);
+  --line-hairline: var(--outline-variant);
+  --danger-ink: var(--error);
+
+  /* ---- Type (one family, fixed rem scale, ratio ≈ 1.2) ---- */
+  --font: "Geist", "Geist Fallback", Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-num: var(--font);
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-display: 700;
+  --ls-body: 0;
+  --ls-title: -0.015em;
+  --ls-display: -0.035em;
+  --ls-caps: 0.06em;
+  --fs-display: 2.25rem;   /* 36 — the bill */
+  --fs-headline: 1.5rem;   /* 24 — screen title */
+  --fs-title-l: 1.25rem;   /* 20 */
+  --fs-title-m: 1.0625rem; /* 17 — card titles */
+  --fs-body: 1rem;         /* 16 */
+  --fs-body-m: 0.875rem;   /* 14 */
+  --fs-label: 0.875rem;    /* 14 — buttons, field labels */
+  --fs-label-s: 0.75rem;   /* 12 — meta, nav */
+
+  /* ---- Spacing (4-pt) ---- */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 20px; --s6: 24px; --s8: 32px;
+
+  /* ---- Shape ---- */
+  --r-sm: 8px; --r-md: 12px; --r-lg: 16px; --r-xl: 24px; --r-full: 999px;
+  --r-card: 16px;
+  --r-field: 12px;
+  --r-btn: 14px;      /* rounded-rect buttons (A); pills in B/C */
+  --r-chip: 10px;
+  --r-seg: 12px;
+
+  /* ---- Sizing ---- */
+  --touch: 48px;
+  --nav-h: 68px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-1: 120ms;
+  --dur-2: 200ms;
+  --dur-3: 280ms;
+}

@@ -1,0 +1,144 @@
+/* Alternate directions (NOT imported by default — tokens.css ships A).
+ *
+ * To switch the whole app:
+ *   1. styles.css: add  @import "./theme/directions-alt.css";  right
+ *      after the tokens.css import, and
+ *   2. index.html: <html lang="en" data-ui="b">  (or "c").
+ * Only token values change; every component follows.
+ *
+ * B "Midnight" — Monzo / Careem warmth: deep navy, Manrope, borderless
+ *   tonal cards with soft depth, pill buttons, coral-filled selection.
+ * C "Ink" — Uber / Revolut contrast: true black, Inter, white pill CTA
+ *   with black ink, coral reserved for selection and money accents.
+ */
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("./fonts/manrope-latin-var.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("./fonts/inter-latin-var.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ------------------------------------------------ B · Midnight */
+:root[data-ui="b"] {
+  --surface: #080D1C;
+  --surface-1: #101830;
+  --surface-2: #151F3B;
+  --surface-3: #1B2747;
+  --surface-4: #243256;
+  --outline: #3D4C77;
+  --outline-variant: #1F2A48;
+  --on-surface: #F3F0EA;
+  --on-surface-variant: #C2C8D8;
+  --on-surface-muted: #97A0B8;
+  --primary: #FF7A5C;
+  --primary-press: #FF9277;
+  --on-primary: #2B0A02;
+  --primary-container: #46221B;
+  --on-primary-container: #FFDBD1;
+  --secondary-container: #22305A;
+  --on-secondary-container: #DCE5F8;
+  --success-container: #10291E;
+  --warning-container: #33270C;
+  --error-container: #421A1C;
+  --info-container: #172A4C;
+
+  --card-bg: var(--surface-1);
+  --card-border: transparent;
+  --card-shadow: 0 10px 30px -14px rgba(0, 0, 0, 0.65);
+  --field-bg: var(--surface-3);
+  --field-border: transparent;
+  --field-border-hover: var(--outline);
+  --cta-shadow: 0 10px 24px -10px rgba(255, 122, 92, 0.6);
+  --seg-track: var(--surface-1);
+  --seg-thumb: var(--primary);
+  --seg-thumb-ink: var(--on-primary);
+  --seg-thumb-icon: var(--on-primary);
+  --chip-sel-bg: var(--primary);
+  --chip-sel-border: var(--primary);
+  --chip-sel-ink: var(--on-primary);
+  --nav-bg: rgba(12, 18, 38, 0.9);
+  --nav-active-bg: var(--secondary-container);
+  --nav-active-ink: var(--primary);
+  --sheet-bg: var(--surface-2);
+  --backdrop: rgba(4, 8, 18, 0.66);
+  --float-bg: #2A3760;
+  --hero-bg: linear-gradient(150deg, #6B2B1B 0%, #3F1D19 70%);
+  --hero-bg-neg: linear-gradient(150deg, #5A1C1E 0%, #351416 70%);
+
+  --font: "Manrope", Roboto, system-ui, sans-serif;
+  --fw-display: 800;
+  --ls-title: -0.01em;
+  --ls-display: -0.025em;
+  --r-card: 22px;
+  --r-field: 16px;
+  --r-btn: 999px;
+  --r-chip: 999px;
+  --r-seg: 999px;
+}
+
+/* ------------------------------------------------ C · Ink */
+:root[data-ui="c"] {
+  --surface: #000000;
+  --surface-1: #0F0F10;
+  --surface-2: #161617;
+  --surface-3: #1E1E20;
+  --surface-4: #29292C;
+  --outline: #45454A;
+  --outline-variant: #232326;
+  --on-surface: #FFFFFF;
+  --on-surface-variant: #C4C4C8;
+  --on-surface-muted: #98989F;
+  --primary: #FF8466;
+  --primary-press: #FF9A80;
+  --primary-container: #33170F;
+  --secondary-container: #232326;
+  --success-container: #0F2416;
+  --warning-container: #2B210A;
+  --error-container: #361415;
+  --info-container: #141E30;
+
+  --card-bg: var(--surface-1);
+  --card-border: var(--outline-variant);
+  --card-shadow: none;
+  --field-bg: var(--surface-2);
+  --field-border: var(--outline-variant);
+  --cta-bg: #F5F5F4;
+  --cta-bg-press: #FFFFFF;
+  --cta-ink: #0A0A0A;
+  --cta-shadow: none;
+  --seg-track: var(--surface-2);
+  --seg-thumb: #F5F5F4;
+  --seg-thumb-ink: #0A0A0A;
+  --seg-thumb-icon: #0A0A0A;
+  --chip-sel-bg: #F5F5F4;
+  --chip-sel-border: #F5F5F4;
+  --chip-sel-ink: #0A0A0A;
+  --nav-bg: rgba(0, 0, 0, 0.9);
+  --nav-active-bg: #F5F5F4;
+  --nav-active-ink: #0A0A0A;
+  --sheet-bg: var(--surface-1);
+  --float-bg: #232326;
+  --hero-bg: linear-gradient(160deg, #1E1E20 0%, #0F0F10 100%);
+  --hero-ink: #FFFFFF;
+
+  --font: "Inter", Roboto, system-ui, sans-serif;
+  --fw-display: 800;
+  --ls-title: -0.02em;
+  --ls-display: -0.04em;
+  --r-card: 14px;
+  --r-field: 10px;
+  --r-btn: 999px;
+  --r-chip: 999px;
+  --r-seg: 999px;
+}

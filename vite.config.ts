@@ -25,8 +25,8 @@ export default defineConfig({
         description: "Offline-first rent-a-car calculator for Chichawatni, Punjab, Pakistan.",
         start_url: base,
         display: "standalone",
-        background_color: "#0B1220",
-        theme_color: "#0B1220",
+        background_color: "#0B0C0F",
+        theme_color: "#0B0C0F",
         lang: "en",
         icons: [
           { src: `${base}icons/icon-192.png`, sizes: "192x192", type: "image/png", purpose: "any" },
@@ -35,7 +35,7 @@ export default defineConfig({
       },
       workbox: {
         // Precache the full app shell + seed data so it opens offline after first load.
-        globPatterns: ["**/*.{js,css,html,png,json,webmanifest}"],
+        globPatterns: ["**/*.{js,css,html,png,json,webmanifest,woff2}"],
         globIgnores: ["data/routes-seed.json"],
         // routes-seed.json (26.8 MB) is the repo's source of truth and stays
         // in public/data for local dev, but it is NEVER uploaded to GitHub
