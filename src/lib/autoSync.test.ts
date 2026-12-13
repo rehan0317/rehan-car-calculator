@@ -207,14 +207,16 @@ describe("backup status wording", () => {
   const now = Date.parse("2026-12-13T10:00:00.000Z");
   it("every state reads in plain English", () => {
     expect(statusView(base, now).text).toBe("Backed up · 2 min ago");
-    expect(statusView(base, now).chip).toBe("Backed up · 2 min");
+    expect(statusView(base, now).chip).toBe("Backed up · 2m");
+    expect(statusView({ ...base, lastSyncAt: "2026-12-13T09:59:50.000Z" }, now).chip).toBe("Backed up");
     expect(statusView({ ...base, phase: "syncing" }, now).text).toBe("Syncing…");
     expect(statusView({ ...base, phase: "offline" }, now).text).toMatch(/^Offline — will back up when online/);
     expect(statusView({ ...base, phase: "error" }, now).text).toMatch(/^Backup failed — tap to retry/);
     expect(statusView({ ...base, phase: "error" }, now).action).toBe("retry");
     expect(statusView({ ...base, phase: "signedOut" }, now).text).toMatch(/^Not signed in — sign in to back up/);
     expect(statusView({ ...base, phase: "signedOut" }, now, { hasData: true }).tone).toBe("warn");
-    expect(statusView({ ...base, pending: true }, now).chip).toBe("Saving…");
+    expect(statusView({ ...base, pending: true }, now).chip).toBe("Syncing…");
+    expect(statusView({ ...base, phase: "error" }, now).chip).toBe("Retry backup");
   });
   it("timeAgo", () => {
     expect(timeAgo(null, now)).toBe("never");

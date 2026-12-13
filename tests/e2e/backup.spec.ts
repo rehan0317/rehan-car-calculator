@@ -31,15 +31,21 @@ test("backup downloads as valid JSON, wipe, restore brings the trip back", async
   expect(parsed.schemaVersion).toBe(SCHEMA_VERSION);
 
   // Wipe: delete the trip, then restore from the downloaded file (Replace).
+  // 2026-12-13: delete is one tap (Undo snackbar, no popup).
   await page.getByRole("button", { name: "Trips", exact: true }).click();
-  page.once("dialog", (d) => d.accept());
   await page.getByText("Delete", { exact: true }).click();
   await expect(page.getByText("No trips yet")).toBeVisible();
   await page.getByRole("button", { name: "More", exact: true }).click();
-  page.once("dialog", (d) => d.accept()); // restore confirm
+  // Two confirms now: (1) restore this backup, (2) the backup holds a trip
+  // deleted after it was made — bring it back? (deletes stick unless the
+  // owner explicitly says yes). Accept both.
+  const seen: string[] = [];
+  page.on("dialog", (d) => { seen.push(d.message()); void d.accept(); });
   const fileInput = page.locator('input[type="file"]');
   await fileInput.setInputFiles(path!);
   await expect(page.getByText("Restore done")).toBeVisible();
+  expect(seen.length).toBe(2);
+  expect(seen[1]).toContain("you deleted later");
   await page.getByRole("button", { name: "Trips", exact: true }).click();
   await expect(page.getByText("Chichawatni → Sahiwal")).toBeVisible();
   await expect(page.getByText("Rs 5,668", { exact: true })).toBeVisible();

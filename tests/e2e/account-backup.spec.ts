@@ -159,7 +159,7 @@ test.describe("signed in (test seam, no real Firebase)", () => {
     });
     await page.goto("/");
     const chip = page.getByTestId("sync-chip");
-    await expect(chip).toContainText("Backup failed");
+    await expect(chip).toContainText("Retry backup");
     await chip.click();
     await expect(chip).toContainText("Backed up", { timeout: 15_000 });
   });

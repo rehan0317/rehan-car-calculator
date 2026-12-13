@@ -200,6 +200,13 @@ export function timeAgo(iso: string | null, nowMs: number): string {
   return `${days} d ago`;
 }
 
+/** Chip-sized "Backed up" label: fits 320 px ("Backed up", "Backed up · 2m"). */
+export function chipAgo(iso: string | null, nowMs: number): string {
+  const t = timeAgo(iso, nowMs);
+  if (t === "just now" || t === "never") return "Backed up";
+  return `Backed up · ${t.replace(" min ago", "m").replace(" h ago", "h").replace(" d ago", "d")}`;
+}
+
 export type Tone = "ok" | "busy" | "warn" | "error" | "muted";
 
 export interface StatusView {
@@ -223,12 +230,12 @@ export function statusView(s: SyncState, nowMs: number, opts: { hasData?: boolea
     case "offline":
       return { text: s.lastSyncAt ? `Offline — will back up when online. Last backup ${timeAgo(s.lastSyncAt, nowMs)}.` : "Offline — will back up when online.", chip: "Offline", tone: "muted", action: "none" };
     case "error":
-      return { text: `Backup failed — tap to retry.${s.nextRetryAt ? ` Trying again by itself in ${Math.max(1, Math.round((s.nextRetryAt - nowMs) / 1000))} s.` : ""}`, chip: "Backup failed · Retry", tone: "error", action: "retry" };
+      return { text: `Backup failed — tap to retry.${s.nextRetryAt ? ` Trying again by itself in ${Math.max(1, Math.round((s.nextRetryAt - nowMs) / 1000))} s.` : ""}`, chip: "Retry backup", tone: "error", action: "retry" };
     case "ok":
     case "idle":
     default:
       if (!s.lastSyncAt) return { text: "Waiting for the first backup…", chip: "Syncing…", tone: "busy", action: "none" };
-      if (s.pending) return { text: `Changes waiting to back up · last backup ${timeAgo(s.lastSyncAt, nowMs)}`, chip: "Saving…", tone: "busy", action: "none" };
-      return { text: `Backed up · ${timeAgo(s.lastSyncAt, nowMs)}`, chip: `Backed up · ${timeAgo(s.lastSyncAt, nowMs).replace(" ago", "")}`, tone: "ok", action: "none" };
+      if (s.pending) return { text: `Changes waiting to back up · last backup ${timeAgo(s.lastSyncAt, nowMs)}`, chip: "Syncing…", tone: "busy", action: "none" };
+      return { text: `Backed up · ${timeAgo(s.lastSyncAt, nowMs)}`, chip: chipAgo(s.lastSyncAt, nowMs), tone: "ok", action: "none" };
   }
 }
