@@ -20,6 +20,11 @@ export interface Place {
   lon: number;
   source: string;
   fetched_at: string;
+  /** Places v3: parent city id for an area/landmark inside a city. */
+  parentId?: string | null;
+  /** Places v3: landmark kind (hospital, university, market, mall,
+   *  railway station, bus station). */
+  kind?: string | null;
 }
 
 /** Place type: v1 seed uses `category`, v2 seed may use `type`. Either wins. */
@@ -109,6 +114,21 @@ export async function loadPlaces(): Promise<Place[]> {
   const res = await fetch(`${import.meta.env.BASE_URL}data/places.json`);
   if (!res.ok) throw new Error(`places.json failed: ${res.status}`);
   const raw: any[] = await res.json();
+  // Places v3 (2026-12-13): extra places ship as a separate, optional
+  // file so places.json stays byte-identical. Precached by Workbox like
+  // every other data/*.json; a missing file (older deploy) is ignored.
+  try {
+    const extra = await fetch(`${import.meta.env.BASE_URL}data/places-extra.json`);
+    if (extra.ok) {
+      const rows = await extra.json();
+      if (Array.isArray(rows)) {
+        const seen = new Set(raw.map((r) => r.id));
+        for (const r of rows) if (r && r.id && !seen.has(r.id)) raw.push(r);
+      }
+    }
+  } catch {
+    // Offline before first precache, or no extra file: seed only.
+  }
   // Normalise defensively: the v2 seed may use `type` instead of `category`,
   // and may carry nameUr/tehsil/district. All new fields are optional.
   const seed: Place[] = raw.map((r) => ({
@@ -124,6 +144,8 @@ export async function loadPlaces(): Promise<Place[]> {
     lon: r.lon ?? 0,
     source: r.source ?? "seed",
     fetched_at: r.fetched_at ?? "",
+    parentId: r.parent ?? r.parentId ?? null,
+    kind: r.kind ?? null,
   }));
   // User-added popular names (placeAliases table) merge into search/display
   // so they survive app updates; seed aliases are never overwritten.
@@ -162,8 +184,8 @@ export async function loadSeedRoutes(): Promise<SeedRoute[]> {
     ]);
     if (a.ok && b.ok) {
       const seed: SeedRoute[] = [...(await a.json()), ...(await b.json())];
-      routesCache = seed;
-      return seed;
+      routesCache = await withExtraRoutes(seed);
+      return routesCache;
     }
   } catch {
     // Fall through to the single-file load below.
@@ -171,8 +193,51 @@ export async function loadSeedRoutes(): Promise<SeedRoute[]> {
   const res = await fetch(`${import.meta.env.BASE_URL}data/routes-seed.json`);
   if (!res.ok) throw new Error(`routes-seed.json failed: ${res.status}`);
   const seed: SeedRoute[] = await res.json();
-  routesCache = seed;
-  return seed;
+  routesCache = await withExtraRoutes(seed);
+  return routesCache;
+}
+
+/** Places v3 (2026-12-13): routes for places-extra.json ship in an
+ *  optional third shard, routes-seed-part3.json (Chichawatni -> new place,
+ *  OSRM km, flagged APPROXIMATE). Only ADDS: a part3 row whose id already
+ *  exists in part1/part2 is ignored, so owner-verified hub routes can
+ *  never be replaced by it. Missing file = no extra routes. */
+async function withExtraRoutes(seed: SeedRoute[]): Promise<SeedRoute[]> {
+  try {
+    const res = await fetch(`${import.meta.env.BASE_URL}data/routes-seed-part3.json`);
+    if (!res.ok) return seed;
+    const extra = await res.json();
+    if (!Array.isArray(extra)) return seed;
+    return mergeExtraRoutes(seed, extra);
+  } catch {
+    return seed;
+  }
+}
+
+/** Pure merge used by the loader (exported for tests): existing ids win. */
+export function mergeExtraRoutes(seed: SeedRoute[], extra: SeedRoute[]): SeedRoute[] {
+  const ids = new Set(seed.map((r) => r.id));
+  const add = extra.filter((r) => r && r.id && !ids.has(r.id));
+  return add.length ? [...seed, ...add] : seed;
+}
+
+/** Prefix used on every auto-added (places v3) route flag. */
+export const APPROX_FLAG_PREFIX = "APPROXIMATE";
+
+/** How far to trust a route's km, for the search row / Quote screen:
+ *  - "owner": your own override, or an owner-verified hub (Google Maps
+ *    checked, e.g. Lahore 241, Multan 138);
+ *  - "checked": OSRM seed route without a warning;
+ *  - "approx": auto-added from OSM/OSRM (verify with odometer) or any
+ *    route carrying a VERIFY/review flag. */
+export type RouteConfidence = "owner" | "checked" | "approx";
+
+export function routeConfidence(r: { source?: string; flag?: string | null } | null | undefined, isOverride = false): RouteConfidence | null {
+  if (isOverride) return "owner";
+  if (!r) return null;
+  if ((r.source ?? "").startsWith("Google Maps")) return "owner";
+  if (r.flag) return "approx";
+  return "checked";
 }
 
 export function routeId(fromId: string, toId: string): string {
