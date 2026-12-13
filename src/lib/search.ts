@@ -297,7 +297,7 @@ export function compareSearchHits<T extends SearchablePlace>(a: SearchHit<T>, b:
 
 /** Precomputed index per places array (WeakMap: same array reused across
  *  keystrokes, so normalise/tokenise run once, not once per query). */
-interface IndexedPlace<T> { item: T; names: string[]; rawNames: string[]; tokens: string[][]; joined: string[] }
+interface IndexedPlace<T> { item: T; names: string[]; rawNames: string[]; tokens: string[][]; joined: string[]; contextFrom: number }
 const indexCache = new WeakMap<object, IndexedPlace<any>[]>();
 
 function indexPlaces<T extends SearchablePlace>(places: T[]): IndexedPlace<T>[] {
@@ -306,7 +306,17 @@ function indexPlaces<T extends SearchablePlace>(places: T[]): IndexedPlace<T>[] 
   const indexed: IndexedPlace<T>[] = places.map((p) => {
     const rawNames = [p.name, ...(p.aliases ?? [])];
     const names = rawNames.map(normalise);
-    return { item: p, names, rawNames, tokens: names.map(tokenise), joined: names.map((n) => n.replace(/ /g, "")) };
+    // Context name, Maps-style "Gulberg Lahore" / "A Block Vehari" /
+    // "Harappa Sahiwal": the place name followed by its district, so the
+    // owner can type the city after an area or village name. Scored a
+    // little below the plain name; never shown as the matched text.
+    const contextFrom = names.length;
+    const district = normalise(p.district ?? "");
+    if (district && !names[0].includes(district) && effectiveCategory(p) !== "city") {
+      names.push(`${names[0]} ${district}`);
+      rawNames.push(p.name);
+    }
+    return { item: p, names, rawNames, tokens: names.map(tokenise), joined: names.map((n) => n.replace(/ /g, "")), contextFrom };
   });
   indexCache.set(places, indexed);
   return indexed;
@@ -501,7 +511,13 @@ export function searchPlaces<T extends SearchablePlace>(
     let bestTier: MatchTier = "suggest";
     let matchedText = p.item.name;
     for (let ni = 0; ni < p.names.length; ni++) {
-      const [score, tier] = scoreName(q, qtokens, qj, p.names[ni], p.tokens[ni], p.joined[ni], ni > 0);
+      let [score, tier] = scoreName(q, qtokens, qj, p.names[ni], p.tokens[ni], p.joined[ni], ni > 0);
+      // Context name only counts when the query needs it (has more
+      // words than the name alone), so "gulberg" never double-scores.
+      if (ni >= p.contextFrom) {
+        if (qtokens.length <= p.tokens[0].length || score < 0) continue;
+        score -= 2;
+      }
       if (score > best) {
         best = score;
         bestTier = tier;

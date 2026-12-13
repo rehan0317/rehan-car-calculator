@@ -135,6 +135,22 @@ describe("chak forms (owner's typing)", () => {
   });
 });
 
+describe("area + city context (Maps-style 'Gulberg Lahore')", () => {
+  it("'gulberg lahore' finds Gulberg in Lahore; 'harappa sahiwal' finds Harappa", async () => {
+    const seed = await realSeed();
+    const g = searchPlaces("gulberg lahore", seed, 3, { origin: hub })[0];
+    expect(g.item.name).toBe("Gulberg");
+    expect(g.item.district).toBe("Lahore");
+    expect(g.matchedText).toBe("Gulberg");
+    const h = searchPlaces("harappa sahiwal", seed, 3, { origin: hub })[0];
+    expect(h.item.name).toBe("Harappa");
+  });
+  it("'model town lahore' picks the Lahore one, not Gujranwala's", async () => {
+    const seed = await realSeed();
+    expect(searchPlaces("model town lahore", seed, 3, { origin: hub })[0].item.district).toBe("Lahore");
+  });
+});
+
 describe("ranking: recency, usage, proximity", () => {
   const places = [
     { id: "a", name: "Islampura", aliases: [], category: "village", lat: 31.5, lon: 74.3 }, // far
