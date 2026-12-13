@@ -367,7 +367,7 @@ function PlacePicker(props: {
           onInput={(e) => { setQ((e.target as HTMLInputElement).value); setOpen(true); }} />
         {open && q !== "" && (
           <button type="button" class="place-search-btn" data-testid={`${props.testId}-clear`} aria-label="Clear search"
-            onClick={() => { setQ(""); inputRef.current?.focus(); }}>✕</button>
+            onClick={() => { setQ(""); inputRef.current?.focus(); }}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
         )}
         {speechCtor && (
           <button type="button" class={listening ? "place-search-btn listening" : "place-search-btn"} data-testid={`${props.testId}-mic`}
@@ -1684,7 +1684,7 @@ function QuoteScreen(props: {
             <span class="booking-prefix" aria-hidden="true">Rs</span>
             <input data-testid="manual-amount" type="text" inputMode="decimal" autocomplete="off" placeholder="optional — whole bill" aria-label="Total bill (manual) — agreed amount" value={manualAmount} onFocus={(e) => e.currentTarget.select()} onInput={(e) => setManualAmount((e.target as HTMLInputElement).value)} />
             {manualAmount !== "" && (
-              <button type="button" class="booking-clear" data-testid="manual-amount-clear" aria-label="Clear manual total bill" onClick={() => setManualAmount("")}>✕</button>
+              <button type="button" class="booking-clear" data-testid="manual-amount-clear" aria-label="Clear manual total bill" onClick={() => setManualAmount("")}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
             )}
           </span>
         </div>
@@ -2044,7 +2044,7 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
             <span class="booking-prefix" aria-hidden="true">Rs</span>
             <input type="text" inputMode="decimal" autocomplete="off" data-testid="manual-trip-manual" aria-label="Total bill (manual) — agreed amount" value={mManual} onFocus={(e) => e.currentTarget.select()} onInput={(e) => setMManual((e.target as HTMLInputElement).value)} placeholder="optional — whole bill" />
             {mManual !== "" && (
-              <button type="button" class="booking-clear" data-testid="manual-trip-manual-clear" aria-label="Clear manual total bill" onClick={() => setMManual("")}>✕</button>
+              <button type="button" class="booking-clear" data-testid="manual-trip-manual-clear" aria-label="Clear manual total bill" onClick={() => setMManual("")}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
             )}
           </span>
         </label>
@@ -2907,7 +2907,7 @@ function SummaryScreen(props: { trips: TripRow[]; settings: SettingsRow | null; 
             <span class="summary-cat-bar"><i style={{ width: `${pct}%`, background: color }} /></span>
             <span class="summary-cat-sub">{rows.length} expense{rows.length === 1 ? "" : "s"} · {pct}%</span>
           </span>
-          <span class="summary-cat-chev" aria-hidden="true">›</span>
+          <span class="summary-cat-chev" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6" /></svg></span>
         </button>
         {expanded && (
           <div class="summary-cat-detail" data-testid="summary-category-detail">
@@ -2978,7 +2978,7 @@ function SummaryScreen(props: { trips: TripRow[]; settings: SettingsRow | null; 
               onClear={() => { setHoveredCat(null); setSelectedCat(null); }}
             />
             {selectedCat && (
-              <button type="button" class="donut-reset" data-testid="summary-donut-reset" onClick={() => { setHoveredCat(null); setSelectedCat(null); }}>✕ Back to total</button>
+              <button type="button" class="donut-reset" data-testid="summary-donut-reset" onClick={() => { setHoveredCat(null); setSelectedCat(null); }}><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>Back to total</button>
             )}
             <div class="expense-sheet summary-cats">
               {catGroups.map((g) => renderCategory(g.cat, CATEGORIES.find((c) => c.value === g.cat)?.label ?? g.cat, g.cat, g.counted, CATEGORY_COLORS[g.cat], g.rows))}
