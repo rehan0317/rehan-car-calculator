@@ -19,7 +19,7 @@
  *  so whichever action happened last wins on every device, in any
  *  order of syncs.
  */
-import { db } from "./db";
+import { db, type CarDB } from "./db";
 
 export interface TombRecord {
   collection: string;
@@ -101,10 +101,10 @@ export async function recordRestore(collection: string, rowId: string): Promise<
 }
 
 /** All local tombstone records (deleted + restored keys merged). */
-export async function localTombRecords(): Promise<TombRecord[]> {
+export async function localTombRecords(d: CarDB = db): Promise<TombRecord[]> {
   const byKey = new Map<string, TombRecord>();
   try {
-    const rows = await db.meta.toArray();
+    const rows = await d.meta.toArray();
     for (const r of rows) {
       const isDel = r.id.startsWith("deleted:");
       const isRes = r.id.startsWith("restored:");
@@ -124,13 +124,13 @@ export async function localTombRecords(): Promise<TombRecord[]> {
 
 /** Store merged records locally (so this device keeps every delete and
  *  restore it has seen, even if the cloud copy changes). */
-export async function saveLocalTombRecords(records: Iterable<TombRecord>): Promise<void> {
+export async function saveLocalTombRecords(records: Iterable<TombRecord>, d: CarDB = db): Promise<void> {
   const puts: Array<{ id: string; value: string }> = [];
   for (const t of records) {
     if (t.deletedAt) puts.push({ id: `deleted:${t.collection}:${t.rowId}`, value: t.deletedAt });
     if (t.restoredAt) puts.push({ id: `restored:${t.collection}:${t.rowId}`, value: t.restoredAt });
   }
-  if (puts.length) await db.meta.bulkPut(puts);
+  if (puts.length) await d.meta.bulkPut(puts);
 }
 
 /** Ids deleted right now in this device's local records, per collection. */

@@ -42,7 +42,7 @@
  *  NOT synced (rebuilt locally): tollPlazas / routeTolls (seed-derived),
  *  placeUsage (rebuilt by use), meta (local only).
  */
-import { db } from "./db";
+import { db, type CarDB } from "./db";
 import { deletedIdsByCollection, localTombRecords, mergeTombs, needsUpload, saveLocalTombRecords, tombKey, type TombRecord } from "./tombstones";
 
 // Firestore is loaded on demand (2026-12-12, slow-net round): only a
@@ -268,17 +268,21 @@ export interface SyncResult {
  *    (treated as a first sync), so a stale state can never make a
  *    download overwrite this phone's rows. */
 export async function syncNow(uid: string): Promise<SyncResult> {
+  // Pinned for the whole sync (account-separate round, 2026-12-13): if
+  // the owner switches account while this sync is in flight, it keeps
+  // reading and writing the database it started on — never the new one.
+  const sdb = db;
   const fs = await loadFirestore();
-  const storedUid = (await db.meta.get("sync:uid"))?.value ?? null;
+  const storedUid = (await sdb.meta.get("sync:uid"))?.value ?? null;
   const stored: SyncState = storedUid && storedUid !== uid
     ? {}
-    : JSON.parse((await db.meta.get("sync:state"))?.value ?? "{}");
+    : JSON.parse((await sdb.meta.get("sync:state"))?.value ?? "{}");
   let uploaded = 0;
   let downloaded = 0;
   let deleted = 0;
   // Tombstones: local records (deletes + restores written on this phone)
   // merged with the cloud records (written by the other device).
-  const localTombs = await localTombRecords();
+  const localTombs = await localTombRecords(sdb);
   let remoteTombs: TombRecord[] = [];
   try {
     const snap = await getDocs(collection(fs, `users/${uid}/deleted`));
@@ -305,7 +309,7 @@ export async function syncNow(uid: string): Promise<SyncResult> {
   }
   // Keep every record this phone has now seen (so it survives even if the
   // cloud copy is ever pruned).
-  try { await saveLocalTombRecords(merged.values()); } catch { /* ignore */ }
+  try { await saveLocalTombRecords(merged.values(), sdb); } catch { /* ignore */ }
   const tombByCollection = deletedIdsByCollection(merged);
   const nextState: SyncState = {};
   for (const t of SYNC_TABLES) {
@@ -315,7 +319,7 @@ export async function syncNow(uid: string): Promise<SyncResult> {
       const { _syncUpdatedAt, ...rest } = data;
       return { id: d.id, stamp: (_syncUpdatedAt as string) ?? "", data: rest };
     });
-    const local = await db.table(t.table).toArray();
+    const local = await sdb.table(t.table).toArray();
     const localHashAtPlan = new Map<string, string>();
     for (const r of local) localHashAtPlan.set(String(r[t.idField]), hashRow(r));
     const tableState: SyncState = {};
@@ -335,7 +339,7 @@ export async function syncNow(uid: string): Promise<SyncResult> {
     }
     // Apply downloads + local deletes atomically, skipping any row the
     // owner changed since it was read above (see applyGuarded).
-    const applied = await applyGuarded(t, plan, localHashAtPlan, tableState);
+    const applied = await applyGuarded(t, plan, localHashAtPlan, tableState, sdb);
     downloaded += applied.downloaded;
     deleted += applied.deleted;
     if (plan.deleteRemote.length) {
@@ -346,9 +350,9 @@ export async function syncNow(uid: string): Promise<SyncResult> {
     }
     Object.assign(nextState, plan.newState);
   }
-  await db.meta.put({ id: "sync:state", value: JSON.stringify(nextState) });
-  await db.meta.put({ id: "sync:lastSyncAt", value: new Date().toISOString() });
-  await db.meta.put({ id: "sync:uid", value: uid });
+  await sdb.meta.put({ id: "sync:state", value: JSON.stringify(nextState) });
+  await sdb.meta.put({ id: "sync:lastSyncAt", value: new Date().toISOString() });
+  await sdb.meta.put({ id: "sync:uid", value: uid });
   return { ok: true, uploaded, downloaded, deleted };
 }
 
@@ -363,18 +367,19 @@ export async function applyGuarded(
   plan: SyncPlan,
   localHashAtPlan: Map<string, string>,
   prevState: SyncState,
+  d: CarDB = db,
 ): Promise<{ downloaded: number; deleted: number; skipped: string[] }> {
   let downloaded = 0;
   let deleted = 0;
   const skipped: string[] = [];
-  const table = db.table(t.table);
+  const table = d.table(t.table);
   const rollback = (id: string) => {
     const key = `${t.table}:${id}`;
     if (prevState[key]) plan.newState[key] = prevState[key];
     else delete plan.newState[key];
     skipped.push(id);
   };
-  await db.transaction("rw", table, async () => {
+  await d.transaction("rw", table, async () => {
     for (const d of plan.download) {
       const cur = await table.get(d.id);
       const before = localHashAtPlan.get(d.id);

@@ -4,7 +4,8 @@ import { AutoSync, statusView, type SyncState as AutoSyncState } from "./lib/aut
 import { announceUndo, deleteCustomPlace as deleteCustomPlaceUndoable, deleteExpense, deleteSettlement as deleteSettlementUndoable, deleteTrip, emitUndone, onUndoable, onUndone, putSynced, putWithUndo, resetRouteOverride, undoBundle, UNDO_WINDOW_MS, type UndoBundle } from "./lib/deletes";
 import { authErrorMessage, countUnsynced, getLastSyncAt, recordDelete, syncNow, MAX_PHOTO_SYNC_CHARS } from "./lib/sync";
 import { calcQuoteV2, calcManualSettlement, findDoubleCountedIds, haversineKm, parseInput, roundPKR, round2, settlementPrefill, type QuoteV2Input } from "./lib/calc";
-import { db, getSettings, requestPersistence, todayISO, uid, daysSince, APP_VERSION, SCHEMA_VERSION, type CarRow, type DriverRow, type ExpenseRow, type RouteOverrideRow, type SettlementRow, type SettingsRow, type TaughtAnswerRow, type TripRow } from "./lib/db";
+import { activeDbOwnedBy, attachGuestTo, declineGuest, enterAccount, guestOfferFor, knownAccounts, GUEST_DB } from "./lib/accounts";
+import { activeDbName, db, getSettings, requestPersistence, todayISO, uid, daysSince, APP_VERSION, SCHEMA_VERSION, type CarRow, type DriverRow, type ExpenseRow, type RouteOverrideRow, type SettlementRow, type SettingsRow, type TaughtAnswerRow, type TripRow } from "./lib/db";
 import { periodRange, summarize, type SummaryPeriod } from "./lib/summary";
 import { computeOdometer, pendingStats, roundRate, settledTripIds } from "./lib/odometer";
 import { cycleMonthRange, cyclePosition, cycleWeekRange, formatRangeShort, DEFAULT_CAR_GIVEN_ON } from "./lib/cycle";
@@ -484,8 +485,15 @@ function PlacePicker(props: {
   );
 }
 
+// Account-separate (2026-12-13): the app re-mounts when the account (and
+// so the database) changes; these keep the open tab and tell the new
+// mount which database was shown before, for the "switched" note.
+let rememberedTab: "quote" | "trips" | "expenses" | "settlements" | "summary" | "more" = "quote";
+let lastShownDb: string | null = null;
+
 export default function App() {
-  const [tab, setTab] = useState<"quote" | "trips" | "expenses" | "settlements" | "summary" | "more">("quote");
+  const [tab, setTabState] = useState<"quote" | "trips" | "expenses" | "settlements" | "summary" | "more">(rememberedTab);
+  const setTab = (t: typeof tab) => { rememberedTab = t; setTabState(t); };
   const [places, setPlaces] = useState<Place[]>([]);
   const [settings, setSettings] = useState<SettingsRow | null>(null);
   const [cars, setCars] = useState<CarRow[]>([]);
@@ -505,6 +513,11 @@ export default function App() {
   const [nowTick, setNowTick] = useState(Date.now());
   const [undos, setUndos] = useState<Array<{ b: UndoBundle; until: number }>>([]);
   const [focusAccount, setFocusAccount] = useState(0);
+  // Guest space (signed-out records) waiting to be added to this account —
+  // asked, never automatic (lib/accounts.ts).
+  const [guestOffer, setGuestOffer] = useState<{ uid: string; email: string | null; count: number } | null>(null);
+  const [acctNote, setAcctNote] = useState("");
+  useEffect(() => { if (!acctNote) return; const t = window.setTimeout(() => setAcctNote(""), 8000); return () => window.clearTimeout(t); }, [acctNote]);
   const refreshRef = useRef<(fromSync?: boolean) => Promise<void>>(async () => {});
   const ctl = useRef<AutoSync | null>(null);
   // Test seam (e2e + screenshots only): Playwright can pre-set
@@ -514,7 +527,12 @@ export default function App() {
   const seam = typeof window !== "undefined" ? (window as any).__carTestSeam : undefined;
   if (!ctl.current) {
     ctl.current = new AutoSync({
-      sync: (uid) => (seam?.sync ? seam.sync(uid) : syncNow(uid)),
+      // Account-separate (2026-12-13): a database only ever syncs with the
+      // cloud of the account it belongs to.
+      sync: async (uid) => {
+        if (!(await activeDbOwnedBy(uid))) throw new Error("This phone's records belong to another account — not synced.");
+        return seam?.sync ? seam.sync(uid) : syncNow(uid);
+      },
       isOnline: () => (typeof navigator === "undefined" ? true : navigator.onLine !== false),
       now: () => Date.now(),
       setTimer: (fn, ms) => window.setTimeout(fn, ms),
@@ -593,15 +611,37 @@ export default function App() {
     let unsub: (() => void) | null = null;
     let cancelled = false;
     getLastSyncAt().then((last) => { if (!ctl.current?.current.email) setSync((st) => st ?? { phase: "signedOut", email: null, lastSyncAt: last, pending: false, failures: 0, nextRetryAt: null, lastResult: null, error: null }); }).catch(() => {});
+    // Account-separate (2026-12-13): every login state opens its own
+    // database first (lib/accounts.ts). When that changes the database
+    // the whole app re-mounts on it, and this listener runs again there.
+    let seq = 0;
+    const onUser = async (u: AuthUserInfo | null) => {
+      const my = ++seq;
+      const user = u ? { uid: u.uid, email: u.email } : null;
+      try { if (await enterAccount(user)) return; } catch { /* storage error — stay on the open database */ }
+      if (cancelled || my !== seq) return;
+      setAuthUser(user);
+      ctl.current?.setUser(user, await getLastSyncAt());
+      const switched = lastShownDb !== null && lastShownDb !== activeDbName();
+      lastShownDb = activeDbName();
+      if (user && switched) setAcctNote(`Showing ${user.email ?? "this account"}'s records — each email keeps its own.`);
+      if (user) {
+        try { const n = await guestOfferFor(user.uid); if (!cancelled && my === seq) setGuestOffer(n ? { ...user, count: n } : null); } catch { /* ignore */ }
+      } else {
+        setGuestOffer(null);
+        if (switched) setAcctNote(activeDbName() === GUEST_DB ? "Signed out. Your account's records are kept safe on this phone and come back when you log in. Anything you add now stays separate." : "");
+      }
+    };
+    if (seam?.watch) {
+      // Test seam with a switchable fake login (e2e only).
+      unsub = seam.watch(onUser);
+      return () => { cancelled = true; unsub?.(); };
+    }
     if (seam?.user) {
-      setAuthUser(seam.user);
-      getLastSyncAt().then((last) => ctl.current?.setUser(seam.user, last));
+      void onUser(seam.user);
       return () => { cancelled = true; };
     }
-    watchAuth(async (u: AuthUserInfo | null) => {
-      setAuthUser(u ? { uid: u.uid, email: u.email } : null);
-      ctl.current?.setUser(u ? { uid: u.uid, email: u.email } : null, await getLastSyncAt());
-    }).then((off) => { if (cancelled) off(); else unsub = off; }).catch(() => { /* offline first load: stays signed out, app works */ });
+    watchAuth(onUser).then((off) => { if (cancelled) off(); else unsub = off; }).catch(() => { /* offline first load: stays signed out, app works */ });
     return () => { cancelled = true; unsub?.(); };
   }, []);
 
@@ -666,6 +706,24 @@ export default function App() {
         ) : null}
       </header>
       {loadError && <div class="warn" role="alert">Could not load saved routes: {loadError}. Manual km entry still works.</div>}
+      {guestOffer && (
+        <div class="logout-warn" role="alert" data-testid="guest-attach" style={{ margin: "8px 12px 0" }}>
+          <b>{guestOffer.count === 1 ? "1 record was" : `${guestOffer.count} records were`} added on this phone while signed out.</b>
+          <p>Add {guestOffer.count === 1 ? "it" : "them"} to {guestOffer.email ?? "this account"}? Nothing is added unless you say so — kept separate, {guestOffer.count === 1 ? "it stays" : "they stay"} on this phone for signed-out use.</p>
+          <div class="row">
+            <button type="button" class="primary" data-testid="guest-attach-yes" onClick={async () => {
+              const offer = guestOffer; setGuestOffer(null);
+              try {
+                const n = await attachGuestTo(db, async () => { if (await hasUserData()) await saveLocalSnapshot("Before adding signed-out records"); });
+                setAcctNote(`${n === 1 ? "1 record" : `${n} records`} added to ${offer.email ?? "this account"}.`);
+              } catch { setAcctNote("Couldn't add the signed-out records — they are still kept on this phone."); }
+              await refresh();
+            }}>Add to this account</button>
+            <button type="button" data-testid="guest-attach-no" onClick={() => { declineGuest(guestOffer.uid, guestOffer.count); setGuestOffer(null); }}>Keep separate</button>
+          </div>
+        </div>
+      )}
+      {acctNote && <p class="ok-note" role="status" data-testid="acct-note" style={{ margin: "8px 12px 0" }} onClick={() => setAcctNote("")}>{acctNote}</p>}
       <div class="tab-view" key={tab} data-loaded={loaded ? "1" : "0"}>
       {tab === "quote" && <QuoteScreen places={places} cars={cars} settings={settings} usage={usage} bumpUsage={bumpUsage} onSaved={refresh} onReloadPlaces={reloadPlaces} onSettingsChanged={refresh} />}
       {tab === "trips" && <TripsScreen trips={trips} settings={settings} onChanged={refresh} setTab={setTab} loaded={loaded} />}
@@ -3090,8 +3148,9 @@ function AccountSection(props: { authUser: { uid: string; email: string | null }
     setError(""); setInfo("");
     setBusy(true);
     try {
-      if (m === "signup") await signUpWithEmail(e, password);
-      else await logInWithEmail(e, password);
+      const seamAuth = typeof window !== "undefined" ? (window as any).__carTestSeam : undefined;
+      if (m === "signup") await (seamAuth?.signup ?? signUpWithEmail)(e, password);
+      else await (seamAuth?.login ?? logInWithEmail)(e, password);
       setPassword("");
     } catch (err) {
       setError(authErrorMessage(err));
@@ -3152,13 +3211,24 @@ function AccountSection(props: { authUser: { uid: string; email: string | null }
           </div>
         )}
         <p class="hint">Logging out keeps everything on this phone. Log in on any phone or PC to get your data back.</p>
+        <p class="hint" data-testid="account-separate-note">Each email has its own records. Logging in with another email opens its own separate records — this account's stay here, untouched, for when you log back in.</p>
       </div>
     );
   }
+  const others = knownAccounts().filter((a) => a.email);
 
   return (
     <div class="backup-card account-card">
       <div class={`sync-status-line tone-${props.hasData ? "warn" : "muted"}`} data-testid="signed-out-status"><span class="sync-dot" aria-hidden="true" />{offline ? "Offline — you can still use the app. Sign in when the internet is back to back up." : props.hasData ? "Not signed in — sign in to back up. Your records are only on this phone." : "Not signed in — sign in to back up."}</div>
+      {activeDbName() === GUEST_DB && <p class="hint" data-testid="guest-space-note">Signed out: you are in a separate space on this phone. Your accounts' records are kept safe and come back when you log in.</p>}
+      {others.length > 0 && (
+        <div class="acct-known" data-testid="known-accounts">
+          <small>Accounts on this phone (tap to log in):</small>
+          <div class="row" style={{ flexWrap: "wrap" }}>
+            {others.map((a) => <button type="button" class="mini" key={a.uid} data-testid="known-account" onClick={() => { setEmail(a.email ?? ""); setMode("login"); setError(""); }}>{a.email}</button>)}
+          </div>
+        </div>
+      )}
       <div class="seg account-tabs" role="tablist">
         <button type="button" role="tab" aria-selected={mode === "login"} class={mode === "login" ? "active" : ""} data-testid="auth-tab-login" onClick={() => { setMode("login"); setError(""); setInfo(""); }}>Log in</button>
         <button type="button" role="tab" aria-selected={mode === "signup"} class={mode === "signup" ? "active" : ""} data-testid="auth-tab-signup" onClick={() => { setMode("signup"); setError(""); setInfo(""); }}>Create account</button>
