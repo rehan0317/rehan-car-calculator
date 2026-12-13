@@ -14,27 +14,11 @@
  *  Init is lazy (firebaseApp() on first use) so the app starts instantly
  *  offline and never blocks on the network when the user is signed out.
  */
-import { initializeApp, type FirebaseApp } from "firebase/app";
 import { getAuth, type Auth } from "firebase/auth";
 import { getFirestore, type Firestore } from "firebase/firestore";
+import { firebaseApp } from "./firebaseApp";
 
-const firebaseConfig = {
-  apiKey: "AIzaSyA78WBK1-fkY2SfOmNncQy2L5Etl_Zj_Rw",
-  authDomain: "rehan-car-calculator.firebaseapp.com",
-  projectId: "rehan-car-calculator",
-  storageBucket: "rehan-car-calculator.firebasestorage.app",
-  messagingSenderId: "746771596993",
-  appId: "1:746771596993:web:3a74963d40676b32a8b640",
-};
-
-export const FIREBASE_PROJECT_ID = "rehan-car-calculator";
-
-let app: FirebaseApp | null = null;
-
-export function firebaseApp(): FirebaseApp {
-  if (!app) app = initializeApp(firebaseConfig);
-  return app;
-}
+export { firebaseApp, FIREBASE_PROJECT_ID } from "./firebaseApp";
 
 export function firebaseAuth(): Auth {
   return getAuth(firebaseApp());

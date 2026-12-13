@@ -54,10 +54,12 @@ let doc: Firestore["doc"];
 let getDocs: Firestore["getDocs"];
 let writeBatch: Firestore["writeBatch"];
 async function loadFirestore(): Promise<any> {
-  const fsMod = await import("firebase/firestore");
-  ({ collection, doc, getDocs, writeBatch } = fsMod);
-  const { firebaseDb } = await import("./firebase");
-  return firebaseDb();
+  // Destructured straight from the import so the bundler keeps only
+  // these four functions (a namespace object would pull in all of it).
+  const { collection: c, doc: d, getDocs: g, writeBatch: w, getFirestore } = await import("firebase/firestore");
+  collection = c; doc = d; getDocs = g; writeBatch = w;
+  const { firebaseApp } = await import("./firebaseApp");
+  return getFirestore(firebaseApp());
 }
 
 export interface SyncTable {

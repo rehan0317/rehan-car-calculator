@@ -14,27 +14,33 @@ let currentUid: string | null = null;
  *  not known yet) — the same value `firebaseAuth().currentUser?.uid` gave. */
 export function currentAuthUid(): string | null { return currentUid; }
 
-const load = () => Promise.all([import("firebase/auth"), import("./firebase")]);
+// Each function destructures exactly what it uses from the dynamic
+// import, so the bundler keeps only those parts of firebase/auth.
+const fbAuth = async () => {
+  const { getAuth } = await import("firebase/auth");
+  const { firebaseApp } = await import("./firebaseApp");
+  return getAuth(firebaseApp());
+};
 
 export async function watchAuth(cb: (u: AuthUserInfo | null) => void): Promise<() => void> {
-  const [{ onAuthStateChanged }, { firebaseAuth }] = await load();
-  return onAuthStateChanged(firebaseAuth(), (u) => {
+  const { onAuthStateChanged } = await import("firebase/auth");
+  return onAuthStateChanged(await fbAuth(), (u) => {
     currentUid = u?.uid ?? null;
     cb(u ? { uid: u.uid, email: u.email } : null);
   });
 }
 
 export async function signUpWithEmail(email: string, password: string): Promise<void> {
-  const [{ createUserWithEmailAndPassword }, { firebaseAuth }] = await load();
-  await createUserWithEmailAndPassword(firebaseAuth(), email, password);
+  const { createUserWithEmailAndPassword } = await import("firebase/auth");
+  await createUserWithEmailAndPassword(await fbAuth(), email, password);
 }
 
 export async function logInWithEmail(email: string, password: string): Promise<void> {
-  const [{ signInWithEmailAndPassword }, { firebaseAuth }] = await load();
-  await signInWithEmailAndPassword(firebaseAuth(), email, password);
+  const { signInWithEmailAndPassword } = await import("firebase/auth");
+  await signInWithEmailAndPassword(await fbAuth(), email, password);
 }
 
 export async function logOut(): Promise<void> {
-  const [{ signOut }, { firebaseAuth }] = await load();
-  await signOut(firebaseAuth());
+  const { signOut } = await import("firebase/auth");
+  await signOut(await fbAuth());
 }
