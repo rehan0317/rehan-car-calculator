@@ -41,7 +41,7 @@ test("expense chips: Oil chip saves the expense; Petrol + Food chips exist, no T
   await expectNoHorizontalScroll(page);
 });
 
-test("expense inline delete confirm: Cancel keeps the row, Yes deletes it", async ({ page }) => {
+test("expense delete: one tap deletes, UNDO brings it back, delete again sticks (2026-12-13)", async ({ page }) => {
   await page.getByRole("button", { name: "Expenses", exact: true }).click();
   await page.getByTestId("expense-amount").fill("2000");
   await page.getByTestId("expense-category-tyre").click();
@@ -50,12 +50,13 @@ test("expense inline delete confirm: Cancel keeps the row, Yes deletes it", asyn
   await expect(page.locator("main")).toContainText("Rs 2,000");
 
   await page.getByTestId("delete-expense").click();
-  await expect(page.getByText("Delete this expense?")).toBeVisible();
-  await page.getByTestId("cancel-delete-expense").click();
+  await expect(page.getByTestId("undo-snackbar")).toContainText("Expense deleted");
+  await expect(page.locator("main")).not.toContainText("Rs 2,000");
+  await page.getByTestId("undo-btn").click();
   await expect(page.locator("main")).toContainText("Rs 2,000");
+  await expect(page.getByTestId("undo-snackbar")).toHaveCount(0);
 
   await page.getByTestId("delete-expense").click();
-  await page.getByTestId("confirm-delete-expense").click();
   await expect(page.locator("main")).not.toContainText("Rs 2,000");
   await expectNoHorizontalScroll(page);
 });

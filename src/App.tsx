@@ -507,9 +507,14 @@ export default function App() {
   const [focusAccount, setFocusAccount] = useState(0);
   const refreshRef = useRef<(fromSync?: boolean) => Promise<void>>(async () => {});
   const ctl = useRef<AutoSync | null>(null);
+  // Test seam (e2e + screenshots only): Playwright can pre-set
+  // window.__carTestSeam = { user, sync } before the app loads, to show the
+  // signed-in backup states without touching the real Firebase project.
+  // Nothing in the app ever sets it, so production always uses Firebase.
+  const seam = typeof window !== "undefined" ? (window as any).__carTestSeam : undefined;
   if (!ctl.current) {
     ctl.current = new AutoSync({
-      sync: (uid) => syncNow(uid),
+      sync: (uid) => (seam?.sync ? seam.sync(uid) : syncNow(uid)),
       isOnline: () => (typeof navigator === "undefined" ? true : navigator.onLine !== false),
       now: () => Date.now(),
       setTimer: (fn, ms) => window.setTimeout(fn, ms),
@@ -588,6 +593,11 @@ export default function App() {
     let unsub: (() => void) | null = null;
     let cancelled = false;
     getLastSyncAt().then((last) => { if (!ctl.current?.current.email) setSync((st) => st ?? { phase: "signedOut", email: null, lastSyncAt: last, pending: false, failures: 0, nextRetryAt: null, lastResult: null, error: null }); }).catch(() => {});
+    if (seam?.user) {
+      setAuthUser(seam.user);
+      getLastSyncAt().then((last) => ctl.current?.setUser(seam.user, last));
+      return () => { cancelled = true; };
+    }
     watchAuth(async (u: AuthUserInfo | null) => {
       setAuthUser(u ? { uid: u.uid, email: u.email } : null);
       ctl.current?.setUser(u ? { uid: u.uid, email: u.email } : null, await getLastSyncAt());
@@ -3069,6 +3079,8 @@ function AccountSection(props: { authUser: { uid: string; email: string | null }
   const [logoutWarn, setLogoutWarn] = useState<number | null>(null);
   const view = props.sync ? statusView(props.sync, props.nowTick, { hasData: props.hasData }) : null;
   const offline = typeof navigator !== "undefined" && navigator.onLine === false;
+  // Log out only signs out of the account — it never touches local data.
+  const doLogOut: () => Promise<void> = (typeof window !== "undefined" && (window as any).__carTestSeam?.logout) || logOut;
 
   const submit = async (m: "signup" | "login") => {
     const e = email.trim();
@@ -3113,7 +3125,7 @@ function AccountSection(props: { authUser: { uid: string; email: string | null }
       if (!offline) { try { await props.onSyncNow(); } catch { /* counted below */ } }
       const n = await countUnsynced();
       if (n > 0) { setLogoutWarn(n); return; }
-      await logOut();
+      await doLogOut();
     } finally {
       setBusy(false);
     }
@@ -3135,7 +3147,7 @@ function AccountSection(props: { authUser: { uid: string; email: string | null }
             <p>{offline ? "You are offline. " : ""}They stay safe on this phone and back up the next time you log in here. Logging out never deletes anything on this phone.</p>
             <div class="row">
               <button type="button" class="primary" data-testid="logout-cancel" onClick={() => { setLogoutWarn(null); void props.onSyncNow(); }}>Stay signed in</button>
-              <button type="button" data-testid="logout-anyway" onClick={async () => { setLogoutWarn(null); await logOut(); }}>Log out anyway</button>
+              <button type="button" data-testid="logout-anyway" onClick={async () => { setLogoutWarn(null); await doLogOut(); }}>Log out anyway</button>
             </div>
           </div>
         )}

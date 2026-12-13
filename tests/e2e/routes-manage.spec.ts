@@ -39,10 +39,10 @@ test("More: delete (hide) a route, restore it from Hidden routes", async ({ page
   // called Arifwala) — pin the real one by its km, 62.6 (Google Maps).
   const card = list.locator("article.card", { hasText: "Chichawatni → Arifwala · 62.6 km" }).first();
   await expect(card).toContainText("Chichawatni → Arifwala");
+  // 2026-12-13: one tap hides it, with an Undo snackbar (no confirm step).
   await card.getByTestId("delete-route").click();
-  await expect(page.getByText(/Hide this route?/)).toBeVisible();
-  await page.getByTestId("confirm-delete-route").click();
-  await expect(page.getByText(/Route hidden/)).toBeVisible();
+  await expect(page.getByText(/Route hidden\. You can restore/)).toBeVisible();
+  await expect(page.getByTestId("undo-snackbar")).toContainText("Route hidden");
   await expect(list).not.toContainText("Chichawatni → Arifwala · 62.6 km");
   const hidden = page.getByTestId("hidden-routes");
   await hidden.getByText("Hidden routes").click();

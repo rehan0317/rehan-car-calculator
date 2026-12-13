@@ -106,10 +106,10 @@ test("(f) delete: save, delete from History — entry gone", async ({ page }) =>
   await page.getByText("History").click();
   const card = page.locator("details article.card").first();
   await expect(card).toContainText("Delete Driver");
+  // 2026-12-13: one tap deletes, with an Undo snackbar (no confirm step).
   await card.getByTestId("delete-settlement").click();
-  await expect(page.getByText(/Delete this settlement?/)).toBeVisible();
-  await page.getByTestId("confirm-delete-settlement").click();
-  await expect(page.getByText(/Settlement deleted/)).toBeVisible();
+  await expect(page.getByText(/Settlement deleted\. Its trips/)).toBeVisible();
+  await expect(page.getByTestId("undo-snackbar")).toContainText("Settlement deleted");
   await expect(page.locator("details article.card")).toHaveCount(0);
   await expect(page.getByText("No settlements saved yet.")).toBeVisible();
 });
