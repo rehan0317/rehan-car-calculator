@@ -44,3 +44,9 @@ export async function logOut(): Promise<void> {
   const { signOut } = await import("firebase/auth");
   await signOut(await fbAuth());
 }
+
+/** Forgot password (2026-12-13): Firebase emails a reset link. */
+export async function sendPasswordReset(email: string): Promise<void> {
+  const { sendPasswordResetEmail } = await import("firebase/auth");
+  await sendPasswordResetEmail(await fbAuth(), email);
+}

@@ -239,7 +239,13 @@ describe("backup v3 -> v7 restore", () => {
     await CarDB.delete("car-calculator").catch(() => undefined);
     await applyBackup(file, "replace");
     for (const t of V3_TABLES) {
-      expect(await (db as any)[t].count(), `${t} count after restore`).toBe(fixture[t].length);
+      // 2026-12-13: a restore now keeps a local safety snapshot of the
+      // data it replaced (meta "snapshot:<iso>", never part of a backup
+      // file) — counted apart from the restored rows.
+      const n = t === "meta"
+        ? (await db.meta.toArray()).filter((m) => !m.id.startsWith("snapshot:")).length
+        : await (db as any)[t].count();
+      expect(n, `${t} count after restore`).toBe(fixture[t].length);
     }
     for (const t of V7_TABLES) {
       expect(await (db as any)[t].count(), `${t} should stay empty after v3 restore`).toBe(0);

@@ -193,5 +193,9 @@ describe("sync merge plan (2026-11-23)", () => {
     expect(authErrorMessage({ code: "auth/invalid-credential" })).toMatch(/Wrong email or password/);
     expect(authErrorMessage({ code: "auth/network-request-failed" })).toMatch(/No internet/);
     expect(authErrorMessage({ code: "auth/unknown-thing" })).toMatch(/try again/);
+    // 2026-12-13 additions
+    expect(authErrorMessage({ code: "auth/too-many-requests" })).toMatch(/Too many tries/);
+    expect(authErrorMessage({ code: "auth/missing-password" })).toMatch(/password/);
+    expect(authErrorMessage({ code: "auth/user-disabled" })).toMatch(/switched off/);
   });
 });

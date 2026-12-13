@@ -43,6 +43,7 @@
  *  placeUsage (rebuilt by use), meta (local only).
  */
 import { db } from "./db";
+import { deletedIdsByCollection, localTombRecords, mergeTombs, needsUpload, saveLocalTombRecords, tombKey, type TombRecord } from "./tombstones";
 
 // Firestore is loaded on demand (2026-12-12, slow-net round): only a
 // signed-in sync needs it, so it lives in its own chunk instead of the
@@ -133,36 +134,10 @@ export interface SyncPlan {
   newState: SyncState;
 }
 
-/** Record that a row was deleted, so the sync removes it everywhere
- *  instead of downloading it back. Call AFTER the local delete.
- *  The tombstone lives in the local meta table (never in the synced
- *  tables) and is uploaded to users/{uid}/deleted on the next sync. */
-export async function recordDelete(collection: string, rowId: string): Promise<void> {
-  try {
-    await db.meta.put({ id: `deleted:${collection}:${rowId}`, value: new Date().toISOString() });
-  } catch {
-    // Meta write failed — the delete itself already happened locally;
-    // the row may come back on the next sync, and the fix-up below
-    // (tombstone upload) retries it. Never block the UI on this.
-  }
-}
-
-/** All local tombstones: { collection, rowId, deletedAt }. */
-async function localTombstones(): Promise<Array<{ collection: string; rowId: string; deletedAt: string }>> {
-  const out: Array<{ collection: string; rowId: string; deletedAt: string }> = [];
-  try {
-    const rows = await db.meta.toArray();
-    for (const r of rows) {
-      if (!r.id.startsWith("deleted:")) continue;
-      const parts = r.id.split(":");
-      if (parts.length !== 3) continue;
-      out.push({ collection: parts[1], rowId: parts[2], deletedAt: r.value });
-    }
-  } catch {
-    // Meta unreadable — sync proceeds without tombstones.
-  }
-  return out;
-}
+/** recordDelete / recordRestore live in ./tombstones (2026-12-13: a
+ *  delete can now be taken back — undo, restore, or a new row reusing a
+ *  deterministic id). Re-exported here so existing imports keep working. */
+export { recordDelete, recordRestore } from "./tombstones";
 
 /** Pure merge plan for one table. `stored` is the sync state for this
  *  table from the last sync ({} on the first sync). `tombstoned` is the
@@ -277,56 +252,61 @@ export interface SyncResult {
 }
 
 /** One full two-way sync for the signed-in user. Throws on network or
- *  permission failure — the caller shows "Sync failed — check internet".
- *  Deletes propagate both ways via tombstones (see the header comment);
- *  rows are otherwise only ever copied from one side to the other. */
+ *  permission failure — the caller shows "Backup failed — tap to retry".
+ *  Deletes propagate both ways via tombstones (see ./tombstones); rows
+ *  are otherwise only ever copied from one side to the other.
+ *
+ *  2026-12-13 hardening:
+ *  - Tombstones carry restoredAt, so undo / restore / re-creation of an
+ *    id wins over an older delete on every device.
+ *  - Downloads and local deletes are applied inside a Dexie transaction
+ *    that first re-checks the local row: if the owner edited it while the
+ *    sync was reading the cloud, the edit is KEPT (not overwritten) and
+ *    the next sync settles it by the normal rules.
+ *  - The stored merge state belongs to one account (sync:uid). When a
+ *    different account signs in on this phone, the old state is ignored
+ *    (treated as a first sync), so a stale state can never make a
+ *    download overwrite this phone's rows. */
 export async function syncNow(uid: string): Promise<SyncResult> {
   const fs = await loadFirestore();
-  const stored: SyncState = JSON.parse((await db.meta.get("sync:state"))?.value ?? "{}");
+  const storedUid = (await db.meta.get("sync:uid"))?.value ?? null;
+  const stored: SyncState = storedUid && storedUid !== uid
+    ? {}
+    : JSON.parse((await db.meta.get("sync:state"))?.value ?? "{}");
   let uploaded = 0;
   let downloaded = 0;
   let deleted = 0;
-  // Tombstones: local ones (written by recordDelete) plus remote ones
-  // (written by the other device). Upload the local-only ones first so
-  // both devices agree, then use the union for every table.
-  const localTombs = await localTombstones();
-  let remoteTombs: Array<{ collection: string; rowId: string; deletedAt: string }> = [];
+  // Tombstones: local records (deletes + restores written on this phone)
+  // merged with the cloud records (written by the other device).
+  const localTombs = await localTombRecords();
+  let remoteTombs: TombRecord[] = [];
   try {
     const snap = await getDocs(collection(fs, `users/${uid}/deleted`));
     remoteTombs = snap.docs.map((d) => {
       const data: any = d.data();
-      return { collection: String(data.collection ?? ""), rowId: String(data.rowId ?? ""), deletedAt: String(data.deletedAt ?? "") };
+      const t: TombRecord = { collection: String(data.collection ?? ""), rowId: String(data.rowId ?? ""), deletedAt: String(data.deletedAt ?? "") };
+      if (data.restoredAt) t.restoredAt = String(data.restoredAt);
+      return t;
     }).filter((t) => t.collection && t.rowId);
   } catch {
     // Deleted collection unreadable — sync proceeds with local tombstones only.
   }
-  const tombByCollection = new Map<string, Set<string>>();
-  const seen = new Set<string>();
-  for (const t of [...localTombs, ...remoteTombs]) {
-    const key = `${t.collection}__${t.rowId}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    if (!tombByCollection.has(t.collection)) tombByCollection.set(t.collection, new Set());
-    tombByCollection.get(t.collection)!.add(t.rowId);
-  }
-  // Upload local tombstones the cloud does not have yet, and remember
-  // remote-only tombstones locally (so this device keeps them even if
-  // the cloud copy is ever pruned).
-  const remoteKeys = new Set(remoteTombs.map((t) => `${t.collection}__${t.rowId}`));
-  const toUploadTombs = localTombs.filter((t) => !remoteKeys.has(`${t.collection}__${t.rowId}`));
-  if (toUploadTombs.length) {
+  const merged = mergeTombs(localTombs, remoteTombs);
+  const remoteByKey = new Map(remoteTombs.map((t) => [tombKey(t.collection, t.rowId), t]));
+  const toUploadTombs = [...merged.values()].filter((t) => needsUpload(t, remoteByKey.get(tombKey(t.collection, t.rowId))));
+  for (let i = 0; i < toUploadTombs.length; i += 400) {
     const batch = writeBatch(fs);
-    for (const t of toUploadTombs) {
-      batch.set(doc(fs, `users/${uid}/deleted/${t.collection}__${t.rowId}`), { collection: t.collection, rowId: t.rowId, deletedAt: t.deletedAt });
+    for (const t of toUploadTombs.slice(i, i + 400)) {
+      const body: any = { collection: t.collection, rowId: t.rowId, deletedAt: t.deletedAt };
+      if (t.restoredAt) body.restoredAt = t.restoredAt;
+      batch.set(doc(fs, `users/${uid}/deleted/${tombKey(t.collection, t.rowId)}`), body);
     }
     await batch.commit();
   }
-  const localKeys = new Set(localTombs.map((t) => `${t.collection}__${t.rowId}`));
-  for (const t of remoteTombs) {
-    if (!localKeys.has(`${t.collection}__${t.rowId}`)) {
-      try { await db.meta.put({ id: `deleted:${t.collection}:${t.rowId}`, value: t.deletedAt }); } catch { /* ignore */ }
-    }
-  }
+  // Keep every record this phone has now seen (so it survives even if the
+  // cloud copy is ever pruned).
+  try { await saveLocalTombRecords(merged.values()); } catch { /* ignore */ }
+  const tombByCollection = deletedIdsByCollection(merged);
   const nextState: SyncState = {};
   for (const t of SYNC_TABLES) {
     const snap = await getDocs(collection(fs, `users/${uid}/${t.collection}`));
@@ -336,6 +316,8 @@ export async function syncNow(uid: string): Promise<SyncResult> {
       return { id: d.id, stamp: (_syncUpdatedAt as string) ?? "", data: rest };
     });
     const local = await db.table(t.table).toArray();
+    const localHashAtPlan = new Map<string, string>();
+    for (const r of local) localHashAtPlan.set(String(r[t.idField]), hashRow(r));
     const tableState: SyncState = {};
     for (const [k, v] of Object.entries(stored)) {
       if (k.startsWith(`${t.table}:`)) tableState[k] = v;
@@ -351,15 +333,11 @@ export async function syncNow(uid: string): Promise<SyncResult> {
       const entry = plan.newState[`${t.table}:${id}`];
       if (entry) entry.s = up.stamps.get(id) ?? entry.s;
     }
-    for (const d of plan.download) {
-      await db.table(t.table).put(d.data);
-      downloaded++;
-    }
-    // Tombstone deletes: local rows first, then the cloud copies.
-    for (const id of plan.deleteLocal) {
-      await db.table(t.table).delete(id);
-      deleted++;
-    }
+    // Apply downloads + local deletes atomically, skipping any row the
+    // owner changed since it was read above (see applyGuarded).
+    const applied = await applyGuarded(t, plan, localHashAtPlan, tableState);
+    downloaded += applied.downloaded;
+    deleted += applied.deleted;
     if (plan.deleteRemote.length) {
       const batch = writeBatch(fs);
       for (const id of plan.deleteRemote) batch.delete(doc(fs, `users/${uid}/${t.collection}/${id}`));
@@ -372,6 +350,83 @@ export async function syncNow(uid: string): Promise<SyncResult> {
   await db.meta.put({ id: "sync:lastSyncAt", value: new Date().toISOString() });
   await db.meta.put({ id: "sync:uid", value: uid });
   return { ok: true, uploaded, downloaded, deleted };
+}
+
+/** Apply a plan's downloads and local deletes in one Dexie transaction.
+ *  A row whose local content changed after the plan was made (the owner
+ *  edited it mid-sync) is left alone, and its merge state is rolled back
+ *  to the previous sync's entry, so the next sync sees "changed here"
+ *  and settles it by the normal rules instead of silently losing the
+ *  edit. A tombstoned row is deleted only if it was not re-created. */
+export async function applyGuarded(
+  t: SyncTable,
+  plan: SyncPlan,
+  localHashAtPlan: Map<string, string>,
+  prevState: SyncState,
+): Promise<{ downloaded: number; deleted: number; skipped: string[] }> {
+  let downloaded = 0;
+  let deleted = 0;
+  const skipped: string[] = [];
+  const table = db.table(t.table);
+  const rollback = (id: string) => {
+    const key = `${t.table}:${id}`;
+    if (prevState[key]) plan.newState[key] = prevState[key];
+    else delete plan.newState[key];
+    skipped.push(id);
+  };
+  await db.transaction("rw", table, async () => {
+    for (const d of plan.download) {
+      const cur = await table.get(d.id);
+      const before = localHashAtPlan.get(d.id);
+      const nowHash = cur ? hashRow(cur) : undefined;
+      if (nowHash !== before) { rollback(d.id); continue; }
+      await table.put(d.data);
+      downloaded++;
+    }
+    for (const id of plan.deleteLocal) {
+      const cur = await table.get(id);
+      if (!cur) continue;
+      await table.delete(id);
+      deleted++;
+    }
+  });
+  return { downloaded, deleted, skipped };
+}
+
+/** How many local changes have NOT reached the cloud yet: rows whose
+ *  content differs from the last synced state (or were never synced),
+ *  plus deletes/restores made after the last sync. Used for the logout
+ *  warning and the "sign in to back up" nudge. Pure over its inputs. */
+export function countUnsyncedFrom(
+  tables: Array<{ t: SyncTable; rows: any[] }>,
+  stored: SyncState,
+  tombs: TombRecord[],
+  lastSyncAt: string | null,
+): number {
+  let n = 0;
+  for (const { t, rows } of tables) {
+    for (const r of rows) {
+      const prev = stored[`${t.table}:${String(r[t.idField])}`];
+      if (!prev || prev.h !== hashRow(r)) n++;
+    }
+  }
+  for (const tb of tombs) {
+    const last = tb.restoredAt && tb.restoredAt > tb.deletedAt ? tb.restoredAt : tb.deletedAt;
+    if (!lastSyncAt || last > lastSyncAt) n++;
+  }
+  return n;
+}
+
+export async function countUnsynced(): Promise<number> {
+  try {
+    const stored: SyncState = JSON.parse((await db.meta.get("sync:state"))?.value ?? "{}");
+    const lastSyncAt = (await db.meta.get("sync:lastSyncAt"))?.value ?? null;
+    const tables = [] as Array<{ t: SyncTable; rows: any[] }>;
+    for (const t of SYNC_TABLES) tables.push({ t, rows: await db.table(t.table).toArray() });
+    return countUnsyncedFrom(tables, stored, await localTombRecords(), lastSyncAt);
+  } catch {
+    return 0;
+  }
 }
 
 export async function getLastSyncAt(): Promise<string | null> {
@@ -395,7 +450,20 @@ export function authErrorMessage(e: any): string {
     case "auth/network-request-failed":
       return "No internet — check your connection and try again.";
     case "auth/too-many-requests":
-      return "Too many tries — wait a bit and try again.";
+      return "Too many tries — wait a few minutes and try again.";
+    case "auth/missing-password":
+      return "Type your password.";
+    case "auth/missing-email":
+      return "Type your email first.";
+    case "auth/user-disabled":
+      return "This account is switched off. Use another email or create a new account.";
+    case "auth/operation-not-allowed":
+      return "Email sign-in is not available right now. Your data is safe on this phone.";
+    case "auth/requires-recent-login":
+      return "Please log in again, then try once more.";
+    case "auth/timeout":
+    case "auth/internal-error":
+      return "The sign-in service did not answer — check your internet and try again.";
     default:
       return "Couldn't sign you in — check your email and password, then try again.";
   }
