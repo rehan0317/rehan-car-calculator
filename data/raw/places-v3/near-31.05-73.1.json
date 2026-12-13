@@ -1,0 +1,430 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:52:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2511778823,
+  "lat": 31.2034975,
+  "lon": 73.1701226,
+  "tags": {
+    "name": "ستیانہ",
+    "name:en": "Satiana",
+    "name:hi": "सतियाना",
+    "name:ml": "സത്തിയാന",
+    "name:ur": "ستیانہ",
+    "place": "town",
+    "wikidata": "Q7426205"
+  }
+},
+{
+  "type": "node",
+  "id": 2511778824,
+  "lat": 31.1977848,
+  "lon": 73.1709783,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2511778825,
+  "lat": 31.1973921,
+  "lon": 73.1759247,
+  "tags": {
+    "name": "Chak 39 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2511778826,
+  "lat": 31.2165461,
+  "lon": 73.1770309,
+  "tags": {
+    "name": "چک 89 گ ب",
+    "name:en": "Chak 89 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2511849453,
+  "lat": 31.2318741,
+  "lon": 73.1586393,
+  "tags": {
+    "name": "چک 33 گ ب",
+    "name:en": "Chak 33 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3988879161,
+  "lat": 31.1223525,
+  "lon": 73.3214841,
+  "tags": {
+    "name": "Chak 363 G.B",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3988949774,
+  "lat": 31.0888044,
+  "lon": 73.2728181,
+  "tags": {
+    "name": "lasharian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3994503521,
+  "lat": 31.1167044,
+  "lon": 73.3265262,
+  "tags": {
+    "name": "kachi Abadi 363 G.B",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3994581633,
+  "lat": 31.0924479,
+  "lon": 73.3466749,
+  "tags": {
+    "name": "Moza Siyaal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936443733,
+  "lat": 31.2624241,
+  "lon": 73.2470113,
+  "tags": {
+    "name": "چک 115 گ ب",
+    "name:en": "Chak 115 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936443734,
+  "lat": 31.2467006,
+  "lon": 73.2455428,
+  "tags": {
+    "name": "Bootaywali Jhal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936443750,
+  "lat": 31.2425062,
+  "lon": 73.2262666,
+  "tags": {
+    "name": "چک 30 گ ب",
+    "name:en": "Chak 30 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936443759,
+  "lat": 31.2584952,
+  "lon": 73.2160580,
+  "tags": {
+    "alt_name:en": "Chak 118 GB",
+    "alt_name:ur": "چک 118 گ ب",
+    "name": "جالندھر سفید پوشاں",
+    "name:en": "Jallandhar Sufaid Poshan",
+    "name:ur": "جالندھر سفید پوشاں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936443769,
+  "lat": 31.2682095,
+  "lon": 73.2033399,
+  "tags": {
+    "name": "چک 117 گ ب خورد",
+    "name:en": "Chak 117 GB Khurd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936488922,
+  "lat": 31.2695989,
+  "lon": 73.1852446,
+  "tags": {
+    "alt_name:en": "Chak 74 GB",
+    "alt_name:ur": "چک 74 گ ب",
+    "name": "پکیوان",
+    "name:en": "Pakiwan",
+    "name:ur": "پکیوان",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936488934,
+  "lat": 31.2581209,
+  "lon": 73.1730220,
+  "tags": {
+    "alt_name:en": "Chak 77 GB",
+    "alt_name:ur": "چک 77 گ ب",
+    "name": "گوبند پور",
+    "name:en": "Gobindpur",
+    "name:ur": "گوبند پور",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936488943,
+  "lat": 31.2429787,
+  "lon": 73.1899100,
+  "tags": {
+    "name": "چک ٣٢ گ ب",
+    "name:en": "Chak 32 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936488950,
+  "lat": 31.2266120,
+  "lon": 73.2003674,
+  "tags": {
+    "name": "چک 31 گ ب",
+    "name:en": "Chak 31 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936488966,
+  "lat": 31.2208065,
+  "lon": 73.1349828,
+  "tags": {
+    "alt_name:en": "Chak 90 GB",
+    "alt_name:ur": "چک 90 گ ب",
+    "name": "علی آباد",
+    "name:en": "Aliabad",
+    "name:ur": "علی آباد",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11648469981,
+  "lat": 31.0556966,
+  "lon": 73.1748413,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11648469998,
+  "lat": 31.0592651,
+  "lon": 73.1837148,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11648470007,
+  "lat": 31.0818149,
+  "lon": 73.1917227,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12290986599,
+  "lat": 31.2460823,
+  "lon": 73.1139110,
+  "tags": {
+    "alt_name:en": "Chak 84 GB",
+    "alt_name:ur": "چک 84 گ ب",
+    "name": "فوجپورہ",
+    "name:en": "Faujpura",
+    "name:ur": "فوجپورہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12290986600,
+  "lat": 31.2559149,
+  "lon": 73.1318782,
+  "tags": {
+    "alt_name:en": "Chak 82 GB",
+    "alt_name:ur": "چک 82 گ ب",
+    "name": "کوٹ گرایا",
+    "name:en": "Kot Garaia",
+    "name:ur": "کوٹ گرایا",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12291034101,
+  "lat": 31.2667734,
+  "lon": 73.1447242,
+  "tags": {
+    "alt_name:en": "Chak 80 GB",
+    "alt_name:ur": "چک 80 گ ب",
+    "name": "خشت پور",
+    "name:en": "Khushipur",
+    "name:ur": "خشت پور",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972177,
+  "lat": 31.1851383,
+  "lon": 73.1505436,
+  "tags": {
+    "name": "کوٹ غلام محمد",
+    "name:en": "Kot Gulam Muhammad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972178,
+  "lat": 31.1811817,
+  "lon": 73.1665202,
+  "tags": {
+    "name": "چک  38 گ ب",
+    "name:en": "Chak 38 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972179,
+  "lat": 31.2059975,
+  "lon": 73.1584418,
+  "tags": {
+    "name": "چک  39 گ ب",
+    "name:en": "Chak 39 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972180,
+  "lat": 31.1933849,
+  "lon": 73.1438467,
+  "tags": {
+    "name": "چک  40 گ ب",
+    "name:en": "Chak 40 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972181,
+  "lat": 31.1693624,
+  "lon": 73.1291315,
+  "tags": {
+    "name": "چک  232 گ ب",
+    "name:en": "Chak 232 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972182,
+  "lat": 31.1593919,
+  "lon": 73.1119837,
+  "tags": {
+    "name": "چک  165 گ ب",
+    "name:en": "Chak 165 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972183,
+  "lat": 31.1830059,
+  "lon": 73.1997646,
+  "tags": {
+    "alt_name:en": "Chak 231 GB",
+    "alt_name:ur": "چک 231 گ ب",
+    "name": "ٹوانہ",
+    "name:ur": "ٹوانہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972184,
+  "lat": 31.1493913,
+  "lon": 73.1451466,
+  "tags": {
+    "alt_name:en": "Chak 172 GB",
+    "alt_name:ur": "چک 172 گ ب",
+    "name": "چھج والی",
+    "name:en": "Chajwal",
+    "name:ur": "چھج والی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972193,
+  "lat": 31.1428798,
+  "lon": 73.1640879,
+  "tags": {
+    "alt_name:en": "Chak 171 GB",
+    "alt_name:ur": "چک 171 گ ب",
+    "name": "بمبوہ",
+    "name:en": "Bamboh",
+    "name:ur": "بمبوہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972200,
+  "lat": 31.1403361,
+  "lon": 73.1908951,
+  "tags": {
+    "alt_name:en": "Chak 170 GB",
+    "alt_name:ur": "چک 170 گ ب",
+    "name": "کترووال",
+    "name:en": "Kutruwal",
+    "name:ur": "کترووال",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12824972207,
+  "lat": 31.1400309,
+  "lon": 73.2215261,
+  "tags": {
+    "name": "بھگتھل",
+    "name:en": "Bhagthal",
+    "place": "village"
+  }
+}
+
+  ]
+}

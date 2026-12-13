@@ -1,0 +1,107 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:07:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1975084311,
+  "lat": 31.2603506,
+  "lon": 72.3264330,
+  "tags": {
+    "name": "جھنگ صدر",
+    "name:de": "Jhang Sadar",
+    "name:en": "Jhang Sadar",
+    "name:fr": "Jhang Sadar",
+    "name:ur": "جھنگ صدر",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "JGH",
+    "wikidata": "Q6190851"
+  }
+},
+{
+  "type": "node",
+  "id": 4940914837,
+  "lat": 31.2693178,
+  "lon": 72.3178309,
+  "tags": {
+    "name": "Mohallah Burjiwala",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5156559523,
+  "lat": 31.2777606,
+  "lon": 72.3213727,
+  "tags": {
+    "addr:street": "Sargodha Road",
+    "amenity": "bus_station",
+    "name": "Ayub Chowk Jhang",
+    "name:ar": "جهنك",
+    "name:en": "Jhang",
+    "name:pnb": "جھنگ‬",
+    "name:ur": "جھنگ‬"
+  }
+},
+{
+  "type": "node",
+  "id": 6155086487,
+  "lat": 31.2632597,
+  "lon": 72.3332446,
+  "tags": {
+    "amenity": "hospital",
+    "name": "DHQ Hospital Jhang Sadar"
+  }
+},
+{
+  "type": "node",
+  "id": 6155160387,
+  "lat": 31.2896607,
+  "lon": 72.3225131,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Jhang Sadar Bus Station"
+  }
+},
+{
+  "type": "node",
+  "id": 6182717592,
+  "lat": 31.2763197,
+  "lon": 72.3201778,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Vicky Hotel Ayub Chowk"
+  }
+},
+{
+  "type": "node",
+  "id": 6182717601,
+  "lat": 31.2762668,
+  "lon": 72.3220651,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Gyane Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 6182717603,
+  "lat": 31.2672544,
+  "lon": 72.3222310,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "ڈاکٹر کلینک",
+    "name:en": "Doctor Clinic",
+    "name:ur": "ڈاکٹر کلینک"
+  }
+}
+
+  ]
+}

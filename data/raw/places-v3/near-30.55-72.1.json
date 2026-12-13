@@ -1,0 +1,127 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:44:25Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 281128217,
+  "lat": 30.5507586,
+  "lon": 72.1274866,
+  "tags": {
+    "is_in": "Punjab, Pakistan",
+    "name": "عبدُالحکِیم‎",
+    "name:en": "Abdul Hakeem",
+    "name:hi": "अब्दुल हकीम",
+    "name:ru": "Абдулхаким",
+    "place": "town",
+    "wikidata": "Q4665373"
+  }
+},
+{
+  "type": "node",
+  "id": 2789619713,
+  "lat": 30.7207926,
+  "lon": 72.2544395,
+  "tags": {
+    "name": "Chak 693/35 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2789619758,
+  "lat": 30.6333186,
+  "lon": 72.2713888,
+  "tags": {
+    "name": "Aroti",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5419801546,
+  "lat": 30.6920199,
+  "lon": 72.2150375,
+  "tags": {
+    "name": "Chak696/38",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5419801552,
+  "lat": 30.7238627,
+  "lon": 72.2049095,
+  "tags": {
+    "name": "Chak 4D",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5419801579,
+  "lat": 30.6966697,
+  "lon": 72.2025492,
+  "tags": {
+    "name": "chak 307GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8943202519,
+  "lat": 30.5647816,
+  "lon": 72.1236990,
+  "tags": {
+    "description": "Its Town of Gujjar Family lot of Gujjar Family house are there.",
+    "name": "Gujjaron ke Basti",
+    "place": "hamlet",
+    "population": "300"
+  }
+},
+{
+  "type": "way",
+  "id": 942911096,
+  "center": {
+    "lat": 30.7986353,
+    "lon": 72.2559672
+  },
+  "tags": {
+    "name": "Chak 327 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 943128029,
+  "center": {
+    "lat": 30.7857644,
+    "lon": 72.3353866
+  },
+  "tags": {
+    "name": "Chak 330 GB",
+    "name:en": "Chak 330 GB",
+    "name:ur": "چک 330 گب",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 943128030,
+  "center": {
+    "lat": 30.7864237,
+    "lon": 72.3160855
+  },
+  "tags": {
+    "name": "Odh Basti Chak 326 GB",
+    "place": "village"
+  }
+}
+
+  ]
+}

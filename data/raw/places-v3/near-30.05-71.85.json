@@ -1,0 +1,524 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:39:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 9366362911,
+  "lat": 30.2954846,
+  "lon": 72.0893841,
+  "tags": {
+    "name": "33/10 R چک",
+    "name:en": "Chak 33/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362912,
+  "lat": 30.2933760,
+  "lon": 72.0640474,
+  "tags": {
+    "name": "40/10 R چک",
+    "name:en": "Chak 40/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362913,
+  "lat": 30.2783287,
+  "lon": 72.0583457,
+  "tags": {
+    "name": "41/10 R چک",
+    "name:en": "Chak 41/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362953,
+  "lat": 30.2804608,
+  "lon": 71.9826709,
+  "tags": {
+    "name": "75/10 R چک",
+    "name:en": "Chak 75/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362961,
+  "lat": 30.2619522,
+  "lon": 71.9386849,
+  "tags": {
+    "name": "91/10 R چک",
+    "name:en": "Chak 91/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362962,
+  "lat": 30.2495606,
+  "lon": 71.9124043,
+  "tags": {
+    "name": "167-10/R چک",
+    "name:en": "Chak 167-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362963,
+  "lat": 30.2432171,
+  "lon": 71.9296663,
+  "tags": {
+    "name": "93-10/R چک",
+    "name:en": "Chak 93-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362971,
+  "lat": 30.2367937,
+  "lon": 71.9389397,
+  "tags": {
+    "name": "Nonari Basti",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362972,
+  "lat": 30.2357139,
+  "lon": 71.9564797,
+  "tags": {
+    "name": "91/10 R چک",
+    "name:en": "Chak 91/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362973,
+  "lat": 30.2145872,
+  "lon": 71.9683876,
+  "tags": {
+    "name": "74/10 R چک",
+    "name:en": "Chak 74/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362977,
+  "lat": 30.2037375,
+  "lon": 71.9519782,
+  "tags": {
+    "name": "73/10 R چک",
+    "name:en": "Chak 73/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362978,
+  "lat": 30.2372495,
+  "lon": 72.0045308,
+  "tags": {
+    "name": "67/10 R چک",
+    "name:en": "Chak 67/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362981,
+  "lat": 30.2203331,
+  "lon": 72.0338892,
+  "tags": {
+    "name": "66/10 R چک",
+    "name:en": "Chak 66/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362982,
+  "lat": 30.1961990,
+  "lon": 72.0275342,
+  "tags": {
+    "name": "64/10 R چک",
+    "name:en": "Chak 64/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362983,
+  "lat": 30.1776179,
+  "lon": 72.0502292,
+  "tags": {
+    "name": "44/10 R چک",
+    "name:en": "Chak 44/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362986,
+  "lat": 30.1742901,
+  "lon": 72.0048670,
+  "tags": {
+    "name": "63/10 R چک",
+    "name:en": "Chak 63/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362990,
+  "lat": 30.1606146,
+  "lon": 71.9912362,
+  "tags": {
+    "name": "65/10 R چک",
+    "name:en": "Chak 65/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362991,
+  "lat": 30.1933901,
+  "lon": 71.9864634,
+  "tags": {
+    "name": "67/10 R چک",
+    "name:en": "Chak 67/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362992,
+  "lat": 30.2052640,
+  "lon": 71.9199045,
+  "tags": {
+    "name": "94/10 R چک",
+    "name:en": "Chak 94/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362993,
+  "lat": 30.2211525,
+  "lon": 71.9145500,
+  "tags": {
+    "name": "166/10 R چک",
+    "name:en": "Chak 166/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362994,
+  "lat": 30.2378036,
+  "lon": 71.8846872,
+  "tags": {
+    "alt_name:en": "Chak 171-10/R",
+    "alt_name:ur": "171-10/R چک",
+    "name": "مہر شاہ",
+    "name:en": "Meher Shah",
+    "name:ur": "مہر شاہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362995,
+  "lat": 30.2068740,
+  "lon": 71.8857918,
+  "tags": {
+    "name": "161/10 R چک",
+    "name:en": "Chak 161/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362996,
+  "lat": 30.1892389,
+  "lon": 71.8930215,
+  "tags": {
+    "name": "162/10 R چک",
+    "name:en": "Chak 162/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362997,
+  "lat": 30.1851891,
+  "lon": 71.9076658,
+  "tags": {
+    "name": "95/10 R چک",
+    "name:en": "Chak 95/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362998,
+  "lat": 30.1731111,
+  "lon": 71.9290129,
+  "tags": {
+    "name": "96/10 R چک",
+    "name:en": "Chak 96/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362999,
+  "lat": 30.2855096,
+  "lon": 71.9020561,
+  "tags": {
+    "name": "عزیز آباد",
+    "name:en": "Azizabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366363000,
+  "lat": 30.2813902,
+  "lon": 71.8731894,
+  "tags": {
+    "name": "موضع نانک پور",
+    "name:en": "Moza Nanak Pur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644777465,
+  "lat": 30.0789576,
+  "lon": 71.8720988,
+  "tags": {
+    "name": "Chak 107-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644777466,
+  "lat": 30.0959106,
+  "lon": 71.8577344,
+  "tags": {
+    "name": "Chak 105-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820672,
+  "lat": 30.0900639,
+  "lon": 71.8993176,
+  "tags": {
+    "name": "Chak 104-10/R Old",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820673,
+  "lat": 30.1017570,
+  "lon": 71.8783089,
+  "tags": {
+    "name": "Chak 104-10/R New",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820674,
+  "lat": 30.0874345,
+  "lon": 71.9224592,
+  "tags": {
+    "name": "Chak 99-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820675,
+  "lat": 30.0748414,
+  "lon": 71.9148146,
+  "tags": {
+    "name": "Chak 100-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820696,
+  "lat": 30.0839066,
+  "lon": 71.9503009,
+  "tags": {
+    "name": "Chak 55-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820701,
+  "lat": 30.0731099,
+  "lon": 71.9610223,
+  "tags": {
+    "name": "Chak 54-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820712,
+  "lat": 30.0551890,
+  "lon": 71.9573604,
+  "tags": {
+    "name": "Chak 53-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820719,
+  "lat": 30.0567813,
+  "lon": 71.9265184,
+  "tags": {
+    "name": "Chak 101-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820724,
+  "lat": 30.0553631,
+  "lon": 71.9029765,
+  "tags": {
+    "name": "Kotwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820726,
+  "lat": 30.0670045,
+  "lon": 71.8909421,
+  "tags": {
+    "name": "Basti Neelot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820753,
+  "lat": 30.0683767,
+  "lon": 71.9070243,
+  "tags": {
+    "name": "Adda Tail",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820758,
+  "lat": 30.0666912,
+  "lon": 71.8708020,
+  "tags": {
+    "name": "Chak 108-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820759,
+  "lat": 30.0549166,
+  "lon": 71.8655433,
+  "tags": {
+    "name": "Basti Treemon",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644824611,
+  "lat": 30.1156245,
+  "lon": 71.8544720,
+  "tags": {
+    "name": "Chak 159-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644854566,
+  "lat": 30.1943021,
+  "lon": 71.8544617,
+  "tags": {
+    "name": "Chak 163-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644854600,
+  "lat": 30.2134498,
+  "lon": 71.8601997,
+  "tags": {
+    "name": "Chak 164-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644854624,
+  "lat": 30.2418248,
+  "lon": 71.8536326,
+  "tags": {
+    "name": "Chak 170-10/R Extension",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644854625,
+  "lat": 30.2433012,
+  "lon": 71.8647079,
+  "tags": {
+    "name": "Chak 1570-10/R",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 539327457,
+  "center": {
+    "lat": 30.1081358,
+    "lon": 71.9122418
+  },
+  "tags": {
+    "name": "Chak No. 102/10R",
+    "place": "village",
+    "source": "local_knowledge"
+  }
+}
+
+  ]
+}

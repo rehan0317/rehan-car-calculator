@@ -1,0 +1,797 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:39:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 245768875,
+  "lat": 29.8430883,
+  "lon": 73.4503328,
+  "tags": {
+    "name": "Karanpur",
+    "name:hi": "करणपुर",
+    "name:kn": "ಕರಣ್ಪುರ್",
+    "name:ta": "கரான்பூர்",
+    "name:ur": "کرنپور",
+    "place": "town",
+    "population": "21300",
+    "postal_code": "335073",
+    "wikidata": "Q2441948"
+  }
+},
+{
+  "type": "node",
+  "id": 1158665625,
+  "lat": 29.9487271,
+  "lon": 73.3887009,
+  "tags": {
+    "name": "Godhuwala",
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1158665701,
+  "lat": 29.9415286,
+  "lon": 73.3873955,
+  "tags": {
+    "name": "Basti Jhaduwan",
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1158665802,
+  "lat": 29.9433184,
+  "lon": 73.3727002,
+  "tags": {
+    "name": "Fateh Kot",
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159078804,
+  "lat": 30.0115035,
+  "lon": 73.4151759,
+  "tags": {
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159088502,
+  "lat": 29.9079161,
+  "lon": 73.3522849,
+  "tags": {
+    "name": "بالا آرائیں",
+    "name:en": "Bala Arain",
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1455305081,
+  "lat": 29.9036794,
+  "lon": 73.3698666,
+  "tags": {
+    "alt_name:en": "Gurusir",
+    "name": "گروسر",
+    "name:en": "Gurusar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2047740497,
+  "lat": 29.8896242,
+  "lon": 73.4438394,
+  "tags": {
+    "addr:postcode": "335073",
+    "alt_name": "39 H",
+    "name": "Burjwala",
+    "place": "village",
+    "postal_code": "335073"
+  }
+},
+{
+  "type": "node",
+  "id": 2047740498,
+  "lat": 29.9575447,
+  "lon": 73.5145792,
+  "tags": {
+    "name": "Dhanur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2047740502,
+  "lat": 29.9107921,
+  "lon": 73.4104103,
+  "tags": {
+    "alt_name": "36 H",
+    "name": "Naggi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2051869419,
+  "lat": 29.8466933,
+  "lon": 73.3983787,
+  "tags": {
+    "name": "Bhutiwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3685433259,
+  "lat": 29.8707503,
+  "lon": 73.4303664,
+  "tags": {
+    "addr:postcode": "335073",
+    "name": "42 H",
+    "place": "village",
+    "postal_code": "335073"
+  }
+},
+{
+  "type": "node",
+  "id": 3685739421,
+  "lat": 29.8028754,
+  "lon": 73.3887191,
+  "tags": {
+    "alt_name": "9 FA",
+    "name": "Majhiwala",
+    "place": "village",
+    "population": "1685"
+  }
+},
+{
+  "type": "node",
+  "id": 3712653281,
+  "lat": 29.8064741,
+  "lon": 73.4656914,
+  "tags": {
+    "addr:postcode": "335073",
+    "name": "47 F",
+    "place": "village",
+    "postal_code": "335073"
+  }
+},
+{
+  "type": "node",
+  "id": 3712653283,
+  "lat": 29.8687834,
+  "lon": 73.4576100,
+  "tags": {
+    "name": "17 OA",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3715739120,
+  "lat": 29.8231171,
+  "lon": 73.3843916,
+  "tags": {
+    "name": "11 FA",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3715739121,
+  "lat": 29.8140693,
+  "lon": 73.3788413,
+  "tags": {
+    "name": "12 FA",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3900230356,
+  "lat": 29.8099365,
+  "lon": 73.5072695,
+  "tags": {
+    "name": "2 FF",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3900230705,
+  "lat": 29.8008793,
+  "lon": 73.4994975,
+  "tags": {
+    "name": "4 FF",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4087639435,
+  "lat": 29.9369227,
+  "lon": 73.4793082,
+  "tags": {
+    "name": "4 X",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4087641169,
+  "lat": 29.9203489,
+  "lon": 73.4704410,
+  "tags": {
+    "name": "33 H",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4087648493,
+  "lat": 29.9255602,
+  "lon": 73.4848658,
+  "tags": {
+    "name": "28 H",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7078202611,
+  "lat": 29.8917040,
+  "lon": 73.4749102,
+  "tags": {
+    "name": "31H",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7078202612,
+  "lat": 29.9052462,
+  "lon": 73.4702968,
+  "tags": {
+    "name": "32Ha",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7078202613,
+  "lat": 29.9121281,
+  "lon": 73.4886861,
+  "tags": {
+    "name": "29H",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7078202614,
+  "lat": 29.9125094,
+  "lon": 73.4994256,
+  "tags": {
+    "addr:postcode": "335073",
+    "name": "27H",
+    "place": "village",
+    "postal_code": "335073"
+  }
+},
+{
+  "type": "node",
+  "id": 7078202615,
+  "lat": 29.9212693,
+  "lon": 73.5058737,
+  "tags": {
+    "addr:postcode": "335073",
+    "name": "26H",
+    "place": "hamlet",
+    "postal_code": "335073"
+  }
+},
+{
+  "type": "node",
+  "id": 7078202616,
+  "lat": 29.9243099,
+  "lon": 73.5188985,
+  "tags": {
+    "name": "Dalpatsinghpur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7078202624,
+  "lat": 29.9799925,
+  "lon": 73.5148859,
+  "tags": {
+    "name": "9Sb",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871532,
+  "lat": 29.9978231,
+  "lon": 73.3596259,
+  "tags": {
+    "alt_name": "Noorpura",
+    "name:en": "Noor Pura",
+    "place": "village",
+    "power": "نور پورہ"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822298,
+  "lat": 29.8398436,
+  "lon": 73.5244453,
+  "tags": {
+    "addr:postcode": "335073",
+    "name": "36 F",
+    "place": "village",
+    "postal_code": "335073"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822299,
+  "lat": 29.8485912,
+  "lon": 73.5073435,
+  "tags": {
+    "name": "11 O-A",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822300,
+  "lat": 29.8522017,
+  "lon": 73.4932995,
+  "tags": {
+    "name": "12 O",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822301,
+  "lat": 29.8690800,
+  "lon": 73.3981669,
+  "tags": {
+    "addr:postcode": "335073",
+    "name": "23 O",
+    "place": "village",
+    "postal_code": "335073"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822302,
+  "lat": 29.8602365,
+  "lon": 73.4398377,
+  "tags": {
+    "name": "19 O",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822303,
+  "lat": 29.8713036,
+  "lon": 73.4886324,
+  "tags": {
+    "addr:postcode": "335073",
+    "name": "14 O",
+    "place": "hamlet",
+    "postal_code": "335073"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822304,
+  "lat": 29.8687265,
+  "lon": 73.5202718,
+  "tags": {
+    "name": "7 O",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822305,
+  "lat": 29.8758435,
+  "lon": 73.5018611,
+  "tags": {
+    "addr:postcode": "335073",
+    "name": "9 O",
+    "place": "village",
+    "postal_code": "335073"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822306,
+  "lat": 29.8788763,
+  "lon": 73.5094142,
+  "tags": {
+    "name": "8 O",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822307,
+  "lat": 29.8714059,
+  "lon": 73.5280180,
+  "tags": {
+    "name": "6 O-B",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822335,
+  "lat": 29.9364066,
+  "lon": 73.4988141,
+  "tags": {
+    "addr:postcode": "335027",
+    "name": "7 V",
+    "place": "village",
+    "postal_code": "335027"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822336,
+  "lat": 29.9449691,
+  "lon": 73.4128761,
+  "tags": {
+    "name": "15 S",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822337,
+  "lat": 29.9322970,
+  "lon": 73.4382069,
+  "tags": {
+    "name": "16 S",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822338,
+  "lat": 29.9418640,
+  "lon": 73.4575617,
+  "tags": {
+    "name": "17 S",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822339,
+  "lat": 29.9498404,
+  "lon": 73.4327888,
+  "tags": {
+    "addr:postcode": "335073",
+    "name": "14 S",
+    "place": "village",
+    "postal_code": "335073"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822340,
+  "lat": 29.9482601,
+  "lon": 73.4938145,
+  "tags": {
+    "addr:postcode": "335027",
+    "name": "3 X",
+    "place": "village",
+    "postal_code": "335027"
+  }
+},
+{
+  "type": "node",
+  "id": 9530822341,
+  "lat": 29.9626682,
+  "lon": 73.4725821,
+  "tags": {
+    "name": "1 X",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9661423449,
+  "lat": 29.8213221,
+  "lon": 73.4901023,
+  "tags": {
+    "name": "45 F",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9661423450,
+  "lat": 29.9006982,
+  "lon": 73.4939325,
+  "tags": {
+    "name": "32 H",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742615271,
+  "lat": 29.9281019,
+  "lon": 73.3756485,
+  "tags": {
+    "name": "جنجراںوالی",
+    "name:en": "Jenjeranwali",
+    "name:ur": "جنجراںوالی",
+    "place": "village",
+    "wikidata": "Q6177531",
+    "wikipedia": "en:Jenjeranwali"
+  }
+},
+{
+  "type": "node",
+  "id": 10742615272,
+  "lat": 29.9784078,
+  "lon": 73.3982987,
+  "tags": {
+    "name": "Toba Baluchan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742615273,
+  "lat": 29.8800525,
+  "lon": 73.3582631,
+  "tags": {
+    "name": "Bakho Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823683,
+  "lat": 29.9622510,
+  "lon": 73.4103658,
+  "tags": {
+    "name": "Ghur Puli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823684,
+  "lat": 29.9730884,
+  "lon": 73.4290264,
+  "tags": {
+    "name": "Saghir Kot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823685,
+  "lat": 29.9721564,
+  "lon": 73.4111888,
+  "tags": {
+    "name": "Dhab Wazirwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823691,
+  "lat": 29.9916251,
+  "lon": 73.4531276,
+  "tags": {
+    "name": "Bamba Allah Bakhsh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823692,
+  "lat": 29.9924676,
+  "lon": 73.4595363,
+  "tags": {
+    "name": "Bamba Laleka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823693,
+  "lat": 29.9904109,
+  "lon": 73.4337585,
+  "tags": {
+    "name": "Khubar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823694,
+  "lat": 29.9867434,
+  "lon": 73.4245174,
+  "tags": {
+    "name": "Nurpur",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823695,
+  "lat": 29.9944994,
+  "lon": 73.4392516,
+  "tags": {
+    "name": "Sardar di Bhaini",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823696,
+  "lat": 29.9980179,
+  "lon": 73.4448020,
+  "tags": {
+    "name": "Bhaini Chaudhary Wali Muhammad",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823697,
+  "lat": 30.0070862,
+  "lon": 73.4856860,
+  "tags": {
+    "name": "Bamba Rangranwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823698,
+  "lat": 30.0082102,
+  "lon": 73.4563573,
+  "tags": {
+    "name": "Bhattianwali Bhaini",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823699,
+  "lat": 30.0187361,
+  "lon": 73.4659839,
+  "tags": {
+    "name": "Bahram Sar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823700,
+  "lat": 30.0357158,
+  "lon": 73.4747045,
+  "tags": {
+    "name": "Gurdialpur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823701,
+  "lat": 30.0317939,
+  "lon": 73.4643794,
+  "tags": {
+    "name": "Sethan di Basti",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809823704,
+  "lat": 30.0439187,
+  "lon": 73.4827455,
+  "tags": {
+    "name": "Muhammadpur Sansaran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859605,
+  "lat": 30.0487551,
+  "lon": 73.5027538,
+  "tags": {
+    "name": "Bharanwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859606,
+  "lat": 30.0314344,
+  "lon": 73.5139282,
+  "tags": {
+    "name": "Bhaini Haji Nur Muhammad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859607,
+  "lat": 30.0289341,
+  "lon": 73.5019987,
+  "tags": {
+    "name": "Bhaini Haji Nur Muhammad",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859612,
+  "lat": 30.0467773,
+  "lon": 73.4499355,
+  "tags": {
+    "name": "Jattian di Bhaini",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 32060019,
+  "center": {
+    "lat": 29.8421752,
+    "lon": 73.4552118
+  },
+  "tags": {
+    "name": "Karanpur",
+    "name:ta": "கரான்பூர்",
+    "place": "town",
+    "population": "20700"
+  }
+},
+{
+  "type": "way",
+  "id": 907636707,
+  "center": {
+    "lat": 29.9324443,
+    "lon": 73.3832017
+  },
+  "tags": {
+    "name": "Basti arainyan",
+    "place": "village",
+    "residential": "rural"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:50:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3591035304,
+  "lat": 31.1523570,
+  "lon": 72.1085799,
+  "tags": {
+    "name": "Malkana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4940914837,
+  "lat": 31.2693178,
+  "lon": 72.3178309,
+  "tags": {
+    "name": "Mohallah Burjiwala",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,774 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:41:19Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 855555753,
+  "lat": 30.3752772,
+  "lon": 72.1420885,
+  "tags": {
+    "is_in": "Punjab",
+    "name": "کچہ کھوہ",
+    "name:en": "Kacha Khuh",
+    "name:hi": "कच्चा कुह",
+    "name:ml": "കച്ച ഖൂ",
+    "place": "town",
+    "population": "14960"
+  }
+},
+{
+  "type": "node",
+  "id": 2496260668,
+  "lat": 30.5264762,
+  "lon": 72.2404941,
+  "tags": {
+    "addr:district": "Khanewal",
+    "name": "تلَمبہ‎",
+    "name:en": "Tulamba",
+    "name:hi": "तुलम्बा",
+    "name:pnb": "تلَمبہ",
+    "name:ru": "Таламба",
+    "name:ur": "تلَمبہ",
+    "place": "town",
+    "population": "31986",
+    "wikidata": "Q7851908"
+  }
+},
+{
+  "type": "node",
+  "id": 4004511826,
+  "lat": 30.4833072,
+  "lon": 72.2618870,
+  "tags": {
+    "name": "Chak 20/8R Afridi Abad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004513507,
+  "lat": 30.4719120,
+  "lon": 72.2640314,
+  "tags": {
+    "is_in:city": "Mian channu",
+    "is_in:province": "punjab",
+    "name": "Chak 9/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004518792,
+  "lat": 30.4661985,
+  "lon": 72.2880517,
+  "tags": {
+    "is_in:city": "Mian channu",
+    "name": "Chak 11/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004518793,
+  "lat": 30.4553524,
+  "lon": 72.2761398,
+  "tags": {
+    "name": "chak 8/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004518794,
+  "lat": 30.4457465,
+  "lon": 72.2552097,
+  "tags": {
+    "name": "chak 7/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004518876,
+  "lat": 30.4436477,
+  "lon": 72.2309329,
+  "tags": {
+    "name": "Chak 6/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004518877,
+  "lat": 30.4765075,
+  "lon": 72.2993405,
+  "tags": {
+    "name": "Chak 13/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004518878,
+  "lat": 30.4823739,
+  "lon": 72.2831525,
+  "tags": {
+    "name": "chak10/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004518879,
+  "lat": 30.4968355,
+  "lon": 72.2746484,
+  "tags": {
+    "name": "chak 21/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004518880,
+  "lat": 30.4710073,
+  "lon": 72.3225790,
+  "tags": {
+    "name": "chak 14/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004529563,
+  "lat": 30.4557937,
+  "lon": 72.3126035,
+  "tags": {
+    "name": "chak 132/16L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4004529564,
+  "lat": 30.4419928,
+  "lon": 72.3126969,
+  "tags": {
+    "name": "Chak 131/16L Lakanwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028477887,
+  "lat": 30.3864459,
+  "lon": 72.3298214,
+  "tags": {
+    "name": "Chak 115/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028477888,
+  "lat": 30.3717754,
+  "lon": 72.2987071,
+  "tags": {
+    "name": "Chak 116/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481089,
+  "lat": 30.3608541,
+  "lon": 72.3247061,
+  "tags": {
+    "name": "Chak 118/15L Harajan wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481094,
+  "lat": 30.3732738,
+  "lon": 72.3447067,
+  "tags": {
+    "name": "Chak 123/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481098,
+  "lat": 30.4831876,
+  "lon": 72.3444206,
+  "tags": {
+    "name": "Chak 15/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481103,
+  "lat": 30.5183591,
+  "lon": 72.3092706,
+  "tags": {
+    "name": "Chak 7/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481104,
+  "lat": 30.3370672,
+  "lon": 72.3162366,
+  "tags": {
+    "name": "CHAK NO 98/15-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481106,
+  "lat": 30.3242532,
+  "lon": 72.3489312,
+  "tags": {
+    "name": "Chak 96/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028581959,
+  "lat": 30.4324142,
+  "lon": 72.1697012,
+  "tags": {
+    "name": "18/9R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4041696832,
+  "lat": 30.3993998,
+  "lon": 72.2178004,
+  "tags": {
+    "name": "135/16L Bilalabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4041696833,
+  "lat": 30.3850090,
+  "lon": 72.2196800,
+  "tags": {
+    "name": "135/16L stuntzabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4041696834,
+  "lat": 30.3832381,
+  "lon": 72.1998735,
+  "tags": {
+    "name": "136/16L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4041696835,
+  "lat": 30.3598474,
+  "lon": 72.1610062,
+  "tags": {
+    "name": "23/10 R چک",
+    "name:en": "Chak 23/10R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4041696836,
+  "lat": 30.3417280,
+  "lon": 72.1725441,
+  "tags": {
+    "name": "25/10 R چک",
+    "name:en": "Chak 25/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4041696837,
+  "lat": 30.3328135,
+  "lon": 72.1610137,
+  "tags": {
+    "name": "26/10 R چک",
+    "name:en": "Chak 26/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4088155606,
+  "lat": 30.4916190,
+  "lon": 72.2117758,
+  "tags": {
+    "name": "Noori Suhag",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4088155607,
+  "lat": 30.4749123,
+  "lon": 72.2296335,
+  "tags": {
+    "name": "Chak 56/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4444951796,
+  "lat": 30.4833629,
+  "lon": 72.1299155,
+  "tags": {
+    "name": "Chak 8A/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4444951933,
+  "lat": 30.4719186,
+  "lon": 72.1076328,
+  "tags": {
+    "name": "Chak 8B/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4447664845,
+  "lat": 30.4867903,
+  "lon": 72.1225992,
+  "tags": {
+    "name": "Chak 11A/8.R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4447691351,
+  "lat": 30.4559690,
+  "lon": 72.1260356,
+  "tags": {
+    "name": "Chak 14/8.R Gull Abad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4447694826,
+  "lat": 30.4566164,
+  "lon": 72.1572351,
+  "tags": {
+    "name": "Chak 14/8.R Sharki",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366349713,
+  "lat": 30.3754203,
+  "lon": 72.1250001,
+  "tags": {
+    "name": "Tibba Muhammad Pur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362849,
+  "lat": 30.4041383,
+  "lon": 72.1315463,
+  "tags": {
+    "name": "17/9 R چک",
+    "name:en": "Chak 17/9 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362850,
+  "lat": 30.4126112,
+  "lon": 72.1063486,
+  "tags": {
+    "name": "چک 15/9 آر سہوانوالہ",
+    "name:en": "Chak 15 9/R Sahuan Wala",
+    "place": "village",
+    "population": "3515",
+    "population:date": "2023-11-15",
+    "source:population": "Govt"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362851,
+  "lat": 30.4334231,
+  "lon": 72.1046803,
+  "tags": {
+    "addr:city": "Qasba",
+    "addr:country": "PK",
+    "addr:postcode": "58111",
+    "addr:street": "Qasba",
+    "alt_name": "Qasba khanewal قصبہ خانیوال",
+    "boundary": "fire_district",
+    "description": "چک 8/9 آر (قصبہ) تقریباً 2000 ایکڑ رقبے پر پھیلا ہوا ہے۔ آبادی 15000 ہے۔ یہاں گوپےراء، سپرا، سیال، سنپال اور سرُو برادریاں آباد ہیں۔ نمبردار کامران عارف گوپےرا سماجی شخصیت ہیں۔ بوائز ہائی اسکول اور گرلز مڈل اسکول تعلیمی ادارے ہیں۔",
+    "ele": "100",
+    "loc_name": "قصبہ خانیوال qasba khanewal",
+    "name": "Qasba 8/9r قصبہ",
+    "name:en": "Chak 8/9 R Qasba",
+    "official_name": "chak 8/9 R Qasba",
+    "place": "village",
+    "population": "15000",
+    "population:date": "2023",
+    "source:population": "census"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362858,
+  "lat": 30.4217308,
+  "lon": 72.1286595,
+  "tags": {
+    "name": "رحمن گڑھ",
+    "name:en": "Rehman Garh",
+    "old_name": "Hanuman Garh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362859,
+  "lat": 30.4095762,
+  "lon": 72.1564668,
+  "tags": {
+    "name": "5/9 R چک",
+    "name:en": "Chak 5/9 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362868,
+  "lat": 30.4101633,
+  "lon": 72.1875551,
+  "tags": {
+    "name": "18/9 R چک",
+    "name:en": "Chak 18/9 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362869,
+  "lat": 30.4046022,
+  "lon": 72.1767653,
+  "tags": {
+    "name": "19/9 R چک",
+    "name:en": "Chak 19/9 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362870,
+  "lat": 30.3747137,
+  "lon": 72.1600902,
+  "tags": {
+    "name": "راجہ والا",
+    "name:en": "Raja Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362871,
+  "lat": 30.3691929,
+  "lon": 72.1838682,
+  "tags": {
+    "name": "Chak 21/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362872,
+  "lat": 30.3572583,
+  "lon": 72.1822267,
+  "tags": {
+    "name": "24/10 R چک",
+    "name:en": "Chak 24/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362873,
+  "lat": 30.3189195,
+  "lon": 72.1722346,
+  "tags": {
+    "name": "27/10 R چک",
+    "name:en": "Chak 27/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362876,
+  "lat": 30.3076561,
+  "lon": 72.1305927,
+  "tags": {
+    "name": "Chak 30/10R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362877,
+  "lat": 30.3239004,
+  "lon": 72.1126309,
+  "tags": {
+    "name": "Chak 34/10R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362878,
+  "lat": 30.3417910,
+  "lon": 72.1244542,
+  "tags": {
+    "name": "Chak 36/10R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362880,
+  "lat": 30.3416831,
+  "lon": 72.1454137,
+  "tags": {
+    "name": "Chak 35/10R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362881,
+  "lat": 30.3456010,
+  "lon": 72.1060272,
+  "tags": {
+    "name": "Chak 37/10R",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 311807389,
+  "center": {
+    "lat": 30.4427085,
+    "lon": 72.3516825
+  },
+  "tags": {
+    "addr:city": "مياں چنوں",
+    "addr:district": "Khanewal",
+    "addr:postcode": "58000",
+    "is_in": "Pakistan, Punjab, Khanewal District",
+    "is_in:district": "Khanewal",
+    "is_in:state": "punjab",
+    "name": "مياں چنوں",
+    "name:ar": "ميان تشانو",
+    "name:en": "Mian Channu",
+    "name:hi": "मियां चन्नू",
+    "place": "town",
+    "population": "548026",
+    "population:date": "1998-03-01"
+  }
+},
+{
+  "type": "way",
+  "id": 389826612,
+  "center": {
+    "lat": 30.4847635,
+    "lon": 72.1853521
+  },
+  "tags": {
+    "name": "chak 17/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 389826613,
+  "center": {
+    "lat": 30.4988816,
+    "lon": 72.1834885
+  },
+  "tags": {
+    "name": "mumtaz abad",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 389827549,
+  "center": {
+    "lat": 30.4836409,
+    "lon": 72.1567618
+  },
+  "tags": {
+    "alt_name:en": "Chak 8/8R",
+    "landuse": "residential",
+    "name": "Afridi Abad",
+    "name:en": "Afridi Abad",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 390448511,
+  "center": {
+    "lat": 30.4971129,
+    "lon": 72.2352894
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "chak 19/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 390455601,
+  "center": {
+    "lat": 30.4702173,
+    "lon": 72.3350565
+  },
+  "tags": {
+    "name": "pul gharat",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 399011983,
+  "center": {
+    "lat": 30.4847803,
+    "lon": 72.2647052
+  },
+  "tags": {
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 399011984,
+  "center": {
+    "lat": 30.4823009,
+    "lon": 72.2619659
+  },
+  "tags": {
+    "name": "7 marla scheme town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 399011985,
+  "center": {
+    "lat": 30.4842468,
+    "lon": 72.2618919
+  },
+  "tags": {
+    "name": "Afrid abad block",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 399489461,
+  "center": {
+    "lat": 30.4469404,
+    "lon": 72.3363322
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Rehman City",
+    "place": "town"
+  }
+},
+{
+  "type": "way",
+  "id": 399498205,
+  "center": {
+    "lat": 30.4317606,
+    "lon": 72.3421545
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Mehr abad",
+    "place": "town"
+  }
+},
+{
+  "type": "way",
+  "id": 400266889,
+  "center": {
+    "lat": 30.4277763,
+    "lon": 72.1947430
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "2/8R",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 400266891,
+  "center": {
+    "lat": 30.4224020,
+    "lon": 72.2190394
+  },
+  "tags": {
+    "name": "Chak 3/9R",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1408401496,
+  "center": {
+    "lat": 30.3770305,
+    "lon": 72.1460372
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Kacha Khoo",
+    "place": "town"
+  }
+}
+
+  ]
+}

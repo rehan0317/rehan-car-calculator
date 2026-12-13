@@ -1,0 +1,70 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:58:43Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2420118480,
+  "lat": 30.2933092,
+  "lon": 73.0653554,
+  "tags": {
+    "name": "عارف والہ",
+    "name:ar": "عارف والا",
+    "name:de": "Arifwala",
+    "name:en": "Arifwala",
+    "name:es": "Arifwala",
+    "name:fr": "Arifwala",
+    "name:hi": "आरिफवाला",
+    "name:ja": "アーリフワラー",
+    "name:pnb": "عارف والا",
+    "name:ru": "Арифвала",
+    "name:ur": "عارف والہ",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "ARF",
+    "wikidata": "Q18346543",
+    "wikipedia": "en:Arif Wala railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 4441605693,
+  "lat": 30.2926694,
+  "lon": 73.0654079,
+  "tags": {
+    "name": "Cargo Station Arifwala",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5130968258,
+  "lat": 30.2821873,
+  "lon": 73.0695854,
+  "tags": {
+    "addr:city": "Karachi",
+    "addr:street": "Qabola Road",
+    "amenity": "hospital",
+    "name": "Haider Family Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 446950178,
+  "center": {
+    "lat": 30.2851440,
+    "lon": 73.0726198
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "THQ Hospital Arifwala"
+  }
+}
+
+  ]
+}

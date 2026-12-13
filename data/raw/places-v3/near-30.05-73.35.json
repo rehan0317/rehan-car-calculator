@@ -1,0 +1,290 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:40:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1152688755,
+  "lat": 30.1110920,
+  "lon": 73.4466508,
+  "tags": {
+    "place": "hamlet",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1152688782,
+  "lat": 30.1199421,
+  "lon": 73.4622693,
+  "tags": {
+    "place": "hamlet",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1152688862,
+  "lat": 30.1113625,
+  "lon": 73.4315721,
+  "tags": {
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1152688934,
+  "lat": 30.1333079,
+  "lon": 73.4481879,
+  "tags": {
+    "place": "hamlet",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1152714191,
+  "lat": 30.0915555,
+  "lon": 73.4260524,
+  "tags": {
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1152714269,
+  "lat": 30.1274598,
+  "lon": 73.4550086,
+  "tags": {
+    "place": "hamlet",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1152714285,
+  "lat": 30.1276984,
+  "lon": 73.4489086,
+  "tags": {
+    "place": "hamlet",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159026342,
+  "lat": 30.1124321,
+  "lon": 73.5041774,
+  "tags": {
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159026399,
+  "lat": 30.0869291,
+  "lon": 73.4773055,
+  "tags": {
+    "name": "Adda Chabiana",
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159067735,
+  "lat": 30.1217012,
+  "lon": 73.4887762,
+  "tags": {
+    "place": "town",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 9368716672,
+  "lat": 30.1543886,
+  "lon": 73.5226068,
+  "tags": {
+    "alt_name:en": "Shehbaz Pur",
+    "name": "موتی پور",
+    "name:en": "Moti Pur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9368716673,
+  "lat": 30.1655695,
+  "lon": 73.4909083,
+  "tags": {
+    "name": "بہاولگڑھ",
+    "name:en": "Bahawalgarh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9368716676,
+  "lat": 30.1163706,
+  "lon": 73.5122816,
+  "tags": {
+    "name": "گاندھا سنگھ",
+    "name:en": "Gandha Singh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9369123627,
+  "lat": 30.1390128,
+  "lon": 73.3945123,
+  "tags": {
+    "name": "جھلاں آرائیاں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9369123628,
+  "lat": 30.1306538,
+  "lon": 73.3804238,
+  "tags": {
+    "name": "لالیکا",
+    "name:en": "Laleka",
+    "place": "village",
+    "wikidata": "Q6480262",
+    "wikipedia": "en:Laleka"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859611,
+  "lat": 30.0529531,
+  "lon": 73.5174546,
+  "tags": {
+    "name": "Mianwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859613,
+  "lat": 30.0755421,
+  "lon": 73.4812782,
+  "tags": {
+    "name": "Ghumandpur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859614,
+  "lat": 30.0787900,
+  "lon": 73.4952926,
+  "tags": {
+    "name": "Kup Qureshian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859615,
+  "lat": 30.0993491,
+  "lon": 73.4942466,
+  "tags": {
+    "name": "Fedar Adda",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859616,
+  "lat": 30.0904493,
+  "lon": 73.5033126,
+  "tags": {
+    "name": "Saiyidwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859617,
+  "lat": 30.0921733,
+  "lon": 73.5212205,
+  "tags": {
+    "name": "Bhanawali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859618,
+  "lat": 30.0774538,
+  "lon": 73.5173599,
+  "tags": {
+    "name": "Bhanawali",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859619,
+  "lat": 30.0711170,
+  "lon": 73.5132752,
+  "tags": {
+    "name": "Jalal Kot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859621,
+  "lat": 30.0757094,
+  "lon": 73.4557396,
+  "tags": {
+    "name": "Chabiana Malkana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859622,
+  "lat": 30.0661523,
+  "lon": 73.4414631,
+  "tags": {
+    "name": "Chahalan di Bhaini",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859623,
+  "lat": 30.0735059,
+  "lon": 73.4500175,
+  "tags": {
+    "name": "Kabutri Number Two",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10809859624,
+  "lat": 30.0704358,
+  "lon": 73.4470135,
+  "tags": {
+    "name": "Kotha Pina",
+    "place": "village"
+  }
+}
+
+  ]
+}

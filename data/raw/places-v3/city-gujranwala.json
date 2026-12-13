@@ -1,0 +1,1009 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:03:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2192318667,
+  "lat": 32.1296885,
+  "lon": 74.2060554,
+  "tags": {
+    "name": "بہار کالونی",
+    "name:en": "Bahaar Colony",
+    "name:ur": "بہار کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2433331671,
+  "lat": 32.2456655,
+  "lon": 74.1681680,
+  "tags": {
+    "name": "گوجرانوالہ کینٹ",
+    "name:en": "Gujranwala Cantt",
+    "name:ur": "گوجرانوالہ کینٹ",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "GRWC",
+    "wikidata": "Q18516905",
+    "wikipedia": "en:Gujranwala Cantonment railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2433331678,
+  "lat": 32.1990328,
+  "lon": 74.1813150,
+  "tags": {
+    "name": "گوجرانوالا",
+    "name:ar": "غوجرانوالا",
+    "name:en": "Gujranwala",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 2433331698,
+  "lat": 32.1033655,
+  "lon": 74.2041010,
+  "tags": {
+    "disused:railway": "station",
+    "name": "تھیری سانسی",
+    "name:en": "Theri Sansi",
+    "name:ur": "تھیری سانسی",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "TSE",
+    "wikidata": "Q18536695",
+    "wikipedia": "en:Theri Sansi railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2569470567,
+  "lat": 32.1677255,
+  "lon": 74.2147402,
+  "tags": {
+    "name": "مزمل کالونی",
+    "name:en": "Muzamil Colony",
+    "name:ur": "مزمل کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2897375021,
+  "lat": 32.1477736,
+  "lon": 74.1912037,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Shaikupura Morr",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2897643284,
+  "lat": 32.2358348,
+  "lon": 74.1472169,
+  "tags": {
+    "name": "DC Colony",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2907859659,
+  "lat": 32.1742687,
+  "lon": 74.1788367,
+  "tags": {
+    "name": "ماڈل ٹاؤن",
+    "name:en": "Model Town",
+    "name:ur": "ماڈل ٹاؤن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2907859660,
+  "lat": 32.1914791,
+  "lon": 74.1767124,
+  "tags": {
+    "name": "شاہین آباد",
+    "name:en": "Shaheenabad",
+    "name:ur": "شاہین آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2907859661,
+  "lat": 32.1619634,
+  "lon": 74.2003705,
+  "tags": {
+    "name": "سیٹلائٹ ٹاؤن",
+    "name:en": "Satellite Town",
+    "name:ur": "سیٹلائٹ ٹاؤن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2911480979,
+  "lat": 32.1594006,
+  "lon": 74.1904009,
+  "tags": {
+    "amenity": "bus_station",
+    "highway": "bus_stop",
+    "name": "Sialkot Ada",
+    "name:en": "Totota Stand"
+  }
+},
+{
+  "type": "node",
+  "id": 2911913223,
+  "lat": 32.2419568,
+  "lon": 74.1472491,
+  "tags": {
+    "name": "Kashmir Colony",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2911913224,
+  "lat": 32.2477643,
+  "lon": 74.1455325,
+  "tags": {
+    "name": "Allama Iqbal Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2963708695,
+  "lat": 32.1988836,
+  "lon": 74.1736388,
+  "tags": {
+    "name": "Samnabad",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2963708696,
+  "lat": 32.1742041,
+  "lon": 74.1917062,
+  "tags": {
+    "name": "سول لائنز",
+    "name:en": "Civil Lines",
+    "name:ur": "سول لائنز",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2963708697,
+  "lat": 32.1376108,
+  "lon": 74.2089962,
+  "tags": {
+    "name": "پیپلز کالونی",
+    "name:en": "Peoples Colony",
+    "name:ur": "پیپلز کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2963708804,
+  "lat": 32.1633387,
+  "lon": 74.2033795,
+  "tags": {
+    "name": "Satellite Town Market",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 2969375499,
+  "lat": 32.2462061,
+  "lon": 74.1699483,
+  "tags": {
+    "name": "راہوالی",
+    "name:en": "Rahwali",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3096048894,
+  "lat": 32.1740926,
+  "lon": 74.1833858,
+  "tags": {
+    "name": "Trust Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 3232328121,
+  "lat": 32.1538575,
+  "lon": 74.2095414,
+  "tags": {
+    "name": "وحدت کالونی",
+    "name:en": "Wahdat Colony",
+    "name:ur": "وحدت کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3451390936,
+  "lat": 32.2313355,
+  "lon": 74.1427585,
+  "tags": {
+    "name": "Indus Block",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3451402284,
+  "lat": 32.2466902,
+  "lon": 74.1601950,
+  "tags": {
+    "name": "Muslim Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3451402285,
+  "lat": 32.2423527,
+  "lon": 74.1616112,
+  "tags": {
+    "name": "Green Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3611282722,
+  "lat": 32.1965789,
+  "lon": 74.1521249,
+  "tags": {
+    "name": "Shalimar Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3611282725,
+  "lat": 32.1880616,
+  "lon": 74.1426489,
+  "tags": {
+    "name": "المجیب ٹاؤن",
+    "name:en": "Al-Mujib Town",
+    "name:ur": "المجیب ٹاؤن",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3670657700,
+  "lat": 32.1011788,
+  "lon": 74.1830402,
+  "tags": {
+    "name": "Mohafiz Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4469610190,
+  "lat": 32.2053937,
+  "lon": 74.1762205,
+  "tags": {
+    "addr:street": "Grand Trunk Road",
+    "amenity": "bus_station",
+    "name": "Daewoo Bus Stop",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 4469614489,
+  "lat": 32.1687770,
+  "lon": 74.1921142,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Hospital Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "DHQ Hospital Civil Hospital Gujranwala",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 4537330493,
+  "lat": 32.1514429,
+  "lon": 74.1736572,
+  "tags": {
+    "addr:street": "Jinnah Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "internet_access": "wlan",
+    "name": "Al-Raee Hospiatl",
+    "name:en": "Al-Raee Hospiatl",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 4541113491,
+  "lat": 32.1433570,
+  "lon": 74.1529884,
+  "tags": {
+    "addr:postcode": "52250",
+    "addr:street": "Pindi Bypass",
+    "amenity": "hospital",
+    "internet_access": "wlan",
+    "name": "AL ANSAR MADNI TRUST HOSPITAL",
+    "name:en": "AL ANSAR MADNI TRUST HOSPITAL",
+    "opening_hours": "24/7",
+    "phone": "0092554440014"
+  }
+},
+{
+  "type": "node",
+  "id": 4574595191,
+  "lat": 32.1635550,
+  "lon": 74.2028699,
+  "tags": {
+    "addr:street": "Satellite Town Market",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Maternity Hospital",
+    "opening_hours": "24/7",
+    "phone": "0559200921"
+  }
+},
+{
+  "type": "node",
+  "id": 4648133189,
+  "lat": 32.1353640,
+  "lon": 74.1842382,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Shaikupura Road",
+    "amenity": "hospital",
+    "name": "Sidique Sadaq Hospital",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 4903512222,
+  "lat": 32.1675363,
+  "lon": 74.1880303,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Grand Trunk Road",
+    "amenity": "university",
+    "name": "Working Women Development Organization (WWDO)"
+  }
+},
+{
+  "type": "node",
+  "id": 4903545837,
+  "lat": 32.1770908,
+  "lon": 74.1898874,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Gill Road",
+    "amenity": "hospital",
+    "name": "Medcare International Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4903600015,
+  "lat": 32.1668155,
+  "lon": 74.1917391,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Hospital Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Gondal Medical Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 4905273544,
+  "lat": 32.1712958,
+  "lon": 74.1933139,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Gill Road",
+    "amenity": "hospital",
+    "name": "National Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4905273546,
+  "lat": 32.1706936,
+  "lon": 74.1944603,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Hospital Road",
+    "amenity": "hospital",
+    "name": "Dr. Rashida Ch. Memorial Hospital & Maternity"
+  }
+},
+{
+  "type": "node",
+  "id": 4905273547,
+  "lat": 32.1726454,
+  "lon": 74.1957918,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Hospital Road",
+    "amenity": "hospital",
+    "name": "Dr. Nabila Bashir"
+  }
+},
+{
+  "type": "node",
+  "id": 4905273567,
+  "lat": 32.1680329,
+  "lon": 74.1947276,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Session Court Road",
+    "amenity": "hospital",
+    "name": "Cheema Heart Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 4905276791,
+  "lat": 32.1623949,
+  "lon": 74.1913567,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Sialkot Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Rafique Anwar Memorial Trust Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4905664785,
+  "lat": 32.1744270,
+  "lon": 74.2002594,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Sialkot Road",
+    "amenity": "hospital",
+    "name": "Bashir Butt Memorial Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4905664809,
+  "lat": 32.1956919,
+  "lon": 74.2143937,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Sialkot Bypass",
+    "amenity": "marketplace",
+    "name": "Umair Market"
+  }
+},
+{
+  "type": "node",
+  "id": 4905664921,
+  "lat": 32.1889382,
+  "lon": 74.2015220,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Kacha Fatomand Road",
+    "amenity": "hospital",
+    "name": "City Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4905664933,
+  "lat": 32.1794821,
+  "lon": 74.1943848,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "DC Road",
+    "amenity": "university",
+    "name": "Virtual University of Pakistan Associate"
+  }
+},
+{
+  "type": "node",
+  "id": 4905788807,
+  "lat": 32.1610897,
+  "lon": 74.2100374,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Circular Road",
+    "amenity": "hospital",
+    "name": "Ashraf Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4905831285,
+  "lat": 32.1262143,
+  "lon": 74.1948151,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Grand Trunk Road",
+    "amenity": "university",
+    "name": "Virtual University of Pakistan"
+  }
+},
+{
+  "type": "node",
+  "id": 5078247524,
+  "lat": 32.1536586,
+  "lon": 74.1471561,
+  "tags": {
+    "addr:postcode": "52250",
+    "addr:street": "Pindi Bypass",
+    "amenity": "hospital",
+    "name": "Idreesia Medical Complex",
+    "opening_hours": "24/7",
+    "phone": "03123297792"
+  }
+},
+{
+  "type": "node",
+  "id": 5938033886,
+  "lat": 32.2480855,
+  "lon": 74.1163741,
+  "tags": {
+    "addr:street": "Rahwali Gate Road",
+    "amenity": "hospital",
+    "name": "CMH Gujranwala"
+  }
+},
+{
+  "type": "node",
+  "id": 6056701653,
+  "lat": 32.1041527,
+  "lon": 74.1910822,
+  "tags": {
+    "name": "Judicial Housing Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 6176439786,
+  "lat": 32.1802187,
+  "lon": 74.1935552,
+  "tags": {
+    "addr:street": "DC Road Civil lines",
+    "amenity": "hospital",
+    "name": "Niaz Memorial Hospital",
+    "phone": "03086566151"
+  }
+},
+{
+  "type": "node",
+  "id": 6585744585,
+  "lat": 32.2130042,
+  "lon": 74.1729303,
+  "tags": {
+    "addr:street": "Grand Trunk Road",
+    "amenity": "bus_station",
+    "name": "Daewoo Gujranwala"
+  }
+},
+{
+  "type": "node",
+  "id": 7396282368,
+  "lat": 32.1018470,
+  "lon": 74.1900025,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Skinder Medial Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 7423838160,
+  "lat": 32.1602772,
+  "lon": 74.1912019,
+  "tags": {
+    "name": "پولیس لائنز",
+    "name:en": "Police Lines",
+    "name:ur": "پولیس لائنز",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7423838161,
+  "lat": 32.1550233,
+  "lon": 74.1889863,
+  "tags": {
+    "name": "Sheranwala Bagh",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7423838162,
+  "lat": 32.1531922,
+  "lon": 74.1887294,
+  "tags": {
+    "name": "Mohallah Bakhtay Wala",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7507288465,
+  "lat": 32.1584566,
+  "lon": 74.1853262,
+  "tags": {
+    "name": "اندرون شہر",
+    "name:en": "Old City",
+    "name:ur": "اندرون شہر",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7507288467,
+  "lat": 32.1587895,
+  "lon": 74.1881434,
+  "tags": {
+    "name": "محلہ سید نگری",
+    "name:en": "Mohallah Said Nagri",
+    "name:ur": "محلہ سید نگری",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7507288468,
+  "lat": 32.1627950,
+  "lon": 74.1930464,
+  "tags": {
+    "name": "پولیس لائنز",
+    "name:en": "Police Lines",
+    "name:ur": "پولیس لائنز",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7507288478,
+  "lat": 32.1569100,
+  "lon": 74.1903991,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Landa Bazaar"
+  }
+},
+{
+  "type": "node",
+  "id": 8158193018,
+  "lat": 32.1592141,
+  "lon": 74.1894267,
+  "tags": {
+    "addr:city": "گجرانوالہ",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "گجرانوالہ",
+    "name:en": "Gujranwala",
+    "name:ur": "گجرانوالہ",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 8476713311,
+  "lat": 32.1838991,
+  "lon": 74.1814440,
+  "tags": {
+    "level": "3",
+    "name": "Civic Centre",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 8873392991,
+  "lat": 32.2144118,
+  "lon": 74.2344188,
+  "tags": {
+    "name": "گلبرگ ٹاوٰن",
+    "name:en": "Gulberg Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9593097110,
+  "lat": 32.1582123,
+  "lon": 74.1819653,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Bazar Sheikh Jhando"
+  }
+},
+{
+  "type": "node",
+  "id": 11059834000,
+  "lat": 32.1811695,
+  "lon": 74.1851322,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Mumtaz Market"
+  }
+},
+{
+  "type": "node",
+  "id": 12208458988,
+  "lat": 32.1906439,
+  "lon": 74.2102186,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:postcode": "52200",
+    "addr:street": "Vania Mor, Sialkot Rd, near Mughal Chowk, Rajput Colony",
+    "amenity": "hospital",
+    "contact:facebook": "https://www.facebook.com/purrcurepetclinic",
+    "description": "Welcome to PurrCure Pet Clinic, your trusted pet clinic in Gujranwala, Pakistan. Our mission is to keep your pets healthy and happy with expert care and disease prevention. We offer deworming, vaccinations, physical exams, neutering, spaying, dental care.",
+    "email": "thepurrcure@gmail.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;internal;surgery",
+    "image": "https://lh3.googleusercontent.com/p/AF1QipNu-sOlUxseG8B9MbWSvyISXZ0DhsVarKFfROhA=s1360-w1360-h1020",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "loc_name": "PurrCure Pet Clinic Gujranwala (Animal Hospital)",
+    "mobile": "+923076267182",
+    "name": "PurrCure Pet Clinic Gujranwala (Animal Hospital)",
+    "official_name": "PurrCure Pet Clinic Gujranwala (Animal Hospital)",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "operator": "Dr. Ali Asadullah",
+    "operator:type": "private",
+    "phone": "+923076267182",
+    "reg_name": "PurrCure Pet Clinic Gujranwala (Animal Hospital)",
+    "short_name": "PurrCure Pet Clinic Gujranwala",
+    "start_date": "2024-05-01",
+    "website": "https://purrcurepetclinic.blogspot.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14081957633,
+  "lat": 32.1765842,
+  "lon": 74.1872621,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Gill Road",
+    "alt_name:en": "Gujranwala City",
+    "name": "گوجرانوالہ",
+    "name:en": "Gujranwala",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "GRW",
+    "wikidata": "Q18516907",
+    "wikipedia": "en:Gujranwala railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 14092541810,
+  "lat": 32.1005732,
+  "lon": 74.1904620,
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Pindi Bypass",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Allaj Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 14092830997,
+  "lat": 32.1762480,
+  "lon": 74.1439507,
+  "tags": {
+    "name": "Fazaia Housing Scheme",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 209004697,
+  "center": {
+    "lat": 32.1294506,
+    "lon": 74.2078854
+  },
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 209010593,
+  "center": {
+    "lat": 32.1301343,
+    "lon": 74.2079377
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Irshad Super store"
+  }
+},
+{
+  "type": "way",
+  "id": 209025624,
+  "center": {
+    "lat": 32.1300640,
+    "lon": 74.2053226
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "The Bilal's Clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 285829306,
+  "center": {
+    "lat": 32.1724630,
+    "lon": 74.1838461
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "area:highway": "bus_stop",
+    "name": "جنرل بس اسٹیشن",
+    "name:en": "General Bus Station",
+    "name:ur": "جنرل بس اسٹیشن",
+    "public_transport": "station",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 287298961,
+  "center": {
+    "lat": 32.1439125,
+    "lon": 74.1938796
+  },
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Grand Trunk Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "WAPDA Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 287517980,
+  "center": {
+    "lat": 32.2048633,
+    "lon": 74.1926833
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "GIFT University",
+    "website": "https://www.gift.edu.pk/"
+  }
+},
+{
+  "type": "way",
+  "id": 499024175,
+  "center": {
+    "lat": 32.1642157,
+    "lon": 74.1883216
+  },
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Hospital Road",
+    "amenity": "marketplace",
+    "name": "Sunday Bazaar"
+  }
+},
+{
+  "type": "way",
+  "id": 499024182,
+  "center": {
+    "lat": 32.1763821,
+    "lon": 74.1825127
+  },
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Service Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Social Security Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 499033304,
+  "center": {
+    "lat": 32.1985836,
+    "lon": 74.1769790
+  },
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Service Road",
+    "building": "yes",
+    "name": "Aleena Shopping Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 499223301,
+  "center": {
+    "lat": 32.1723391,
+    "lon": 74.1953344
+  },
+  "tags": {
+    "addr:city": "Gujranwala",
+    "addr:street": "Hospital Road",
+    "amenity": "university",
+    "name": "N.C.C.S"
+  }
+},
+{
+  "type": "way",
+  "id": 912496533,
+  "center": {
+    "lat": 32.1838797,
+    "lon": 74.1808181
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Civic Centre",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1051904258,
+  "center": {
+    "lat": 32.1233618,
+    "lon": 74.1602060
+  },
+  "tags": {
+    "alt_name:en": "New Fruit and Vegetable Market",
+    "amenity": "marketplace",
+    "name": "New Phal and Sabz Mandi",
+    "name:en": "New Phal and Sabz Mandi"
+  }
+}
+
+  ]
+}

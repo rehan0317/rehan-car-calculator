@@ -1,0 +1,215 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:48:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 282283720,
+  "lat": 30.9777056,
+  "lon": 72.4860799,
+  "tags": {
+    "is_in": "Toba Tek Singh District, Punjab, Pakistan",
+    "name": "ٹوبہ ٹیک سنگھ‎",
+    "name:ar": "توبا تيك سينغ",
+    "name:en": "Toba Tek Singh",
+    "name:fa": "توبا تک سینگ",
+    "name:fr": "Toba Tek Singh",
+    "name:hi": "टोबा टेक सिंह",
+    "name:kn": "ಟೋಬ ಟೆಕ್ ಸಿಂಗ್",
+    "name:ml": "ടോബ ടെക് സിംഗ്",
+    "name:pa": "ਟੋਭਾ ਟੇਕ ਸਿੰਘ",
+    "name:pnb": "ٹوبہ ٹیک سنگھ",
+    "name:sd": "ٽوبہ ٽيڪ سنگھ",
+    "name:ur": "ٹوبہ ٹیک سنگھ",
+    "place": "city",
+    "population": "87210",
+    "wikidata": "Q2659599",
+    "wikipedia": "en:Toba Tek Singh"
+  }
+},
+{
+  "type": "node",
+  "id": 2499651015,
+  "lat": 30.8551198,
+  "lon": 72.5501802,
+  "tags": {
+    "name": "رجانہ",
+    "name:ar": "راجانا",
+    "name:en": "Rajana",
+    "name:fa": "رجانه",
+    "name:hi": "रजाना",
+    "name:ur": "رجانہ",
+    "place": "city",
+    "wikidata": "Q7285721",
+    "wikipedia": "en:Rajana"
+  }
+},
+{
+  "type": "node",
+  "id": 2541858118,
+  "lat": 30.8965969,
+  "lon": 72.5891369,
+  "tags": {
+    "name": "Chak 360 GB Turbala Town",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9898942052,
+  "lat": 30.8312473,
+  "lon": 72.4452843,
+  "tags": {
+    "alt_name:en": "Chak Number 341 J.B.",
+    "alt_name:pnb": "چکّ 341 جے بی",
+    "name": "چک 341 جے بی",
+    "name:en": "Chak 341 JB",
+    "name:pa": "ਚੱਕ 341 ਜੇ ਬੀ",
+    "name:pnb": "چک 341 جے بی",
+    "place": "village",
+    "population": "2186",
+    "population:date": "2017",
+    "source:population": "Pakistan Bureau of Statistics",
+    "wikidata": "Q113158839"
+  }
+},
+{
+  "type": "node",
+  "id": 11887477669,
+  "lat": 30.9379732,
+  "lon": 72.4633683,
+  "tags": {
+    "name": "چک 296 گ ب",
+    "name:en": "Chak 296 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11887477670,
+  "lat": 30.9261872,
+  "lon": 72.4559457,
+  "tags": {
+    "name": "چک 297 گ ب",
+    "name:en": "Chak 297 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11887477671,
+  "lat": 30.9418938,
+  "lon": 72.4490318,
+  "tags": {
+    "name": "اضافی آبادی",
+    "name:en": "Azafi Abadi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11887477672,
+  "lat": 30.9191940,
+  "lon": 72.4873062,
+  "tags": {
+    "name": "چک 294 گ ب",
+    "name:en": "Chak 294 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11887477673,
+  "lat": 30.9467089,
+  "lon": 72.4343865,
+  "tags": {
+    "name": "چک 299 گ ب",
+    "name:en": "Chak 299 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12677170092,
+  "lat": 30.8933854,
+  "lon": 72.5048047,
+  "tags": {
+    "name": "چک ۳۳۷ گ ب ڈھولن",
+    "name:en": "Chak 337 GB Dholan",
+    "name:ur": "چک ۳۳۷ گ ب ڈھولن",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12677485027,
+  "lat": 30.9048724,
+  "lon": 72.5200046,
+  "tags": {
+    "name": "پل ناگرہ",
+    "name:en": "Pul Nagra",
+    "name:ur": "پل ناگرہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12679930292,
+  "lat": 30.9192502,
+  "lon": 72.4063867,
+  "tags": {
+    "name": "چک 302 گ ب بھٹی چک",
+    "name:en": "Chak 302 GB Bhatti Chak",
+    "name:ur": "چک 302 گ ب بھٹی چک",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12680149087,
+  "lat": 30.9160567,
+  "lon": 72.3614219,
+  "tags": {
+    "name": "چک ۳۰۳ گ ب",
+    "name:en": "Chak 303 GB",
+    "name:ur": "چک ۳۰۳ گ ب",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 506833774,
+  "center": {
+    "lat": 31.0300880,
+    "lon": 72.5637351
+  },
+  "tags": {
+    "addr:city": "Toba Tek Singh",
+    "addr:housenumber": "Chak No 218 JB",
+    "addr:street": "Gojra-Toba Tek Singh Road",
+    "name": "Chak No 218 JB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 506833776,
+  "center": {
+    "lat": 31.0189191,
+    "lon": 72.5770193
+  },
+  "tags": {
+    "addr:city": "Toba Tek Singh",
+    "addr:street": "Chak No 291 JB",
+    "name": "Chak No 291 JB, Gumtala",
+    "place": "village"
+  }
+}
+
+  ]
+}

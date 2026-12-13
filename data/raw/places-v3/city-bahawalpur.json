@@ -1,0 +1,533 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:03:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1925508091,
+  "lat": 29.3889000,
+  "lon": 71.6712000,
+  "tags": {
+    "addr:city": "BAHAWALPUR",
+    "addr:country": "PK",
+    "addr:district": "BAHAWALPUR",
+    "addr:region": "PUNJAB",
+    "amenity": "bus_station",
+    "name": "PIA Reservation"
+  }
+},
+{
+  "type": "node",
+  "id": 1925508131,
+  "lat": 29.4038340,
+  "lon": 71.6656210,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Rasheed Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 1925508155,
+  "lat": 29.3942210,
+  "lon": 71.6772510,
+  "tags": {
+    "addr:city": "BAHAWALPUR",
+    "addr:country": "PK",
+    "addr:district": "BAHAWALPUR",
+    "addr:region": "PUNJAB",
+    "amenity": "hospital",
+    "name": "Women Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4641103892,
+  "lat": 29.3906501,
+  "lon": 71.6718039,
+  "tags": {
+    "addr:city": "BAHAWALPUR",
+    "addr:postcode": "63100",
+    "addr:street": "Circular Rd",
+    "name": "Takbeer Shopping Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4900635334,
+  "lat": 29.3972346,
+  "lon": 71.6652880,
+  "tags": {
+    "addr:city": "Bahawalpur",
+    "addr:postcode": "63100",
+    "addr:street": "Model Town Rd, strre No.6",
+    "name": "Goreous Shoping Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4923821623,
+  "lat": 29.4061969,
+  "lon": 71.6708441,
+  "tags": {
+    "addr:city": "Bahawalpur",
+    "addr:street": "Model Town Rd",
+    "amenity": "hospital",
+    "name": "Bahawalpur Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4923821627,
+  "lat": 29.4057879,
+  "lon": 71.6689098,
+  "tags": {
+    "addr:city": "Bahawalpur",
+    "addr:street": "Model Town Rd",
+    "amenity": "marketplace",
+    "name": "Green Market"
+  }
+},
+{
+  "type": "node",
+  "id": 4923821656,
+  "lat": 29.3961800,
+  "lon": 71.6651371,
+  "tags": {
+    "addr:city": "Bahawalpur",
+    "addr:street": "Model Town Rd",
+    "amenity": "hospital",
+    "name": "Tahira Jamshed Medical Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 4923902162,
+  "lat": 29.3897708,
+  "lon": 71.6807312,
+  "tags": {
+    "addr:city": "BAHAWALPUR",
+    "addr:street": "Circular Rd",
+    "amenity": "hospital",
+    "name": "Department Of Accidents And Emergency BVH"
+  }
+},
+{
+  "type": "node",
+  "id": 5424414622,
+  "lat": 29.3916215,
+  "lon": 71.6719350,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "multan hiace stop"
+  }
+},
+{
+  "type": "node",
+  "id": 5466426924,
+  "lat": 29.3932109,
+  "lon": 71.6683666,
+  "tags": {
+    "amenity": "bus_station",
+    "internet_access": "wlan",
+    "name": "Hiace stop",
+    "phone": "03043646044"
+  }
+},
+{
+  "type": "node",
+  "id": 5471842421,
+  "lat": 29.3927382,
+  "lon": 71.6683845,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Bus to Uch Shareef"
+  }
+},
+{
+  "type": "node",
+  "id": 5972035086,
+  "lat": 29.3791562,
+  "lon": 71.6714402,
+  "tags": {
+    "addr:postcode": "63100",
+    "addr:street": "Noor Mahal Road",
+    "amenity": "hospital",
+    "name": "Sitc",
+    "phone": "+92622500271"
+  }
+},
+{
+  "type": "node",
+  "id": 7161825285,
+  "lat": 29.3895546,
+  "lon": 71.6847527,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Gyane ward 1"
+  }
+},
+{
+  "type": "node",
+  "id": 12816460399,
+  "lat": 29.3716624,
+  "lon": 71.6829061,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Combined Military Hospital (CMH) Bahawalpur"
+  }
+},
+{
+  "type": "node",
+  "id": 12816485183,
+  "lat": 29.3731876,
+  "lon": 71.6815299,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Al-Muhafiz Market"
+  }
+},
+{
+  "type": "way",
+  "id": 182208407,
+  "center": {
+    "lat": 29.3981480,
+    "lon": 71.6910050
+  },
+  "tags": {
+    "addr:city": "BAHAWALPUR",
+    "addr:country": "PK",
+    "addr:district": "BAHAWALPUR",
+    "addr:region": "PUNJAB",
+    "amenity": "university",
+    "name": "The Islamia University of Bahawalpur",
+    "wikidata": "Q15055136"
+  }
+},
+{
+  "type": "way",
+  "id": 182208408,
+  "center": {
+    "lat": 29.3958950,
+    "lon": 71.6608145
+  },
+  "tags": {
+    "addr:city": "BAHAWALPUR",
+    "addr:street": "M Qasim Rd",
+    "amenity": "university",
+    "name": "Abbasia School"
+  }
+},
+{
+  "type": "way",
+  "id": 182208411,
+  "center": {
+    "lat": 29.3706175,
+    "lon": 71.6798260
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Army Public School"
+  }
+},
+{
+  "type": "way",
+  "id": 182208445,
+  "center": {
+    "lat": 29.3898440,
+    "lon": 71.6636470
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Dominican Convent School"
+  }
+},
+{
+  "type": "way",
+  "id": 182208450,
+  "center": {
+    "lat": 29.3893935,
+    "lon": 71.6757705
+  },
+  "tags": {
+    "addr:city": "BAHAWALPUR",
+    "addr:street": "Circular Rd",
+    "amenity": "university",
+    "name": "FG Boys High Sschool"
+  }
+},
+{
+  "type": "way",
+  "id": 182208478,
+  "center": {
+    "lat": 29.3833457,
+    "lon": 71.6656243
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Govt Degeree College for Women"
+  }
+},
+{
+  "type": "way",
+  "id": 182208480,
+  "center": {
+    "lat": 29.3760345,
+    "lon": 71.6784923
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Govt FG Boys School"
+  }
+},
+{
+  "type": "way",
+  "id": 182208486,
+  "center": {
+    "lat": 29.3754144,
+    "lon": 71.6770315
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Govt FG Girls School"
+  }
+},
+{
+  "type": "way",
+  "id": 182208487,
+  "center": {
+    "lat": 29.4051645,
+    "lon": 71.6696120
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Govt High School"
+  }
+},
+{
+  "type": "way",
+  "id": 182208490,
+  "center": {
+    "lat": 29.3965385,
+    "lon": 71.6886280
+  },
+  "tags": {
+    "addr:city": "BAHAWALPUR",
+    "addr:street": "S.E College Rd",
+    "amenity": "university",
+    "name": "Govt Sadic Egertent College"
+  }
+},
+{
+  "type": "way",
+  "id": 182208492,
+  "center": {
+    "lat": 29.3937807,
+    "lon": 71.6859067
+  },
+  "tags": {
+    "addr:city": "Bahawalpur",
+    "addr:street": "Farid Gate Rd",
+    "amenity": "university",
+    "building": "yes",
+    "name": "Govt Vocational Training for Woman"
+  }
+},
+{
+  "type": "way",
+  "id": 182208573,
+  "center": {
+    "lat": 29.3940710,
+    "lon": 71.6592905
+  },
+  "tags": {
+    "addr:city": "بہاولپور",
+    "amenity": "university",
+    "name": "پنجاب کالج",
+    "name:en": "Punjab College",
+    "name:ur": "پنجاب کالج"
+  }
+},
+{
+  "type": "way",
+  "id": 182208578,
+  "center": {
+    "lat": 29.3887065,
+    "lon": 71.6775295
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Quaid Azam Medical College"
+  }
+},
+{
+  "type": "way",
+  "id": 182209660,
+  "center": {
+    "lat": 29.4075531,
+    "lon": 71.6771724
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "internet_access": "wlan",
+    "name": "Lari Adda Bahawalpur",
+    "name:en": "Lari Adda Bahawalpur"
+  }
+},
+{
+  "type": "way",
+  "id": 501641347,
+  "center": {
+    "lat": 29.3901123,
+    "lon": 71.6819998
+  },
+  "tags": {
+    "addr:city": "BAHAWALPUR",
+    "addr:street": "Circular Rd",
+    "amenity": "hospital",
+    "name": "Bahawal Victoria Hospital",
+    "wikidata": "Q4842504"
+  }
+},
+{
+  "type": "way",
+  "id": 545092993,
+  "center": {
+    "lat": 29.4029492,
+    "lon": 71.6523224
+  },
+  "tags": {
+    "addr:city": "بہاولپور",
+    "addr:street": "ریلوے روڈ",
+    "area": "yes",
+    "building": "yes",
+    "layer": "1",
+    "name": "بہاولپور ریلوے اسٹیشن",
+    "name:en": "Bahawalpur",
+    "name:ur": "بہاولپور ریلوے اسٹیشن",
+    "operator": "وزارت ریلوے",
+    "operator:ur": "وزارت ریلوے",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "BWPR",
+    "wikidata": "Q16319216",
+    "wikipedia": "ur:بہاولپور ریلوے اسٹیشن"
+  }
+},
+{
+  "type": "way",
+  "id": 596132904,
+  "center": {
+    "lat": 29.3247850,
+    "lon": 71.6317395
+  },
+  "tags": {
+    "construction": "yes",
+    "landuse": "residential",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 658934487,
+  "center": {
+    "lat": 29.3851919,
+    "lon": 71.7073664
+  },
+  "tags": {
+    "addr:city": "BAHAWALPUR",
+    "addr:postcode": "63100",
+    "amenity": "university",
+    "name": "Govt. Sadiq Vocational Institute",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "way",
+  "id": 863319272,
+  "center": {
+    "lat": 29.3783041,
+    "lon": 71.7647056
+  },
+  "tags": {
+    "amenity": "university",
+    "check_date": "2026-05-13",
+    "name": "The Islamia University of Bahawalpur",
+    "name:fr": "L'Université Islamia de Bahawalpur"
+  }
+},
+{
+  "type": "way",
+  "id": 1347571779,
+  "center": {
+    "lat": 29.3985650,
+    "lon": 71.6638960
+  },
+  "tags": {
+    "name": "Model Town B",
+    "place": "suburb",
+    "type": "boundary"
+  }
+},
+{
+  "type": "way",
+  "id": 1347573254,
+  "center": {
+    "lat": 29.4121404,
+    "lon": 71.7194501
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Sir Sadiq Abbasi (Civil) Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1421241786,
+  "center": {
+    "lat": 29.3954456,
+    "lon": 71.6784908
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "شاہی بازار",
+    "name:en": "Shahi Bazar"
+  }
+},
+{
+  "type": "relation",
+  "id": 14191734,
+  "center": {
+    "lat": 29.3484989,
+    "lon": 71.7196048
+  },
+  "tags": {
+    "aeroway": "aerodrome",
+    "ele": "121",
+    "iata": "BHV",
+    "icao": "OPBW",
+    "name": "بہاولپور ہوائی اڈہ",
+    "name:de": "Flughafen Bahawalpur",
+    "name:en": "Bahawalpur Airport",
+    "name:fa": "فرودگاه بهاولپور",
+    "name:fr": "Aéroport de Bahawalpur",
+    "name:ja": "バハーワルプール",
+    "name:pnb": "بہاولپور ایئر پورٹ",
+    "name:tg": "Фурудгоҳи бҳовлпур",
+    "name:ur": "بہاولپور ہوائی اڈہ",
+    "type": "multipolygon",
+    "wikidata": "Q2237440",
+    "wikipedia": "ur:بہاولپور ہوائی اڈہ"
+  }
+}
+
+  ]
+}

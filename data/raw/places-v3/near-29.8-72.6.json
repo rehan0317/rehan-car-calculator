@@ -1,0 +1,156 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:38:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2499528679,
+  "lat": 29.9566162,
+  "lon": 72.6880726,
+  "tags": {
+    "name": "Kachi Pakki",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500840152,
+  "lat": 29.8672281,
+  "lon": 72.8352614,
+  "tags": {
+    "name": "مہر شریف",
+    "name:en": "Mohar Sharif",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500840858,
+  "lat": 29.8561466,
+  "lon": 72.7901896,
+  "tags": {
+    "name": "Mangher Sharif",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500840859,
+  "lat": 29.8225596,
+  "lon": 72.7680345,
+  "tags": {
+    "name": "Sheher Farid",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9369158536,
+  "lat": 29.8811248,
+  "lon": 72.7767401,
+  "tags": {
+    "name": "کمیراں",
+    "name:en": "Kumera",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9369172107,
+  "lat": 30.0248486,
+  "lon": 72.8230030,
+  "tags": {
+    "name": "ساہوکا",
+    "name:en": "Sahuka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9369172108,
+  "lat": 29.9819878,
+  "lon": 72.8230368,
+  "tags": {
+    "name": "ساہوکا پتن",
+    "name:en": "Sahuka Pattan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370712757,
+  "lat": 29.9834384,
+  "lon": 72.8485205,
+  "tags": {
+    "name": "مزید شاہ",
+    "name:en": "Mazeed Shah",
+    "name:ur": "مزید شاہ",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9370833502,
+  "lat": 29.8377430,
+  "lon": 72.8203493,
+  "tags": {
+    "name": "سوڈھا",
+    "name:en": "Sodha",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370833503,
+  "lat": 29.8230685,
+  "lon": 72.8357734,
+  "tags": {
+    "name": "حافظ آباد",
+    "name:en": "Hafizabad",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 371771914,
+  "center": {
+    "lat": 29.8051254,
+    "lon": 72.8438759
+  },
+  "tags": {
+    "name": "Qaderabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 371771916,
+  "center": {
+    "lat": 29.8043992,
+    "lon": 72.8503668
+  },
+  "tags": {
+    "name": "Nasirabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 371771917,
+  "center": {
+    "lat": 29.8103294,
+    "lon": 72.8519118
+  },
+  "tags": {
+    "name": "Canal View Housing",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

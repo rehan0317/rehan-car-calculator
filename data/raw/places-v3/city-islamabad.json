@@ -1,0 +1,8988 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:57:39Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 66344252,
+  "lat": 33.7154283,
+  "lon": 73.0856414,
+  "tags": {
+    "name": "جی-6",
+    "name:ar": "جي-6",
+    "name:en": "G-6",
+    "name:hi": "जी-6",
+    "name:ur": "جی-6",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66344722,
+  "lat": 33.7066035,
+  "lon": 73.0690179,
+  "tags": {
+    "name": "جی-7",
+    "name:ar": "جي-7",
+    "name:en": "G-7",
+    "name:hi": "जी-7",
+    "name:ur": "جی-7",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66345055,
+  "lat": 33.6966781,
+  "lon": 73.0508972,
+  "tags": {
+    "name": "جی-8",
+    "name:ar": "جي-8",
+    "name:de": "G-8",
+    "name:en": "G-8",
+    "name:es": "G-8",
+    "name:hi": "जी-8",
+    "name:ur": "جی-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66345710,
+  "lat": 33.6777223,
+  "lon": 73.0187007,
+  "tags": {
+    "name": "جی-10",
+    "name:ar": "جي-10",
+    "name:de": "G-10",
+    "name:en": "G-10",
+    "name:es": "G-10",
+    "name:hi": "जी-10",
+    "name:ur": "جی-10",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66346140,
+  "lat": 33.6687238,
+  "lon": 72.9987376,
+  "tags": {
+    "name": "جی-11",
+    "name:ar": "جي-11",
+    "name:de": "G-11",
+    "name:en": "G-11",
+    "name:es": "G-11",
+    "name:hi": "जी-11",
+    "name:ur": "جی-11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66346679,
+  "lat": 33.6843932,
+  "lon": 72.9895440,
+  "tags": {
+    "name": "ایف-11",
+    "name:ar": "إف-11",
+    "name:de": "F-11",
+    "name:en": "F-11",
+    "name:es": "F-11",
+    "name:hi": "एफ-11",
+    "name:ur": "ایف-11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66347043,
+  "lat": 33.6918206,
+  "lon": 73.0066844,
+  "tags": {
+    "name": "ایف-10",
+    "name:ar": "إف-10",
+    "name:de": "F-10",
+    "name:en": "F-10",
+    "name:es": "F-10",
+    "name:hi": "एफ-10",
+    "name:ur": "ایف-10",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66348263,
+  "lat": 33.7204333,
+  "lon": 73.0561174,
+  "tags": {
+    "name": "ایف-7",
+    "name:ar": "إف-7",
+    "name:en": "F-7",
+    "name:hi": "एफ-7",
+    "name:ur": "ایف-7",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66348680,
+  "lat": 33.7286213,
+  "lon": 73.0735239,
+  "tags": {
+    "name": "ایف-6",
+    "name:ar": "إف-6",
+    "name:en": "F-6",
+    "name:hi": "एफ-6",
+    "name:ur": "ایف-6",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66349814,
+  "lat": 33.7155267,
+  "lon": 73.0200684,
+  "tags": {
+    "name": "ای-9",
+    "name:ar": "إي-9",
+    "name:en": "E-9",
+    "name:hi": "ई-9",
+    "name:ur": "ای-9",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67235921,
+  "lat": 33.6803071,
+  "lon": 73.0620483,
+  "tags": {
+    "name": "ایچ-8",
+    "name:ar": "إتش-8",
+    "name:de": "H-8",
+    "name:en": "H-8",
+    "name:es": "H-8",
+    "name:hi": "एच-8",
+    "name:ur": "ایچ-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67236864,
+  "lat": 33.6625278,
+  "lon": 73.0254905,
+  "tags": {
+    "name": "ایچ-10",
+    "name:ar": "إتش-10",
+    "name:de": "H-10",
+    "name:en": "H-10",
+    "name:es": "H-10",
+    "name:hi": "एच-10",
+    "name:ur": "ایچ-10",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67237197,
+  "lat": 33.6543909,
+  "lon": 73.0091541,
+  "tags": {
+    "name": "ایچ-11",
+    "name:ar": "إتش-11",
+    "name:de": "H-11",
+    "name:en": "H-11",
+    "name:es": "H-11",
+    "name:hi": "एच-11",
+    "name:ur": "ایچ-11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67238377,
+  "lat": 33.6575480,
+  "lon": 73.0555648,
+  "tags": {
+    "name": "آئ-9",
+    "name:ar": "آي-9",
+    "name:de": "I-9",
+    "name:en": "I-9",
+    "name:es": "I-9",
+    "name:hi": "आई-9",
+    "name:ur": "آئ-9",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67238871,
+  "lat": 33.6482061,
+  "lon": 73.0369194,
+  "tags": {
+    "name": "آئی-10",
+    "name:ar": "آي-10",
+    "name:de": "I-10",
+    "name:en": "I-10",
+    "name:es": "I-10",
+    "name:hi": "आई-10",
+    "name:ur": "آئی-10",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67239215,
+  "lat": 33.6406724,
+  "lon": 73.0206898,
+  "tags": {
+    "name": "آئ-11",
+    "name:ar": "آي-11",
+    "name:de": "I-11",
+    "name:en": "I-11",
+    "name:es": "I-11",
+    "name:hi": "आई-11",
+    "name:ur": "آئ-11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 104592878,
+  "lat": 33.6384026,
+  "lon": 73.0696929,
+  "tags": {
+    "name": "سٹلائٹ ٹاؤن",
+    "name:ar": "ستلايت تون",
+    "name:en": "Satellite Town",
+    "name:fa": "ستلایت تاون",
+    "name:hi": "सैटेलाइट टाउन",
+    "name:ur": "سٹلائٹ ٹاؤن",
+    "place": "suburb",
+    "postal_code": "46300",
+    "wikidata": "Q7426072",
+    "wikipedia": "ur:سٹلائٹ ٹاؤن، راولپنڈی",
+    "wikipedia:ur": "سٹلائٹ ٹاؤن، راولپنڈی"
+  }
+},
+{
+  "type": "node",
+  "id": 104638370,
+  "lat": 33.6635385,
+  "lon": 73.0472190,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "name": "مارگلہ ریلوے اسٹیشن",
+    "name:en": "Margalla Railway Station",
+    "name:hi": "मार्गल्ला रेलवे स्टेशन",
+    "name:ur": "مارگلہ ریلوے اسٹیشن",
+    "old_name": "اسلام آباد ریلوے اسٹیشن",
+    "old_name:en": "Islamabad Railway Station",
+    "old_name:hi": "इस्लामाबाद रेलवे स्टेशन",
+    "old_name:ur": "اسلام آباد ریلوے اسٹیشن",
+    "public_transport": "station",
+    "railway": "station",
+    "wikidata": "Q15228858",
+    "wikipedia": "ur:مارگلہ ریلوے سٹیشن",
+    "wikipedia:es": "Estación de ferrocarril de Islamabad",
+    "wikipedia:ur": "اسلام آباد ریلوے اسٹیشن"
+  }
+},
+{
+  "type": "node",
+  "id": 240218764,
+  "lat": 33.7104738,
+  "lon": 73.0417644,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Kohistan Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Ali Medical Centre",
+    "name:en": "Ali Medical Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 248036851,
+  "lat": 33.6009169,
+  "lon": 73.0964464,
+  "tags": {
+    "alt_name:en": "Chak Lala",
+    "name": "چک لالہ ریلوے اسٹیشن",
+    "name:ar": "محطة شكلالة القطارات",
+    "name:en": "Chaklala",
+    "name:hi": "चकलाला",
+    "name:ur": "چک لالہ ریلوے اسٹیشن",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "CKL",
+    "wikidata": "Q18391450",
+    "wikipedia": "ur:چک لالہ ریلوے اسٹیشن",
+    "wikipedia:ur": "چک لالہ ریلوے اسٹیشن"
+  }
+},
+{
+  "type": "node",
+  "id": 248176354,
+  "lat": 33.6727621,
+  "lon": 73.0443667,
+  "tags": {
+    "name": "ایچ-9",
+    "name:ar": "إتش-9",
+    "name:de": "H-9",
+    "name:en": "H-9",
+    "name:es": "H-9",
+    "name:hi": "एच-9",
+    "name:ur": "ایچ-9",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 248573630,
+  "lat": 33.7298980,
+  "lon": 73.1274206,
+  "tags": {
+    "name": "جی-4",
+    "name:ar": "جي-4",
+    "name:en": "G-4",
+    "name:hi": "जी-4",
+    "name:ur": "جی-4",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 249752500,
+  "lat": 33.5952524,
+  "lon": 73.1025396,
+  "tags": {
+    "name": "غریب آباد",
+    "name:ar": "غريب آباد",
+    "name:en": "Gharibabad",
+    "name:fa": "غريب آباد",
+    "name:hi": "ग़रीबाबाद",
+    "name:ur": "غریب آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 249755874,
+  "lat": 33.5963780,
+  "lon": 73.0769979,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "چکلالہ سکیم 1",
+    "name:en": "Chaklala Scheme 1",
+    "name:hi": "चकलाला स्कीम 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 253018400,
+  "lat": 33.7211006,
+  "lon": 73.0828053,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "is_in": "G-6, Islamabad",
+    "name": "Poly Clinic Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 253124176,
+  "lat": 33.6884058,
+  "lon": 73.0344119,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "is_in": "G-9 Markaz, G-9, Islamabad",
+    "name": "4 Star Travel Services",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 255764767,
+  "lat": 33.5816409,
+  "lon": 73.0492626,
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "is_in": "Rawalpindi, Punjab, Pakistan",
+    "name": "CMH"
+  }
+},
+{
+  "type": "node",
+  "id": 255914091,
+  "lat": 33.6688574,
+  "lon": 73.0729600,
+  "tags": {
+    "name": "آئی 8 مرکزگراؤنڈ",
+    "name:ar": "آي-8",
+    "name:de": "I-8",
+    "name:en": "I-8 Markaz Ground",
+    "name:es": "I-8",
+    "name:hi": "आई-8 मरकज़ ग्राउंड",
+    "name:ur": "آئ-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 255954369,
+  "lat": 33.5952769,
+  "lon": 73.0575140,
+  "tags": {
+    "amenity": "hospital",
+    "created_by": "Potlatch 0.8a",
+    "is_in": "Rawalpindi Cantt.",
+    "name": "Healthways"
+  }
+},
+{
+  "type": "node",
+  "id": 259671447,
+  "lat": 33.7218933,
+  "lon": 73.0349231,
+  "tags": {
+    "name": "ای-8",
+    "name:ar": "إي-8",
+    "name:en": "E-8",
+    "name:hi": "ई-8",
+    "name:ur": "ای-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 260280998,
+  "lat": 33.6514525,
+  "lon": 72.9620722,
+  "tags": {
+    "name": "جی-13",
+    "name:ar": "جي-13",
+    "name:de": "G-13",
+    "name:en": "G-13",
+    "name:es": "G-13",
+    "name:hi": "जी-13",
+    "name:ur": "جی-13",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 274766983,
+  "lat": 33.6621606,
+  "lon": 73.0834394,
+  "tags": {
+    "name": "فیض آباد",
+    "name:ar": "فيض آباد",
+    "name:en": "Faizabad",
+    "name:hi": "फ़ैज़ाबाद",
+    "name:ur": "فیض آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 274769318,
+  "lat": 33.6517124,
+  "lon": 73.0814514,
+  "tags": {
+    "is_in": "Rawalpindi, Rawalpindi District, Punjab, Pakistan",
+    "name": "شمس آباد",
+    "name:en": "Shamsabad",
+    "name:hi": "शम्साबाद",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 274773175,
+  "lat": 33.6130114,
+  "lon": 73.0727604,
+  "tags": {
+    "is_in": "Rawalpindi, Rawalpindi District, Punjab, Pakistan",
+    "name": "ڈھوک کھبہ",
+    "name:en": "Dhok Khabba",
+    "name:hi": "ढ़ोक खब्बा",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 278034430,
+  "lat": 33.6307049,
+  "lon": 73.0424887,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Pir Wadahi"
+  }
+},
+{
+  "type": "node",
+  "id": 297647258,
+  "lat": 33.6842062,
+  "lon": 73.0555742,
+  "tags": {
+    "amenity": "university",
+    "name": "علامہ اقبال اوپن یونیورسٹی",
+    "name:ar": "جامعة العلامة إقبال المفتوحة",
+    "name:en": "Allama Iqbal Open University",
+    "name:hi": "अल्लामा इक़बाल मुक्त विश्वविद्यालय",
+    "name:ur": "علامہ اقبال اوپن یونیورسٹی",
+    "wikidata": "Q3694529",
+    "wikipedia": "ur:علامہ اقبال اوپن یونیورسٹی"
+  }
+},
+{
+  "type": "node",
+  "id": 297648462,
+  "lat": 33.7054375,
+  "lon": 73.0794388,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Service Road East G-7",
+    "amenity": "hospital",
+    "name": "Islamabad International َDental Hospital and College",
+    "name:ur": "اسلام آباد انٹرنیشنل ڈینٹل ہسپتال اور کالج"
+  }
+},
+{
+  "type": "node",
+  "id": 312719028,
+  "lat": 33.7156183,
+  "lon": 73.0170436,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Rashid Minhas Boulevard",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "PAF Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 458337738,
+  "lat": 33.5989124,
+  "lon": 73.1300409,
+  "tags": {
+    "name": "Gulzar-e-Quaid",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1341951495,
+  "lat": 33.6874892,
+  "lon": 73.0409191,
+  "tags": {
+    "name": "جی-9/4",
+    "name:ar": "جي-9/4",
+    "name:en": "G-9/4",
+    "name:ur": "جی-9/4",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1341951544,
+  "lat": 33.6825349,
+  "lon": 73.0304365,
+  "tags": {
+    "name": "جی-9/1",
+    "name:ar": "جي-9/1",
+    "name:en": "G-9/1",
+    "name:ur": "جی-9/1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1341951847,
+  "lat": 33.6899218,
+  "lon": 73.0273944,
+  "tags": {
+    "name": "جی-9/2",
+    "name:ar": "جي-9/2",
+    "name:en": "G-9/2",
+    "name:ur": "جی-9/2",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1341952622,
+  "lat": 33.6931761,
+  "lon": 73.0365090,
+  "tags": {
+    "name": "جی-9/3",
+    "name:ar": "جي-9/3",
+    "name:en": "G-9/3",
+    "name:ur": "جی-9/3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1344109499,
+  "lat": 33.7013939,
+  "lon": 73.0530643,
+  "tags": {
+    "name": "جی-8/3",
+    "name:ar": "جي-8/3",
+    "name:de": "G-8/3",
+    "name:en": "G-8/3",
+    "name:es": "G-8/3",
+    "name:ks": "جی-8/3",
+    "name:ur": "جی-8/3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1361287449,
+  "lat": 33.6283922,
+  "lon": 73.1019716,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Jahaz Ground Stop"
+  }
+},
+{
+  "type": "node",
+  "id": 1362714223,
+  "lat": 33.5732000,
+  "lon": 73.1063687,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Safari Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 1389216425,
+  "lat": 33.6233032,
+  "lon": 73.1001477,
+  "tags": {
+    "name": "AFOHS Falcon Complex",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1395775047,
+  "lat": 33.6375246,
+  "lon": 73.0707775,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "amenity": "marketplace",
+    "name": "کمرشل مارکیٹ",
+    "name:en": "Commercial Market",
+    "name:ur": "کمرشل مارکیٹ"
+  }
+},
+{
+  "type": "node",
+  "id": 1414238127,
+  "lat": 33.5941508,
+  "lon": 73.0549473,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Mobile Phone Plaza"
+  }
+},
+{
+  "type": "node",
+  "id": 1414238170,
+  "lat": 33.5947759,
+  "lon": 73.0535107,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Shoe Market"
+  }
+},
+{
+  "type": "node",
+  "id": 1414264849,
+  "lat": 33.5964118,
+  "lon": 73.0526298,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Pasban"
+  }
+},
+{
+  "type": "node",
+  "id": 1414264862,
+  "lat": 33.5958309,
+  "lon": 73.0521470,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Shoe Stores"
+  }
+},
+{
+  "type": "node",
+  "id": 1414264864,
+  "lat": 33.5947143,
+  "lon": 73.0530375,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Computer Market"
+  }
+},
+{
+  "type": "node",
+  "id": 1414264897,
+  "lat": 33.5954466,
+  "lon": 73.0540246,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "کمپیوٹر مارکیٹ",
+    "name:ar": "ماركت الكمبيوتر",
+    "name:en": "Computer Market",
+    "name:ur": "کمپیوٹر مارکیٹ"
+  }
+},
+{
+  "type": "node",
+  "id": 1414264911,
+  "lat": 33.5968412,
+  "lon": 73.0525762,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Service Shoes"
+  }
+},
+{
+  "type": "node",
+  "id": 1548376188,
+  "lat": 33.5774252,
+  "lon": 73.1387351,
+  "tags": {
+    "name": "کورنگ ٹاؤن",
+    "name:en": "Korang Town",
+    "name:hi": "कोरंग टाउन",
+    "name:ur": "کورنگ ٹاؤن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1668259782,
+  "lat": 33.6414058,
+  "lon": 73.1793259,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Alipur Bank Stop"
+  }
+},
+{
+  "type": "node",
+  "id": 1668259937,
+  "lat": 33.6451764,
+  "lon": 73.1768217,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Nai Abbadi Stop"
+  }
+},
+{
+  "type": "node",
+  "id": 1668281005,
+  "lat": 33.6337432,
+  "lon": 73.1327477,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Burma Stop"
+  }
+},
+{
+  "type": "node",
+  "id": 1668281008,
+  "lat": 33.6328410,
+  "lon": 73.1268254,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Sanam Chowk"
+  }
+},
+{
+  "type": "node",
+  "id": 1668718996,
+  "lat": 33.6454153,
+  "lon": 73.1753981,
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Shakeela Shabir Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 1668719004,
+  "lat": 33.6453694,
+  "lon": 73.1744526,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "Madina Town",
+    "addr:postcode": "46000",
+    "addr:street": "Lehtrar Road Alipur",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Begam Jan Hospital",
+    "phone": "+923235380006"
+  }
+},
+{
+  "type": "node",
+  "id": 1674214383,
+  "lat": 33.6295111,
+  "lon": 73.1091577,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Trolly Adda"
+  }
+},
+{
+  "type": "node",
+  "id": 1674221955,
+  "lat": 33.6271482,
+  "lon": 73.0933943,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Chungi No.8"
+  }
+},
+{
+  "type": "node",
+  "id": 1674222103,
+  "lat": 33.6298416,
+  "lon": 73.0895239,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Haji Chowk"
+  }
+},
+{
+  "type": "node",
+  "id": 1707162830,
+  "lat": 33.7032540,
+  "lon": 73.0714038,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Daewoo Islamabad Terminal"
+  }
+},
+{
+  "type": "node",
+  "id": 1707177004,
+  "lat": 33.7070214,
+  "lon": 73.0780754,
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "International Islamic Medical Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 1714798901,
+  "lat": 33.7112440,
+  "lon": 73.0877349,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Sunday Bazaar"
+  }
+},
+{
+  "type": "node",
+  "id": 1792909675,
+  "lat": 33.6516015,
+  "lon": 73.0736881,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Panorama Shopping Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 1922654180,
+  "lat": 33.6529897,
+  "lon": 73.0903559,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Awan Colony- Dhok Kala Khan",
+    "source": "Physical suvey -- SaafPindi"
+  }
+},
+{
+  "type": "node",
+  "id": 1943977048,
+  "lat": 33.6512037,
+  "lon": 73.0788338,
+  "tags": {
+    "amenity": "university",
+    "name": "University Institute of Information Technology",
+    "source": "Physical suvey -- SaafPindi"
+  }
+},
+{
+  "type": "node",
+  "id": 2147103755,
+  "lat": 33.6925416,
+  "lon": 73.0299215,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Gali 3",
+    "amenity": "marketplace",
+    "name": "Jahangir Market",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 2147104935,
+  "lat": 33.6924791,
+  "lon": 73.0301790,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Local path",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Bilquis Memorial Hospital",
+    "source": "Survey"
+  }
+},
+{
+  "type": "node",
+  "id": 2160198093,
+  "lat": 33.6288427,
+  "lon": 73.0134299,
+  "tags": {
+    "long_name": "نور ریلوے اسٹیشن",
+    "long_name:ur": "نور ریلوے اسٹیشن",
+    "name": "نور ریلوے اسٹیشن",
+    "name:ar": "نور ریلوے اسٹیشن",
+    "name:de": "Nur Railway Station",
+    "name:en": "Nur",
+    "name:es": "Nur Railway Station",
+    "name:hi": "नूर",
+    "name:ks": "نور ریلوے اسٹیشن",
+    "name:ur": "نور ریلوے اسٹیشن",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "NUR",
+    "wikidata": "Q18516192",
+    "wikipedia": "ur:نور ریلوے اسٹیشن"
+  }
+},
+{
+  "type": "node",
+  "id": 2247170346,
+  "lat": 33.7322095,
+  "lon": 73.0887796,
+  "tags": {
+    "name": "ایف-5",
+    "name:ar": "إف-5",
+    "name:en": "F-5",
+    "name:hi": "एफ-5",
+    "name:ur": "ایف-5",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2247171393,
+  "lat": 33.7208069,
+  "lon": 73.0982644,
+  "tags": {
+    "name": "جی-5",
+    "name:ar": "جي-5",
+    "name:en": "G-5",
+    "name:es": "G-5",
+    "name:hi": "जी-5",
+    "name:ur": "جی-5",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2308454370,
+  "lat": 33.6253736,
+  "lon": 73.0351055,
+  "tags": {
+    "name": "ڈھوک حسّو",
+    "name:en": "Dhoke Hassu",
+    "name:ur": "ڈھوک حسّو",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2308457813,
+  "lat": 33.6252030,
+  "lon": 73.0281240,
+  "tags": {
+    "name": "Dhoke Hasu Chowk",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2382402089,
+  "lat": 33.5635945,
+  "lon": 73.0811759,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Nawaz Memorial"
+  }
+},
+{
+  "type": "node",
+  "id": 2392428904,
+  "lat": 33.5979702,
+  "lon": 73.0246729,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Askari Market"
+  }
+},
+{
+  "type": "node",
+  "id": 2396083146,
+  "lat": 33.6229203,
+  "lon": 72.9543028,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Daewoo Express Terminal",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 2432186144,
+  "lat": 33.7422793,
+  "lon": 72.8145203,
+  "tags": {
+    "addr:city": "ٹیکسلا",
+    "name": "ٹیکسلا",
+    "name:ar": "تيكسلا",
+    "name:de": "Taxila",
+    "name:en": "Taxila",
+    "name:fa": "تکسیلا",
+    "name:hi": "तक्षशिला",
+    "name:ur": "ٹیکسلا",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "TXLC",
+    "train": "yes",
+    "wikidata": "Q18536703",
+    "wikipedia": "en:Taxila Cantonment Junction railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2433164392,
+  "lat": 33.6963031,
+  "lon": 72.8503729,
+  "tags": {
+    "name": "سنگجانی",
+    "name:en": "Sangjani",
+    "name:hi": "संगजानी",
+    "name:ur": "سنگجانی",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "SJI",
+    "wikidata": "Q18516037",
+    "wikipedia": "en:Sangjani railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2433164394,
+  "lat": 33.6326341,
+  "lon": 72.9685850,
+  "tags": {
+    "name": "‎مدنیتہ الحجاج ریلوے اسٹیشن",
+    "name:en": "Madina Tul Hujjaj",
+    "name:hi": "मदीना तुल ​​हुज्जाज",
+    "name:ur": "‎مدنیتہ الحجاج ریلوے اسٹیشن",
+    "public_transport": "station",
+    "railway": "station",
+    "wikidata": "Q18517130",
+    "wikipedia": "en:Madina-Tul-Hijjaj railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2433164395,
+  "lat": 33.5740351,
+  "lon": 73.1575285,
+  "tags": {
+    "name": "لوہی بھیر ریلوے اسٹیشن",
+    "name:en": "Lohi Bher",
+    "name:hi": "लोही भेर",
+    "name:ur": "لوہی بھیر ریلوے اسٹیشن",
+    "network": "Pakistan Railway",
+    "operator": "Pakistan Railway",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q18516360",
+    "wikipedia": "en:Lohi Bher railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 2441070147,
+  "lat": 33.6098102,
+  "lon": 73.0090668,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Chinese"
+  }
+},
+{
+  "type": "node",
+  "id": 2441089312,
+  "lat": 33.6159726,
+  "lon": 73.0026081,
+  "tags": {
+    "name": "Allah Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2441089315,
+  "lat": 33.6153863,
+  "lon": 72.9984327,
+  "tags": {
+    "name": "Meharabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2441089316,
+  "lat": 33.6062360,
+  "lon": 73.0031290,
+  "tags": {
+    "name": "چوہڑہڑپل",
+    "name:en": "Chour Harpal",
+    "name:hi": "चौड़ हड़पल",
+    "name:ur": "چوہڑہڑپل",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2441089887,
+  "lat": 33.5990203,
+  "lon": 73.0270762,
+  "tags": {
+    "name": "عسکری 11",
+    "name:ar": "عسكري 11",
+    "name:en": "Askari 11",
+    "name:hi": "अस्करी 11",
+    "name:ur": "عسکری 11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442348568,
+  "lat": 33.6084412,
+  "lon": 73.0501194,
+  "tags": {
+    "name": "موہن پور",
+    "name:en": "Mohanpura",
+    "name:hi": "मोहनपुरा",
+    "name:ur": "موہن پور",
+    "place": "suburb",
+    "wikidata": "Q24952540",
+    "wikipedia": "en:Mohan Pura"
+  }
+},
+{
+  "type": "node",
+  "id": 2442348569,
+  "lat": 33.6139511,
+  "lon": 73.0439536,
+  "tags": {
+    "name": "ڈھوک رتہ",
+    "name:en": "Dhoke Ratta",
+    "name:hi": "ढ़ोक रत्ता",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442348570,
+  "lat": 33.6321934,
+  "lon": 73.0393809,
+  "tags": {
+    "name": "پیرودھائی",
+    "name:en": "Pirwadhai",
+    "name:hi": "पीरवधाई",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442348571,
+  "lat": 33.6202961,
+  "lon": 73.0427066,
+  "tags": {
+    "name": "ڈھوک منگتال",
+    "name:en": "Dhoke Mangtal",
+    "name:hi": "ढ़ोक मंगताल",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442366500,
+  "lat": 33.5816849,
+  "lon": 73.0879320,
+  "tags": {
+    "name": "عسکری 1",
+    "name:ar": "عسكري 1",
+    "name:en": "Askari 1",
+    "name:hi": "अस्करी 1",
+    "name:ur": "عسکری 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442366501,
+  "lat": 33.5873157,
+  "lon": 73.0816449,
+  "tags": {
+    "name": "عسکری 3",
+    "name:ar": "عسكري 3",
+    "name:en": "Askari 3",
+    "name:hi": "अस्करी 3",
+    "name:ur": "عسکری 3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442366502,
+  "lat": 33.5868819,
+  "lon": 73.0770936,
+  "tags": {
+    "name": "عسکری 10",
+    "name:ar": "عسكري 10",
+    "name:en": "Askari 10",
+    "name:hi": "अस्करी 10",
+    "name:ur": "عسکری 10",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442366503,
+  "lat": 33.5838668,
+  "lon": 73.0803286,
+  "tags": {
+    "name": "عسکری 4",
+    "name:ar": "عسكري 4",
+    "name:en": "Askari 4",
+    "name:hi": "अस्करी 4",
+    "name:ur": "عسکری 4",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442375347,
+  "lat": 33.5707080,
+  "lon": 73.0920455,
+  "tags": {
+    "name": "گلستان کالونی",
+    "name:en": "Gulistan Colony",
+    "name:hi": "गुलिस्तान कॉलोनी",
+    "name:ur": "گلستان کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442381901,
+  "lat": 33.5511361,
+  "lon": 73.1142504,
+  "tags": {
+    "name": "بحریہ ٹاؤن فیز 3",
+    "name:en": "Bahria Town Phase 3",
+    "name:hi": "बहरिया टाउन फेज़-3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2445280289,
+  "lat": 33.6066048,
+  "lon": 73.0166268,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Iqbal Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 2446525132,
+  "lat": 33.7352271,
+  "lon": 72.8262200,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "HIT Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 2452453305,
+  "lat": 33.6059169,
+  "lon": 73.0188593,
+  "tags": {
+    "amenity": "hospital",
+    "name": "nisar hospital",
+    "name:en": "nisar hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 2461171369,
+  "lat": 33.6065199,
+  "lon": 73.0168038,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Nghat Altrsound"
+  }
+},
+{
+  "type": "node",
+  "id": 2606410068,
+  "lat": 33.6365733,
+  "lon": 73.0775160,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:housenumber": "49A",
+    "addr:postcode": "44000",
+    "addr:street": "Iran Road",
+    "amenity": "hospital",
+    "email": "admin@brainsurgeryhospital.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;neurosurgery;gynaecology;orthopaedics",
+    "name": "Brain Surgery Hospital",
+    "website": "https://brainsurgeryhospital.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 2620154373,
+  "lat": 33.5818650,
+  "lon": 73.1111450,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "Palm City",
+    "name:ur": "پام سٹی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2622182420,
+  "lat": 33.5976580,
+  "lon": 73.0697816,
+  "tags": {
+    "addr:city": "Rawalpindi, Pakistan",
+    "name": "Dhoke Chiragh Din",
+    "name:ur": "ڈھوک چراغد ین",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2632543708,
+  "lat": 33.5969259,
+  "lon": 73.0655301,
+  "tags": {
+    "name": "Marir Hassan",
+    "name:hi": "मारिर हसन",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2642083734,
+  "lat": 33.5941022,
+  "lon": 73.1307386,
+  "tags": {
+    "name": "Airport Housing Society",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087225,
+  "lat": 33.5943576,
+  "lon": 73.1253783,
+  "tags": {
+    "name": "Nawaz Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087226,
+  "lat": 33.6015698,
+  "lon": 73.1213851,
+  "tags": {
+    "name": "Khyabaan-e-Faisel",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087227,
+  "lat": 33.6033554,
+  "lon": 73.1181020,
+  "tags": {
+    "name": "Fazal Town Phase 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087229,
+  "lat": 33.6056405,
+  "lon": 73.1095298,
+  "tags": {
+    "name": "Fazal Town Phase 2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087230,
+  "lat": 33.6088792,
+  "lon": 73.1067080,
+  "tags": {
+    "name": "Dhoke Raja Mohammad Khan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2656259979,
+  "lat": 33.6490366,
+  "lon": 73.0174122,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "H-11/4",
+    "addr:street": "Plot 94",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "NESCOM Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 2657498337,
+  "lat": 33.6884698,
+  "lon": 73.1415256,
+  "tags": {
+    "addr:city": "Chak Shehzad",
+    "amenity": "university",
+    "internet_access": "yes",
+    "internet_access:ssid": "HSA",
+    "name": "Health Services Academy"
+  }
+},
+{
+  "type": "node",
+  "id": 2668896365,
+  "lat": 33.5998733,
+  "lon": 73.1283915,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Unanimous Hospital and Laboratory"
+  }
+},
+{
+  "type": "node",
+  "id": 2685020450,
+  "lat": 33.6410642,
+  "lon": 72.8880100,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Baba Yasin orthopedic",
+    "name:ur": "بابا یاسین"
+  }
+},
+{
+  "type": "node",
+  "id": 2688395893,
+  "lat": 33.7018078,
+  "lon": 72.9486249,
+  "tags": {
+    "name": "ڈی-12",
+    "name:ar": "دي-12",
+    "name:de": "D-12",
+    "name:en": "D-12",
+    "name:es": "D-12",
+    "name:ks": "ڈی-12",
+    "name:ur": "ڈی-12",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2688558594,
+  "lat": 33.6903984,
+  "lon": 72.8286389,
+  "tags": {
+    "name": "B 17",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2688680238,
+  "lat": 33.5904574,
+  "lon": 73.0741677,
+  "tags": {
+    "name": "جھنڈا",
+    "name:en": "Jhanda",
+    "name:hi": "झंडा",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2688680244,
+  "lat": 33.5875259,
+  "lon": 73.0716787,
+  "tags": {
+    "name": "پولیس لائنز",
+    "name:en": "Police Lines",
+    "name:ur": "پولیس لائنز",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2689598769,
+  "lat": 33.6326284,
+  "lon": 72.9230238,
+  "tags": {
+    "name": "جی-15",
+    "name:ar": "جي-15",
+    "name:de": "G-15",
+    "name:en": "G-15",
+    "name:es": "G-15",
+    "name:hi": "जी-15",
+    "name:ur": "جی-15",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2689598773,
+  "lat": 33.6263457,
+  "lon": 72.9146691,
+  "tags": {
+    "name": "جی-16",
+    "name:ar": "جي-16",
+    "name:de": "G-16",
+    "name:en": "G-16",
+    "name:es": "G-16",
+    "name:ur": "جی-16",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2691309635,
+  "lat": 33.6523786,
+  "lon": 72.8830284,
+  "tags": {
+    "name": "E 16",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2691309636,
+  "lat": 33.6571475,
+  "lon": 72.8546185,
+  "tags": {
+    "name": "D 17",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2691309637,
+  "lat": 33.6503602,
+  "lon": 72.8456063,
+  "tags": {
+    "name": "D 18",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2691309639,
+  "lat": 33.6394636,
+  "lon": 72.8539318,
+  "tags": {
+    "name": "E 18",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2691310243,
+  "lat": 33.6312813,
+  "lon": 72.8802819,
+  "tags": {
+    "name": "ایف-17",
+    "name:ar": "إف-17",
+    "name:de": "F-17",
+    "name:en": "F-17",
+    "name:es": "F-17",
+    "name:ur": "ایف-17",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2691454100,
+  "lat": 33.5695810,
+  "lon": 73.1959189,
+  "tags": {
+    "name": "Naval Anchorage",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2922185262,
+  "lat": 33.6914356,
+  "lon": 73.0307196,
+  "tags": {
+    "name": "جی-9",
+    "name:ar": "جي-9",
+    "name:de": "G-9",
+    "name:en": "G-9",
+    "name:es": "G-9",
+    "name:hi": "जी-9",
+    "name:ur": "جی-9",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2944484963,
+  "lat": 33.6123094,
+  "lon": 73.0563396,
+  "tags": {
+    "name": "Raja Bazaar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2944484964,
+  "lat": 33.5984110,
+  "lon": 73.0558376,
+  "tags": {
+    "name": "کامران چوک",
+    "name:en": "Kamran Chowk",
+    "name:hi": "कामरान चौक",
+    "name:ur": "کامران چوک",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2944485967,
+  "lat": 33.5878597,
+  "lon": 73.0872416,
+  "tags": {
+    "name": "چکلالہ سکیم 3",
+    "name:en": "Chaklala Scheme 3",
+    "name:hi": "चकलाला स्कीम 3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2944506437,
+  "lat": 33.5807570,
+  "lon": 73.1011803,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "یوسف کالونی",
+    "name:en": "Yousaf Colony",
+    "name:hi": "यूसुफ़ कॉलोनी",
+    "name:ur": "یوسف کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3240487329,
+  "lat": 33.5671580,
+  "lon": 73.1325328,
+  "tags": {
+    "name": "پولیس فاؤنڈیشن",
+    "name:en": "Police Foundation",
+    "name:hi": "पुलिस फाउंडेशन",
+    "name:ur": "پولیس فاؤنڈیشن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3240509974,
+  "lat": 33.5625350,
+  "lon": 73.1534991,
+  "tags": {
+    "name": "Soan Garden",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3517200569,
+  "lat": 33.6469090,
+  "lon": 73.1026530,
+  "tags": {
+    "name": "Satti plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 3517203500,
+  "lat": 33.6958290,
+  "lon": 73.0178580,
+  "tags": {
+    "name": "Mega Zone",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 3776245141,
+  "lat": 33.6414371,
+  "lon": 73.0390318,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "I-10/1",
+    "addr:street": "Street 15",
+    "amenity": "marketplace",
+    "name": "Al-Sheikh Market"
+  }
+},
+{
+  "type": "node",
+  "id": 3776248045,
+  "lat": 33.6432729,
+  "lon": 73.0412326,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Shaheen Market"
+  }
+},
+{
+  "type": "node",
+  "id": 4082300074,
+  "lat": 33.6001519,
+  "lon": 73.0375314,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Anwar Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4082300079,
+  "lat": 33.6000488,
+  "lon": 73.0379027,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Al Sadiq-Saad Shaheed Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4146428757,
+  "lat": 33.6506950,
+  "lon": 73.0894975,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:postcode": "44000",
+    "addr:street": "Latif Plaza near Taxi stand, Dhok Kala Khan",
+    "amenity": "hospital",
+    "emergency": "no",
+    "name": "Sohail Medical Clinic & Diagnostic Lab",
+    "operator": "Sohail Bacha"
+  }
+},
+{
+  "type": "node",
+  "id": 4252478793,
+  "lat": 33.6101818,
+  "lon": 73.0855021,
+  "tags": {
+    "addr:postcode": "46000",
+    "addr:street": "PAF Base Nur Khan ",
+    "amenity": "hospital",
+    "name": "Patient Care Centre",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 4254344581,
+  "lat": 33.6352256,
+  "lon": 73.0739544,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:postcode": "46000",
+    "addr:street": "Murree Road",
+    "name": "Mid City Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4273565394,
+  "lat": 33.6616413,
+  "lon": 73.0845877,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Faiz Abad Adda "
+  }
+},
+{
+  "type": "node",
+  "id": 4339648090,
+  "lat": 33.6437947,
+  "lon": 73.0680505,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:postcode": "46300",
+    "addr:street": "6th Road",
+    "amenity": "university",
+    "government": "education",
+    "name": "Rawalpindi Women University",
+    "opening_hours": "Mo-Su 08:00-17:00",
+    "phone": "0092519290901",
+    "website": "https://rwu.edu.pk"
+  }
+},
+{
+  "type": "node",
+  "id": 4347885394,
+  "lat": 33.6918399,
+  "lon": 73.0569027,
+  "tags": {
+    "addr:housenumber": "G-8",
+    "addr:street": "Street 22",
+    "amenity": "bus_station",
+    "name": "Daewoo express"
+  }
+},
+{
+  "type": "node",
+  "id": 4360459789,
+  "lat": 33.6615708,
+  "lon": 73.0812391,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Faisal movers"
+  }
+},
+{
+  "type": "node",
+  "id": 4396286993,
+  "lat": 33.6150905,
+  "lon": 72.9916661,
+  "tags": {
+    "amenity": "bus_station",
+    "internet_access": "wlan",
+    "name": "faisal movers",
+    "name:en": "faisal movers",
+    "phone": "111224488",
+    "website": "https://www.faisalmover.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4409220994,
+  "lat": 33.6163702,
+  "lon": 72.9912001,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "ghosia travels",
+    "name:en": "ghosia travels",
+    "phone": "0515476739"
+  }
+},
+{
+  "type": "node",
+  "id": 4411449996,
+  "lat": 33.6019273,
+  "lon": 73.1564021,
+  "tags": {
+    "name": "Gulberg Green",
+    "name:ur": "گلبرگ گرین",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 4533827300,
+  "lat": 33.5665090,
+  "lon": 73.1375352,
+  "tags": {
+    "addr:street": "1278 A. St 15. O 9 Sector. Police Foundation. Near Tehzeeb Bakers. Islamabad",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dua Family Hospital",
+    "name:en": "Dua Family Hospital",
+    "name:ur": "دعا فیملی ہسپتال",
+    "opening_hours": "Mo-Fr 17:00-21:00",
+    "phone": "03005818148"
+  }
+},
+{
+  "type": "node",
+  "id": 4581586890,
+  "lat": 33.6575297,
+  "lon": 73.0580065,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Ali hospital",
+    "name:en": "Ali hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4590878152,
+  "lat": 33.5980529,
+  "lon": 73.0237556,
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Farid Family Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4603298713,
+  "lat": 33.6152889,
+  "lon": 72.9951570,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "kohistan luxury bus service",
+    "phone": "0515463576"
+  }
+},
+{
+  "type": "node",
+  "id": 4603298715,
+  "lat": 33.6146108,
+  "lon": 72.9955142,
+  "tags": {
+    "amenity": "hospital",
+    "name": "family hospital",
+    "name:en": "family hospital",
+    "phone": "03044684629"
+  }
+},
+{
+  "type": "node",
+  "id": 4603321398,
+  "lat": 33.6151705,
+  "lon": 72.9947959,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "new khan road runner",
+    "name:en": "new khan road runner"
+  }
+},
+{
+  "type": "node",
+  "id": 4662904036,
+  "lat": 33.6981983,
+  "lon": 72.9845288,
+  "tags": {
+    "name": "E-11/4",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4662904037,
+  "lat": 33.7025879,
+  "lon": 72.9776753,
+  "tags": {
+    "name": "E-11/3",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4662904038,
+  "lat": 33.7009580,
+  "lon": 72.9728034,
+  "tags": {
+    "name": "E-11/2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4662904039,
+  "lat": 33.6952316,
+  "lon": 72.9709790,
+  "tags": {
+    "name": "E-11/1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4666195507,
+  "lat": 33.6415427,
+  "lon": 73.0579331,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Emergency Holy Family Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4672190664,
+  "lat": 33.6993847,
+  "lon": 72.9861595,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "One Dollar Store"
+  }
+},
+{
+  "type": "node",
+  "id": 4692624592,
+  "lat": 33.6021195,
+  "lon": 73.0317435,
+  "tags": {
+    "addr:housenumber": "291-B(1)",
+    "addr:postcode": "46000",
+    "amenity": "hospital",
+    "email": "abrarsurgery1@yahoo.com",
+    "name": "Abrar Surgery",
+    "name:en": "Abrar Surgery",
+    "phone": "051-5565813"
+  }
+},
+{
+  "type": "node",
+  "id": 4710765694,
+  "lat": 33.5519447,
+  "lon": 73.0926590,
+  "tags": {
+    "name": "Sector B1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4715980289,
+  "lat": 33.6522249,
+  "lon": 73.0158687,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "H-11/1",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "PAEC General Hospital",
+    "opening_hours": "24/7",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4720409791,
+  "lat": 33.6152537,
+  "lon": 73.0265796,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "سینٹ جوزف ہاسپیس",
+    "name:de": "Hospiz Sankt Joseph",
+    "name:en": "St Joseph Hospice",
+    "name:es": "Hospicio San José",
+    "name:ur": "سینٹ جوزف ہاسپیس"
+  }
+},
+{
+  "type": "node",
+  "id": 4821025821,
+  "lat": 33.6021058,
+  "lon": 72.9797832,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Bhaata Chowkh",
+    "name:en": "Bhaata Chowkh"
+  }
+},
+{
+  "type": "node",
+  "id": 4839911323,
+  "lat": 33.7479261,
+  "lon": 73.1355200,
+  "tags": {
+    "amenity": "university",
+    "name": "Environmental Biology Lab",
+    "name:en": "Environmental Biology Lab"
+  }
+},
+{
+  "type": "node",
+  "id": 4880197909,
+  "lat": 33.6677207,
+  "lon": 72.9981512,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Shabir Sharif Road",
+    "amenity": "hospital",
+    "name": "Maryam Hospital and Diagnostic Center"
+  }
+},
+{
+  "type": "node",
+  "id": 4887841059,
+  "lat": 33.6746679,
+  "lon": 73.0237449,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 40",
+    "amenity": "university",
+    "name": "Muslim Youth University Islamabad"
+  }
+},
+{
+  "type": "node",
+  "id": 4889677808,
+  "lat": 33.6863031,
+  "lon": 73.0208068,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Service Road East G-10",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Al Ain International Specialist Eye Hospital",
+    "name:ur": "العین انٹرنیشنل سپیشلسٹ آئی ہسپتال",
+    "phone": "03005319353"
+  }
+},
+{
+  "type": "node",
+  "id": 4889677811,
+  "lat": 33.6776437,
+  "lon": 73.0318287,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Service Road South G9",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "K R L General Hospital",
+    "opening_hours": "Mo-Sa 11:00-14:00",
+    "phone": "0519106270"
+  }
+},
+{
+  "type": "node",
+  "id": 4889767117,
+  "lat": 33.6882919,
+  "lon": 73.0343608,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Daewoo Islamabad Terminal",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4898951688,
+  "lat": 33.6900005,
+  "lon": 73.0307237,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Rohtas Road",
+    "name": "Madina Cash & Carry Mall(MCC)",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4899052823,
+  "lat": 33.6960409,
+  "lon": 73.0412787,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 9",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "National Institute for Handicapped",
+    "name:ur": "نیشنل انسٹی ٹیوٹ فار ہینڈی کیپڈ"
+  }
+},
+{
+  "type": "node",
+  "id": 4899052824,
+  "lat": 33.6963265,
+  "lon": 73.0419063,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 9",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "National Institute of Rehabilitation Medicine",
+    "name:ur": "نیشنل انسٹی ٹیوٹ آف ری ہیبلیٹیشن میڈیسن"
+  }
+},
+{
+  "type": "node",
+  "id": 4899250481,
+  "lat": 33.6618568,
+  "lon": 73.0833446,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Skyways Daewoo Bus Service"
+  }
+},
+{
+  "type": "node",
+  "id": 4899252258,
+  "lat": 33.6418166,
+  "lon": 73.0782873,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "6th Road",
+    "amenity": "hospital",
+    "name": "Urgent Medical Diagnostics Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4899417042,
+  "lat": 33.6353124,
+  "lon": 73.0765410,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Iran Road",
+    "amenity": "hospital",
+    "name": "Gulf Medical Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4899417047,
+  "lat": 33.6338782,
+  "lon": 73.0769578,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Sadiqabad Road",
+    "amenity": "hospital",
+    "name": "Ahmad Medical Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 4901403896,
+  "lat": 33.6249552,
+  "lon": 73.0686655,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Murree Road",
+    "amenity": "marketplace",
+    "name": "Gul Noor Market"
+  }
+},
+{
+  "type": "node",
+  "id": 4942271323,
+  "lat": 33.6354707,
+  "lon": 73.0661308,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Eidhi",
+    "name:en": "Eidhi"
+  }
+},
+{
+  "type": "node",
+  "id": 4943934765,
+  "lat": 33.7350867,
+  "lon": 73.0937061,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Secretariat Road",
+    "amenity": "hospital",
+    "name": "Federal Government Dispensary(FGD)- P Block"
+  }
+},
+{
+  "type": "node",
+  "id": 4954380777,
+  "lat": 33.7270737,
+  "lon": 73.0877691,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Jinnah Avenue",
+    "name": "Ali Plaza Shopping Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4954380782,
+  "lat": 33.7263874,
+  "lon": 73.0882827,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Jinnah Avenue",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Islamabad Private Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4954380798,
+  "lat": 33.7238296,
+  "lon": 73.0834103,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Jinnah Avenue",
+    "amenity": "university",
+    "atm": "no",
+    "name": "The University Of Lahore - Islamabad Old Campus"
+  }
+},
+{
+  "type": "node",
+  "id": 4954642416,
+  "lat": 33.7229262,
+  "lon": 73.0816995,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Jinnah Avenue",
+    "amenity": "marketplace",
+    "name": "Ghausia Plaza"
+  }
+},
+{
+  "type": "node",
+  "id": 4954690483,
+  "lat": 33.7200044,
+  "lon": 73.0761819,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Jinnah Avenue",
+    "amenity": "marketplace",
+    "name": "Ayesha Plaza"
+  }
+},
+{
+  "type": "node",
+  "id": 4954775546,
+  "lat": 33.7190921,
+  "lon": 73.0748384,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Jinnah Avenue",
+    "amenity": "marketplace",
+    "name": "Waheed Plaza"
+  }
+},
+{
+  "type": "node",
+  "id": 4954775564,
+  "lat": 33.7180912,
+  "lon": 73.0727516,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Service Road West F-6",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Kulsum International Hospital",
+    "name:ur": "کلثوم انٹرنیشنل ہسپتال"
+  }
+},
+{
+  "type": "node",
+  "id": 4954797285,
+  "lat": 33.7152561,
+  "lon": 73.0816674,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 30",
+    "amenity": "marketplace",
+    "name": "Irum Market"
+  }
+},
+{
+  "type": "node",
+  "id": 4956663333,
+  "lat": 33.7204196,
+  "lon": 73.0930397,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Ataturk Avenue (Embassy Road);Ataturk Avenue",
+    "amenity": "university",
+    "name": "Pakistan Institute of Fashion Design, Islamabad"
+  }
+},
+{
+  "type": "node",
+  "id": 4956663336,
+  "lat": 33.7173091,
+  "lon": 73.0905828,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 73",
+    "amenity": "university",
+    "name": "Prime University"
+  }
+},
+{
+  "type": "node",
+  "id": 4956687771,
+  "lat": 33.7078988,
+  "lon": 73.0895220,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Khayaban-e-Suhrwardy",
+    "name": "Kamran Shopping Center",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4956758374,
+  "lat": 33.7069029,
+  "lon": 73.0864791,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 44",
+    "name": "Irshad Arcade",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4958092878,
+  "lat": 33.6918001,
+  "lon": 72.9912137,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 45",
+    "name": "Mall of Islamabad",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4958569728,
+  "lat": 33.6768020,
+  "lon": 73.0153103,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Sawan Road",
+    "amenity": "hospital",
+    "name": "Life Care international Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4958569733,
+  "lat": 33.6773803,
+  "lon": 73.0157736,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Sawan Road",
+    "name": "Barsa Cash & Carry",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4961414259,
+  "lat": 33.6947995,
+  "lon": 72.9996184,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 11A",
+    "amenity": "marketplace",
+    "name": "Idrees Market"
+  }
+},
+{
+  "type": "node",
+  "id": 4961843228,
+  "lat": 33.6862496,
+  "lon": 73.0056544,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 30",
+    "amenity": "hospital",
+    "name": "IHS - Hospital for Children"
+  }
+},
+{
+  "type": "node",
+  "id": 4963837782,
+  "lat": 33.7128949,
+  "lon": 73.0345902,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 21",
+    "amenity": "university",
+    "name": "University College of Islamabad"
+  }
+},
+{
+  "type": "node",
+  "id": 4963936784,
+  "lat": 33.7129575,
+  "lon": 73.0375979,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Park Road",
+    "amenity": "hospital",
+    "name": "OGDCL Medical Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4963936807,
+  "lat": 33.7109944,
+  "lon": 73.0383734,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Johar Road",
+    "amenity": "university",
+    "name": "Comwave Institute",
+    "phone": "+92 05122872567",
+    "website": "https://www.comwave.edu.pk/"
+  }
+},
+{
+  "type": "node",
+  "id": 4963977785,
+  "lat": 33.7090707,
+  "lon": 73.0503778,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 63",
+    "amenity": "hospital",
+    "name": "Chohan Eye Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4964054203,
+  "lat": 33.7239258,
+  "lon": 73.0401171,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 27",
+    "amenity": "marketplace",
+    "name": "CDA Market"
+  }
+},
+{
+  "type": "node",
+  "id": 4964168702,
+  "lat": 33.7198918,
+  "lon": 73.0343455,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Lalak Jan Road",
+    "amenity": "hospital",
+    "name": "PNS Hafeez - Naval Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4964226920,
+  "lat": 33.7144555,
+  "lon": 73.0635591,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Jinnah Avenue",
+    "amenity": "hospital",
+    "name": "MEDICSi"
+  }
+},
+{
+  "type": "node",
+  "id": 4965273745,
+  "lat": 33.7157461,
+  "lon": 73.0619886,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Marvi Road",
+    "amenity": "university",
+    "name": "Jamia Ahlilbait"
+  }
+},
+{
+  "type": "node",
+  "id": 4965289178,
+  "lat": 33.7167980,
+  "lon": 73.0103706,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Golf Road",
+    "name": "Falcon Shopping Center",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4966256881,
+  "lat": 33.7100275,
+  "lon": 73.0582647,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "AKM Fazul Haq Road",
+    "amenity": "hospital",
+    "name": "Beewell Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4967695198,
+  "lat": 33.6875678,
+  "lon": 73.0508549,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Aiwan-e-Sanat-o-Tijarat",
+    "amenity": "university",
+    "name": "Management Development Institute"
+  }
+},
+{
+  "type": "node",
+  "id": 4975593367,
+  "lat": 33.6544119,
+  "lon": 73.0983038,
+  "tags": {
+    "name": "Muzammil Arcade",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4975607029,
+  "lat": 33.6524538,
+  "lon": 73.0985291,
+  "tags": {
+    "name": "Aamir plaza sohan islamabad",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4995217335,
+  "lat": 33.6279741,
+  "lon": 72.9438784,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Faisal Mover",
+    "name:en": "Faisal Mover"
+  }
+},
+{
+  "type": "node",
+  "id": 5042022809,
+  "lat": 33.6347470,
+  "lon": 72.9215813,
+  "tags": {
+    "name": "خیابان کشمیر",
+    "name:en": "Khayaban-e-Kashmir",
+    "name:hi": "ख़याबान-ए-कश्मीर",
+    "name:ur": "خیابان کشمیر",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5042022811,
+  "lat": 33.6370851,
+  "lon": 72.9176974,
+  "tags": {
+    "name": "Khayaban-e-Kashmir F-15/1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5091739723,
+  "lat": 33.7221706,
+  "lon": 73.0639080,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Amanat Eye hospital",
+    "name:en": "Amanat Eye hospital",
+    "name:ur": "امانت آئی ہسپتال"
+  }
+},
+{
+  "type": "node",
+  "id": 5152915622,
+  "lat": 33.6524304,
+  "lon": 72.9584212,
+  "tags": {
+    "addr:housenumber": "Sector G-7/4",
+    "addr:street": "Street 40",
+    "amenity": "hospital",
+    "name": "Riphah International Dental Hospital University",
+    "opening_hours": "Mo-Sa 08:30-19:00; Su 00:00-24:00",
+    "phone": "0512891835"
+  }
+},
+{
+  "type": "node",
+  "id": 5165252847,
+  "lat": 33.5503077,
+  "lon": 73.1256281,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Allama Iqbal Avenue",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Reliance Hospital",
+    "name:ur": "ریلائنس ہسپتال",
+    "operator": "Reliance Hospital",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "node",
+  "id": 5220891408,
+  "lat": 33.6178496,
+  "lon": 73.1344603,
+  "tags": {
+    "name": "Ghauri Town Phase 4-A",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220891409,
+  "lat": 33.6191758,
+  "lon": 73.1427698,
+  "tags": {
+    "name": "Ghauri Town Phase 4-B",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220891410,
+  "lat": 33.6205695,
+  "lon": 73.1406884,
+  "tags": {
+    "name": "Ghauri Town Phase 5-B",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220891411,
+  "lat": 33.6152803,
+  "lon": 73.1378989,
+  "tags": {
+    "name": "Ghauri Town Phase 5-A",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220894755,
+  "lat": 33.6159292,
+  "lon": 73.1288760,
+  "tags": {
+    "name": "Ghauri Town Phase 3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220894756,
+  "lat": 33.6118371,
+  "lon": 73.1312900,
+  "tags": {
+    "name": "Ghauri Town Phase 5",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220899781,
+  "lat": 33.6185248,
+  "lon": 73.1263395,
+  "tags": {
+    "name": "Ghauri Town Phase 2",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220899782,
+  "lat": 33.6230097,
+  "lon": 73.1249233,
+  "tags": {
+    "name": "Ghauri Town Phase 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5221669024,
+  "lat": 33.5820038,
+  "lon": 73.0989371,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "Jan Colony",
+    "name:ur": "جان کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5251807396,
+  "lat": 33.6245387,
+  "lon": 72.9726232,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Service Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "KKT Orthopedic Spine Center"
+  }
+},
+{
+  "type": "node",
+  "id": 5259747058,
+  "lat": 33.6191432,
+  "lon": 73.0340847,
+  "tags": {
+    "addr:city": "Lahore",
+    "addr:street": "Railway Workshop Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Railway Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5275635307,
+  "lat": 33.5680007,
+  "lon": 73.1748605,
+  "tags": {
+    "name": "جناح گارڈن",
+    "name:en": "Jinnah Garden",
+    "name:ur": "جناح گارڈن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5282295884,
+  "lat": 33.5876127,
+  "lon": 72.8536302,
+  "tags": {
+    "name": "ایچ-19",
+    "name:ar": "إتش-19",
+    "name:de": "H-19",
+    "name:en": "H-19",
+    "name:es": "H-19",
+    "name:ur": "ایچ-19",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5382681921,
+  "lat": 33.6319532,
+  "lon": 73.0387141,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Baloch Transportation"
+  }
+},
+{
+  "type": "node",
+  "id": 5390532135,
+  "lat": 33.6013182,
+  "lon": 73.0180355,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:town": "New Awan Town",
+    "amenity": "marketplace",
+    "name": "قباء مارکیٹ",
+    "name:en": "Qubba Market",
+    "name:ur": "قباء مارکیٹ",
+    "opening_hours": "Mo-Su 09:00-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5403441616,
+  "lat": 33.6891482,
+  "lon": 73.0512487,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Raftar Goods Forwarding Agency"
+  }
+},
+{
+  "type": "node",
+  "id": 5410263993,
+  "lat": 33.6951189,
+  "lon": 72.9724180,
+  "tags": {
+    "name": "ای-11",
+    "name:ar": "إي-11",
+    "name:de": "E-11",
+    "name:en": "E-11",
+    "name:es": "E-11",
+    "name:hi": "ई-11",
+    "name:ur": "ای-11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5553664079,
+  "lat": 33.5964391,
+  "lon": 73.0127033,
+  "tags": {
+    "name": "شیلی ویلی",
+    "name:en": "Shalley Valley",
+    "name:hi": "शेली वैली",
+    "name:ur": "شیلی ویلی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5553667672,
+  "lat": 33.6020173,
+  "lon": 73.0069571,
+  "tags": {
+    "name": "پی آی اے کالونی",
+    "name:en": "Pia Colony",
+    "name:ur": "پی آی اے کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5553669833,
+  "lat": 33.6094685,
+  "lon": 73.0221843,
+  "tags": {
+    "name": "ویسٹریج",
+    "name:ar": "وسترج",
+    "name:en": "Westridge",
+    "name:ur": "ویسٹریج",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5557712389,
+  "lat": 33.5949800,
+  "lon": 73.0253413,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "افشاں کالونی",
+    "name:en": "Afshan Colony",
+    "name:hi": "अफ़शान कॉलोनी",
+    "name:ur": "افشاں کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5595279927,
+  "lat": 33.6685704,
+  "lon": 72.9971978,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Islamabad Diagnostics Center",
+    "name:ur": "اسلام آباد ڈائیگناسٹک سنٹر"
+  }
+},
+{
+  "type": "node",
+  "id": 5615853719,
+  "lat": 33.6454522,
+  "lon": 73.0560615,
+  "tags": {
+    "name": "نئی کٹاریان",
+    "name:en": "New Katarian",
+    "name:hi": "नई कटारियां",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5615881092,
+  "lat": 33.6333300,
+  "lon": 73.0326858,
+  "tags": {
+    "name": "فوجی کالونی",
+    "name:en": "Fouji Colony",
+    "name:hi": "फौजी कॉलोनी",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5615885433,
+  "lat": 33.6399419,
+  "lon": 73.0487309,
+  "tags": {
+    "name": "خیابان سر سید",
+    "name:en": "Khayaban-e-Sir Syed",
+    "name:hi": "ख़याबान-ए सर सैयद",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5615887341,
+  "lat": 33.6372368,
+  "lon": 73.0570373,
+  "tags": {
+    "name": "سید پور",
+    "name:ar": "سيد بور",
+    "name:en": "Syed Pur",
+    "name:hi": "सैयदपुर",
+    "name:ks": "سید پور",
+    "name:ur": "سید پور",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5615889573,
+  "lat": 33.6455173,
+  "lon": 73.0591648,
+  "tags": {
+    "name": "Satellite Town F Block",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5615898208,
+  "lat": 33.6265999,
+  "lon": 73.0553613,
+  "tags": {
+    "name": "عید گاہ",
+    "name:en": "Eid Gah",
+    "name:ur": "عید گاہ",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5616286248,
+  "lat": 33.6545694,
+  "lon": 73.0723399,
+  "tags": {
+    "name": "ڈھوک بابو عرفان",
+    "name:en": "Dhoke Babu Irfan",
+    "name:hi": "ढोक बाबू इरफ़ान",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616289337,
+  "lat": 33.6496971,
+  "lon": 73.0689093,
+  "tags": {
+    "name": "پنڈورہ",
+    "name:en": "Pindora",
+    "name:hi": "पिंडोरा",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616289926,
+  "lat": 33.6311422,
+  "lon": 73.0636599,
+  "tags": {
+    "name": "اصغر مال",
+    "name:en": "Asghar Mall",
+    "name:hi": "असगर मॉल",
+    "name:ur": "اصغر مال",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616291269,
+  "lat": 33.6528249,
+  "lon": 73.0913380,
+  "tags": {
+    "name": "ڈھوک کالا خان",
+    "name:en": "Dhoke Kala Khan",
+    "name:hi": "ढ़ोक काला खान",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616292179,
+  "lat": 33.6426141,
+  "lon": 73.0976132,
+  "tags": {
+    "name": "قیوم آباد",
+    "name:ar": "قيوم آباد",
+    "name:bal": "قیوم آباد",
+    "name:de": "Qayyum Abad",
+    "name:en": "Qayyum Abad",
+    "name:fa": "قیوم آباد",
+    "name:hi": "कय्यूमाबाद",
+    "name:ps": "قیوم آباد",
+    "name:sd": "قيوم آباد",
+    "name:ur": "قیوم آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616292412,
+  "lat": 33.6357971,
+  "lon": 73.0934138,
+  "tags": {
+    "name": "ڈھوک علی اکبر",
+    "name:en": "Dhoke Ali Akbar",
+    "name:hi": "ढ़ोक अली अकबर",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616292960,
+  "lat": 33.6307372,
+  "lon": 73.0770401,
+  "tags": {
+    "name": "آفندی کالونی",
+    "name:en": "Afandi Colony",
+    "name:hi": "अफंदी कॉलोनी",
+    "name:ur": "آفندی کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616292969,
+  "lat": 33.6312317,
+  "lon": 73.0929353,
+  "tags": {
+    "name": "مسلم ٹاون",
+    "name:ar": "مسلم تَون",
+    "name:en": "Muslim Town",
+    "name:hi": "मुस्लिम टाउन",
+    "name:ur": "مسلم ٹاون",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616296524,
+  "lat": 33.6250946,
+  "lon": 73.0924251,
+  "tags": {
+    "name": "خرم کالونی",
+    "name:en": "Khurram Colony",
+    "name:hi": "खुर्रम कॉलोनी",
+    "place": "suburb",
+    "wikidata": "Q6403107",
+    "wikipedia": "en:Khurram Colony"
+  }
+},
+{
+  "type": "node",
+  "id": 5617897022,
+  "lat": 33.5788323,
+  "lon": 73.0467102,
+  "tags": {
+    "amenity": "hospital",
+    "name": "OT Complex CMH"
+  }
+},
+{
+  "type": "node",
+  "id": 5901494356,
+  "lat": 33.6207147,
+  "lon": 73.0686411,
+  "tags": {
+    "name": "امرپورہ",
+    "name:azb": "آمارپورا",
+    "name:en": "Amarpura",
+    "name:es": "Amarpura",
+    "name:fa": "امارپورا",
+    "name:hi": "अमरपुरा",
+    "name:ur": "امرپورہ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 6131288585,
+  "lat": 33.7200819,
+  "lon": 73.0616415,
+  "tags": {
+    "name": "French Colony Slum",
+    "place": "neighbourhood",
+    "population": "7000",
+    "population:date": "2025-11-12",
+    "source:population": "census"
+  }
+},
+{
+  "type": "node",
+  "id": 6178526685,
+  "lat": 33.7191069,
+  "lon": 73.0755159,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Abid Hospital",
+    "name:ur": "عابد ہسپتال"
+  }
+},
+{
+  "type": "node",
+  "id": 6185589485,
+  "lat": 33.7416213,
+  "lon": 72.8190732,
+  "tags": {
+    "addr:city": "ٹیکسلا",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Taxila (ٹیکسلا)",
+    "name:ar": "تيكسلا",
+    "name:de": "Taxila",
+    "name:en": "Taxila",
+    "name:fa": "تکسیلا",
+    "name:ur": "ٹیکسلا",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6186225788,
+  "lat": 33.6457560,
+  "lon": 72.9637335,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Clinics and Diagnostics Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 6199004086,
+  "lat": 33.6876766,
+  "lon": 73.0337615,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Niazi Express",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6199004686,
+  "lat": 33.6794571,
+  "lon": 73.0333924,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Ali Hospital",
+    "phone": "0514444435"
+  }
+},
+{
+  "type": "node",
+  "id": 6208206588,
+  "lat": 33.6764623,
+  "lon": 73.0156937,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Latif Health Centre",
+    "name:en": "Latif Health Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 6219159985,
+  "lat": 33.6731737,
+  "lon": 73.0040255,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Capital Institute of Health Sciences (CIHS)"
+  }
+},
+{
+  "type": "node",
+  "id": 6265094288,
+  "lat": 33.6990693,
+  "lon": 73.0529620,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:street": "حنا روڈ",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "نوری ہسپتال اسلام آباد",
+    "name:en": "Noori Hospital Islamabad",
+    "name:ur": "نوری ہسپتال اسلام آباد"
+  }
+},
+{
+  "type": "node",
+  "id": 6422526503,
+  "lat": 33.6704978,
+  "lon": 72.9478446,
+  "tags": {
+    "name": "گولڑہ شریف جنکشن ریلوے اسٹیشن",
+    "name:en": "Golra Sharif Junction",
+    "name:hi": "गोलड़ा शरीफ जंक्शन",
+    "name:ur": "گولڑہ شریف جنکشن ریلوے اسٹیشن",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "GLRS/GOL",
+    "wikidata": "Q18516899"
+  }
+},
+{
+  "type": "node",
+  "id": 6432256681,
+  "lat": 33.6456706,
+  "lon": 72.9638728,
+  "tags": {
+    "addr:city": "islamabad",
+    "addr:housenumber": "-",
+    "addr:street": "Street 110",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Clinic and Dignostic Centre",
+    "operator": "-"
+  }
+},
+{
+  "type": "node",
+  "id": 6432414579,
+  "lat": 33.6452961,
+  "lon": 72.9641192,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Anwer Capital Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 6521223343,
+  "lat": 33.7149444,
+  "lon": 73.0333152,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "Block 1",
+    "addr:postcode": "44220",
+    "addr:street": "Street 22",
+    "alt_name": "Surgical Centre",
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;gynaecology;orthopaedics;dermatology;surgery;clinic",
+    "name": "Surgical Centre Islamabad"
+  }
+},
+{
+  "type": "node",
+  "id": 7015066185,
+  "lat": 33.5777397,
+  "lon": 73.0471312,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Officers Family Ward CMH Rawalpindi"
+  }
+},
+{
+  "type": "node",
+  "id": 7230243994,
+  "lat": 33.6407550,
+  "lon": 73.0788445,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:housenumber": "78A",
+    "addr:postcode": "44000",
+    "addr:street": "Iran Road",
+    "amenity": "hospital",
+    "email": "admin@twincitylab.com",
+    "healthcare": "hospital",
+    "healthcare:speciality": "diagnostic_radiology;haematology;blood_check;blood_bank;cardiology",
+    "name": "Twin City Diagnostics",
+    "website": "https://twincitylab.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7284590738,
+  "lat": 33.5983726,
+  "lon": 73.0462166,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:housenumber": "4th Floor",
+    "addr:postcode": "46000",
+    "addr:street": "Mahfooz Road",
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Rahmat Noor Clinic",
+    "operator": "Dr. Javaid Mehmood Malik",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "node",
+  "id": 7417878942,
+  "lat": 33.6448002,
+  "lon": 73.1726511,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "Nai abadi",
+    "addr:postcode": "46000",
+    "addr:street": "Alipur, Lethrar Road",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;surgery;gynaecology;ophthalmology;paediatrics",
+    "name": "HBS General Hospital",
+    "phone": "+92512621044"
+  }
+},
+{
+  "type": "node",
+  "id": 7765147825,
+  "lat": 33.6239160,
+  "lon": 72.9889895,
+  "tags": {
+    "name": "اعوان ٹاؤن",
+    "name:ar": "أعوان تون",
+    "name:en": "Awan Town",
+    "name:hi": "अवान टाउन",
+    "name:ur": "اعوان ٹاؤن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7783576659,
+  "lat": 33.6252229,
+  "lon": 73.0663250,
+  "tags": {
+    "name": "فیروز پور محلہ",
+    "name:en": "Ferozepur Mohallah",
+    "name:hi": "फिरोज़पुर मोहल्ला",
+    "name:ur": "فیروز پور محلہ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7783580041,
+  "lat": 33.6147846,
+  "lon": 73.0696617,
+  "tags": {
+    "name": "ملت کالونی",
+    "name:en": "Millat Colony",
+    "name:hi": "मिल्लत कॉलोनी",
+    "name:ur": "ملت کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7785858347,
+  "lat": 33.6439765,
+  "lon": 73.0892001,
+  "tags": {
+    "name": "ڈھوک کشمیریاں",
+    "name:en": "Dhoke Kashmirian",
+    "name:hi": "ढ़ोक कश्मीरियां",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7785858348,
+  "lat": 33.6417767,
+  "lon": 73.0841159,
+  "tags": {
+    "name": "ڈھوک پراچہ",
+    "name:en": "Dhoke Paracha",
+    "name:hi": "ढ़ोक पराचा",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7785858349,
+  "lat": 33.6343091,
+  "lon": 73.0845025,
+  "tags": {
+    "name": "صادق آباد",
+    "name:ar": "صادق آباد",
+    "name:en": "Sadiqabad",
+    "name:hi": "सादिकाबाद",
+    "name:ks": "صادق آباد",
+    "name:ur": "صادق آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7785876562,
+  "lat": 33.7236061,
+  "lon": 73.1118305,
+  "tags": {
+    "name": "ڈپلومیٹک انکلیو",
+    "name:ar": "المنطقة الدبلوماسية",
+    "name:de": "Diplomatische Enklave",
+    "name:en": "Diplomatic Enclave",
+    "name:es": "Enclave Diplomático",
+    "name:fr": "Enclave Diplomatique",
+    "name:hi": "डिप्लोमैटिक एन्क्लेव",
+    "name:ur": "ڈپلومیٹک انکلیو",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7787996118,
+  "lat": 33.6062086,
+  "lon": 73.0571752,
+  "tags": {
+    "name": "گوالمنڈی",
+    "name:en": "Gawalmandi",
+    "name:hi": "ग्वालमंडी",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7787996120,
+  "lat": 33.6121997,
+  "lon": 73.0591430,
+  "tags": {
+    "name": "Naya Mohallah",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7787996123,
+  "lat": 33.6104516,
+  "lon": 73.0687646,
+  "tags": {
+    "name": "Dhok Elahi Bakhsh",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7788125617,
+  "lat": 33.6250439,
+  "lon": 73.0583279,
+  "tags": {
+    "name": "اقبال کالونی",
+    "name:en": "Iqbal Colony",
+    "name:ur": "اقبال کالونی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7788125624,
+  "lat": 33.6248725,
+  "lon": 73.0627419,
+  "tags": {
+    "name": "کرتار پورہ",
+    "name:en": "Maqbulpura (Kartarpura)",
+    "name:hi": "करतारपुरा",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7788125645,
+  "lat": 33.6391184,
+  "lon": 73.0997719,
+  "tags": {
+    "name": "شکریال",
+    "name:en": "Shakrial",
+    "name:hi": "शकरियाल",
+    "place": "suburb",
+    "wikidata": "Q7462983",
+    "wikipedia": "en:Shakrial"
+  }
+},
+{
+  "type": "node",
+  "id": 7802854234,
+  "lat": 33.6054924,
+  "lon": 73.0678282,
+  "tags": {
+    "name": "آریہ محلہ",
+    "name:en": "Arya Mohallah",
+    "name:hi": "आर्य मोहल्ला",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631175,
+  "lat": 33.5808894,
+  "lon": 73.0392088,
+  "tags": {
+    "name": "Tanch Bhatta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631176,
+  "lat": 33.5838509,
+  "lon": 73.0398461,
+  "tags": {
+    "name": "Adra",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631177,
+  "lat": 33.5817399,
+  "lon": 73.0333420,
+  "tags": {
+    "name": "Dhoke Nur Khan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631178,
+  "lat": 33.5819382,
+  "lon": 73.0289845,
+  "tags": {
+    "name": "Dhoke Mistrian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631179,
+  "lat": 33.5788816,
+  "lon": 73.0252751,
+  "tags": {
+    "name": "Dhoke Kasbian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631180,
+  "lat": 33.5771103,
+  "lon": 73.0225493,
+  "tags": {
+    "name": "Dhoke Paharian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631181,
+  "lat": 33.5767894,
+  "lon": 73.0160632,
+  "tags": {
+    "name": "Dhoke Jalaluddin",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631183,
+  "lat": 33.5814491,
+  "lon": 73.0198716,
+  "tags": {
+    "name": "ڈھوک سیداں",
+    "name:en": "Dhoke Sayidan",
+    "name:hi": "ढोक सैयदान",
+    "name:ur": "ڈھوک سیداں",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631184,
+  "lat": 33.5867772,
+  "lon": 73.0330927,
+  "tags": {
+    "name": "اسلام آباد",
+    "name:ar": "إسلام آباد",
+    "name:en": "Islamabad",
+    "name:ks": "اسلام آباد",
+    "name:ps": "اسلام آباد",
+    "name:ur": "اسلام آباد",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805632390,
+  "lat": 33.5934798,
+  "lon": 73.0328638,
+  "tags": {
+    "name": "Broadfoot Lines",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805632400,
+  "lat": 33.5936788,
+  "lon": 73.0288118,
+  "tags": {
+    "name": "Dhoke Chaudhry Ashraf",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805632404,
+  "lat": 33.5903769,
+  "lon": 73.0660031,
+  "tags": {
+    "name": "سول لائنز",
+    "name:en": "Civil Lines",
+    "name:hi": "सिविल लाइंस",
+    "name:ur": "سول لائنز",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7805632405,
+  "lat": 33.6057407,
+  "lon": 73.0899861,
+  "tags": {
+    "name": "میک گریگور لائنز",
+    "name:ar": "خطوط مكغريغور",
+    "name:en": "McGregor Lines",
+    "name:es": "Líneas McGregor",
+    "name:ur": "میک گریگور لائنز",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754760,
+  "lat": 33.6097603,
+  "lon": 73.0792601,
+  "tags": {
+    "name": "Muslimabad (Dhoke Prabha Singh)",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754761,
+  "lat": 33.6185459,
+  "lon": 73.0770804,
+  "tags": {
+    "name": "Dhoke Hukamdad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754762,
+  "lat": 33.6321909,
+  "lon": 73.0874202,
+  "tags": {
+    "name": "Dhoke Tahlian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754763,
+  "lat": 33.6298542,
+  "lon": 73.0805442,
+  "tags": {
+    "name": "Rasul Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754764,
+  "lat": 33.6432782,
+  "lon": 73.0764314,
+  "tags": {
+    "name": "Dhoke Khillu Khan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754765,
+  "lat": 33.6449494,
+  "lon": 73.0632258,
+  "tags": {
+    "name": "Dhoke Kashmirian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754766,
+  "lat": 33.6270590,
+  "lon": 73.0691113,
+  "tags": {
+    "name": "Ahmadpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754767,
+  "lat": 33.6246704,
+  "lon": 73.0702836,
+  "tags": {
+    "name": "Mitarpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754768,
+  "lat": 33.6196525,
+  "lon": 73.0672052,
+  "tags": {
+    "name": "Chaudhry Waris Khan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754769,
+  "lat": 33.6176529,
+  "lon": 73.0701532,
+  "tags": {
+    "name": "Dhoke Mirza",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754770,
+  "lat": 33.6159032,
+  "lon": 73.0712448,
+  "tags": {
+    "name": "Roshan Din",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754771,
+  "lat": 33.6161653,
+  "lon": 73.0734079,
+  "tags": {
+    "name": "Choudhry Feroz",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754772,
+  "lat": 33.6171036,
+  "lon": 73.0736533,
+  "tags": {
+    "name": "Islamabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754773,
+  "lat": 33.6104972,
+  "lon": 73.0762772,
+  "tags": {
+    "name": "Dhoke Farman Ali",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754774,
+  "lat": 33.6010692,
+  "lon": 73.0817984,
+  "tags": {
+    "name": "Dhoke Kashmirian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754776,
+  "lat": 33.6126420,
+  "lon": 73.0644986,
+  "tags": {
+    "name": "Chhachhi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778829,
+  "lat": 33.6064584,
+  "lon": 73.0525606,
+  "tags": {
+    "name": "Noshahi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778830,
+  "lat": 33.6113668,
+  "lon": 73.0526130,
+  "tags": {
+    "name": "Nanakpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778839,
+  "lat": 33.6159808,
+  "lon": 73.0615665,
+  "tags": {
+    "name": "Bhabra",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778840,
+  "lat": 33.6145090,
+  "lon": 73.0628542,
+  "tags": {
+    "name": "Mohallah Mian Qutub-ud-Din",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778841,
+  "lat": 33.6163617,
+  "lon": 73.0640701,
+  "tags": {
+    "name": "ٹیلی محلہ",
+    "name:en": "Teli Mohallah",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778842,
+  "lat": 33.6182215,
+  "lon": 73.0619298,
+  "tags": {
+    "name": "Jhangi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778843,
+  "lat": 33.6212174,
+  "lon": 73.0647819,
+  "tags": {
+    "name": "Jhangi Jadid",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778844,
+  "lat": 33.6236209,
+  "lon": 73.0659271,
+  "tags": {
+    "name": "فیروز پور",
+    "name:en": "Ferozpura",
+    "name:ur": "فیروز پور",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778851,
+  "lat": 33.6274604,
+  "lon": 73.0633324,
+  "tags": {
+    "name": "Tajuddin",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778852,
+  "lat": 33.6272686,
+  "lon": 73.0607578,
+  "tags": {
+    "name": "Sardar Buta Singh",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778853,
+  "lat": 33.6240719,
+  "lon": 73.0601800,
+  "tags": {
+    "name": "Banni",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778854,
+  "lat": 33.6204330,
+  "lon": 73.0616872,
+  "tags": {
+    "name": "سید پور",
+    "name:en": "Saidpur",
+    "name:ur": "سید پور",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778855,
+  "lat": 33.6176641,
+  "lon": 73.0590457,
+  "tags": {
+    "name": "Chan Chiragh",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778856,
+  "lat": 33.6221053,
+  "lon": 73.0580211,
+  "tags": {
+    "name": "Imambara",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778857,
+  "lat": 33.6231204,
+  "lon": 73.0548537,
+  "tags": {
+    "name": "Karimpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778858,
+  "lat": 33.6244689,
+  "lon": 73.0565383,
+  "tags": {
+    "name": "Krishanpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778859,
+  "lat": 33.6249523,
+  "lon": 73.0523267,
+  "tags": {
+    "name": "Sharifpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778860,
+  "lat": 33.6252167,
+  "lon": 73.0507205,
+  "tags": {
+    "name": "Dhoka Dalalan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778861,
+  "lat": 33.6333724,
+  "lon": 73.0599738,
+  "tags": {
+    "name": "Dhoke Sultan Muhammad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778862,
+  "lat": 33.6386291,
+  "lon": 73.0517698,
+  "tags": {
+    "name": "Dhoke Jattan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778863,
+  "lat": 33.6384461,
+  "lon": 73.0476190,
+  "tags": {
+    "name": "Dhoke Nur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778864,
+  "lat": 33.6415259,
+  "lon": 73.0512503,
+  "tags": {
+    "name": "Dhoke Bajalian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778865,
+  "lat": 33.6408232,
+  "lon": 73.0493689,
+  "tags": {
+    "name": "Dhoke Najju",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805801622,
+  "lat": 33.5736814,
+  "lon": 73.0542396,
+  "tags": {
+    "name": "Dheri Hasanabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7806080357,
+  "lat": 33.6221577,
+  "lon": 73.0194524,
+  "tags": {
+    "name": "یوسف کالونی",
+    "name:en": "Yousaf Colony",
+    "name:ur": "یوسف کالونی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7806080554,
+  "lat": 33.6363494,
+  "lon": 73.0385378,
+  "tags": {
+    "name": "Badar Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7806080557,
+  "lat": 33.6536015,
+  "lon": 73.0795873,
+  "tags": {
+    "name": "گلشن دادن خان",
+    "name:en": "Gulshan Daddan Khan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7806080558,
+  "lat": 33.6594034,
+  "lon": 73.0852559,
+  "tags": {
+    "name": "Gulistan-e-Jinnah",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8266905517,
+  "lat": 33.5596878,
+  "lon": 73.0875818,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Asia kidney hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 8319457715,
+  "lat": 33.7115043,
+  "lon": 73.0396002,
+  "tags": {
+    "name": "ایف-8",
+    "name:ar": "إف-8",
+    "name:en": "F-8",
+    "name:hi": "एफ-8",
+    "name:ur": "ایف-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 8559730417,
+  "lat": 33.6344671,
+  "lon": 73.0330752,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Teri & Nari Panos Flyingcoach Adda Mandi Morr Rawalpindi"
+  }
+},
+{
+  "type": "node",
+  "id": 8841662156,
+  "lat": 33.6976835,
+  "lon": 73.0491988,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Max Health Hospital",
+    "name:ur": "میکس ہیلتھ ہسپتال"
+  }
+},
+{
+  "type": "node",
+  "id": 8998668052,
+  "lat": 33.6116096,
+  "lon": 72.9674477,
+  "tags": {
+    "name": "آئی-14",
+    "name:ar": "آي-14",
+    "name:de": "I-14",
+    "name:en": "I-14",
+    "name:es": "I-14",
+    "name:hi": "आई-14",
+    "name:ur": "آئی-14",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9073024763,
+  "lat": 33.5935779,
+  "lon": 72.9329436,
+  "tags": {
+    "name": "آئی-16",
+    "name:ar": "آئ -16",
+    "name:en": "I-16",
+    "name:hi": "आई-16",
+    "name:ur": "آئی-16",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9349088312,
+  "lat": 33.6437280,
+  "lon": 72.9919790,
+  "tags": {
+    "name": "ایچ-12",
+    "name:ar": "إتش-12",
+    "name:de": "H-12",
+    "name:es": "H-12",
+    "name:hi": "एच-12",
+    "name:ur": "ایچ-12",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9349088313,
+  "lat": 33.6366772,
+  "lon": 72.9754502,
+  "tags": {
+    "name": "ایچ-13",
+    "name:ar": "إتش-13",
+    "name:de": "H-13",
+    "name:es": "H-13",
+    "name:hi": "एच-13",
+    "name:ur": "ایچ-13",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9488769448,
+  "lat": 33.6015213,
+  "lon": 72.9520564,
+  "tags": {
+    "name": "I-15",
+    "name:en": "I-15",
+    "name:hi": "आई-15",
+    "name:ur": "15 - آئ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9489404808,
+  "lat": 33.6171887,
+  "lon": 72.9794838,
+  "tags": {
+    "name": "کوہ نور مل",
+    "name:en": "Kohinoor Mill",
+    "name:hi": "कोहिनूर मिल",
+    "name:ur": "کوہ نور مل",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9489419626,
+  "lat": 33.6208077,
+  "lon": 72.9732348,
+  "tags": {
+    "name": "چشتی آباد",
+    "name:en": "Chistiabad",
+    "name:hi": "चिश्तियाबाद",
+    "name:ur": "چشتی آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9489440669,
+  "lat": 33.6199955,
+  "lon": 72.9636668,
+  "tags": {
+    "name": "فیصل کالونی",
+    "name:en": "Faisal Colony",
+    "name:hi": "फैसल कॉलोनी",
+    "name:ur": "فیصل کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9489498028,
+  "lat": 33.6204227,
+  "lon": 72.9406077,
+  "tags": {
+    "name": "جھنگی سیداں",
+    "name:en": "Jhangi Sayedan",
+    "name:fa": "جهنگی سیدان",
+    "name:hi": "झंगी सैयदान",
+    "name:pnb": "جھنگی سیداں",
+    "name:ur": "جھنگی سیداں",
+    "place": "suburb",
+    "wikidata": "Q6190866",
+    "wikipedia": "ur:جھنگی سیداں"
+  }
+},
+{
+  "type": "node",
+  "id": 9501618144,
+  "lat": 33.6917797,
+  "lon": 72.9443070,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "شفاء ہیلتھ کئیر ہسپتال",
+    "name:ur": "شفاء ہیلتھ کئیر ہسپتال",
+    "opening_hours": "08:00-21:30",
+    "phone": "+923023255553",
+    "website": "https://shifa-health-care-hospital.business.site/"
+  }
+},
+{
+  "type": "node",
+  "id": 9603693547,
+  "lat": 33.6499704,
+  "lon": 73.0283769,
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:fr": "Islamabad",
+    "addr:city:pa": "ਇਸਲਾਮਾਬਾਦ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "I-10/2",
+    "amenity": "marketplace",
+    "name": "Hussain Market"
+  }
+},
+{
+  "type": "node",
+  "id": 10803882165,
+  "lat": 33.7288106,
+  "lon": 73.1363575,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "check_date": "2023-04-12",
+    "name": "Visa Seekers Shuttle Service",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11033441452,
+  "lat": 33.6715629,
+  "lon": 72.9736751,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Malik Ayub Market"
+  }
+},
+{
+  "type": "node",
+  "id": 11068308487,
+  "lat": 33.7040908,
+  "lon": 73.0569170,
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "internal",
+    "name": "Testing Hospital Ismail"
+  }
+},
+{
+  "type": "node",
+  "id": 11185339209,
+  "lat": 33.7111740,
+  "lon": 73.0417786,
+  "tags": {
+    "addr:street": "13-A Kohistan Road, Kiran Plaza, F-8 Markaz, Islamabad",
+    "amenity": "hospital",
+    "name": "Islamabad Specialists Clinic F-8 Markaz"
+  }
+},
+{
+  "type": "node",
+  "id": 11201331121,
+  "lat": 33.6447410,
+  "lon": 73.1650142,
+  "tags": {
+    "alt_name:en": "Zone 4",
+    "alt_name:ur": "زون IV",
+    "boundary": "administrative",
+    "name": "زون ۴",
+    "name:en": "Zone IV",
+    "name:ur": "زون ۴",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11201331122,
+  "lat": 33.6449331,
+  "lon": 72.8906348,
+  "tags": {
+    "boundary": "administrative",
+    "name": "زون 2",
+    "name:de": "Zone 2",
+    "name:en": "Zone 2",
+    "name:fr": "Zone 2",
+    "name:ur": "زون 2",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11201331123,
+  "lat": 33.6616459,
+  "lon": 72.9868673,
+  "tags": {
+    "boundary": "administrative",
+    "name": "زون 1",
+    "name:de": "Zone 1",
+    "name:en": "Zone 1",
+    "name:fr": "Zone 1",
+    "name:ur": "زون 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11215003141,
+  "lat": 33.6028770,
+  "lon": 72.9974908,
+  "tags": {
+    "addr:street": "Friends Colony Street Nom 2",
+    "name": "Friends Colony Street No. 2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11217189672,
+  "lat": 33.6963846,
+  "lon": 73.0502887,
+  "tags": {
+    "addr:street": "G-8 Markaz",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Advanced International Hospital G-8 Markaz",
+    "name:ur": "ایڈوانسڈ انٹرنیشنل ہسپتال"
+  }
+},
+{
+  "type": "node",
+  "id": 11229168323,
+  "lat": 33.6396898,
+  "lon": 73.1558719,
+  "tags": {
+    "addr:street": "Lehtrar Road, Tarlai",
+    "amenity": "marketplace",
+    "name": "Ch. Usman Plaza, Tarlai"
+  }
+},
+{
+  "type": "node",
+  "id": 11229520331,
+  "lat": 33.6390598,
+  "lon": 73.1539533,
+  "tags": {
+    "addr:city": "Islamabad",
+    "addr:housenumber": "Tarlai Kalan,",
+    "addr:street": "Lehtrar Road",
+    "amenity": "marketplace",
+    "name": "Utility Store",
+    "phone": "03145560575"
+  }
+},
+{
+  "type": "node",
+  "id": 11268713199,
+  "lat": 33.7075986,
+  "lon": 73.0148593,
+  "tags": {
+    "addr:street": "Main Margalla Road, E-9/1, Islamabad",
+    "amenity": "hospital",
+    "name": "PAF Hospital, Unit 2 Parking"
+  }
+},
+{
+  "type": "node",
+  "id": 11527254256,
+  "lat": 33.6162419,
+  "lon": 73.0540556,
+  "tags": {
+    "addr:city": "Rawalpindi",
+    "addr:housenumber": "Shop-V109",
+    "addr:street": "Dalgiran Bazar",
+    "email": "mianumair545@gmail.com",
+    "name": "Rauf Rasheed Traders",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "operator": "Haji Abdul Rauf",
+    "phone": "+923435021165",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 11527254257,
+  "lat": 33.6162751,
+  "lon": 73.0540620,
+  "tags": {
+    "addr:city": "Rawalpindi",
+    "addr:housenumber": "Shop V-110",
+    "addr:street": "Dalgiran Bazar",
+    "currency:EUR": "yes",
+    "currency:PKR": "yes",
+    "currency:USD": "yes",
+    "description": "Deals in Bulk on Wholesale Rates, Bulk Dealers of Major Rice Brands, To name the few Pure Zafrani, Safeena, Alfa, NRM (Noble Rice Mills), Mohabat (Itefaq Rice Mills) etc and Pulses of all Quali",
+    "email": "mumairrice@gmail.com",
+    "internet_access": "wlan",
+    "name": "M Umair Rice Traders",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "operator": "Mian Umair",
+    "phone": "+923305559922",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 11623655773,
+  "lat": 33.6499553,
+  "lon": 72.9098017,
+  "tags": {
+    "name": "ترنول ریلوے اسٹیشن",
+    "name:en": "Tarnol Railway Station",
+    "name:ur": "ترنول ریلوے اسٹیشن",
+    "public_transport": "station",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 11669193623,
+  "lat": 33.6500194,
+  "lon": 73.0956311,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "dentistry;dental_oral_maxillo_facial_surgery;dentist",
+    "name": "Shifa College of Dentistry"
+  }
+},
+{
+  "type": "node",
+  "id": 11835524869,
+  "lat": 33.5783590,
+  "lon": 73.1470029,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Hakim KAZMI"
+  }
+},
+{
+  "type": "node",
+  "id": 12056081581,
+  "lat": 33.5972995,
+  "lon": 73.0468936,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:postcode": "46000",
+    "addr:street": "Mega Medical Complex, Saddar, Rawalpindi,",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Mega Medical Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 12143774524,
+  "lat": 33.6300435,
+  "lon": 73.1189166,
+  "tags": {
+    "addr:city": "Islamabad",
+    "addr:housenumber": "Ground Floor",
+    "addr:street": "Satti Arcade Lehtrar Road Khanna Pul",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "diabetology",
+    "name": "Alam Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 12215025180,
+  "lat": 33.6520132,
+  "lon": 73.1954238,
+  "tags": {
+    "addr:city": "islamabad",
+    "addr:housenumber": "new gujjar khan medical store",
+    "addr:street": "Lehtrar Road",
+    "amenity": "hospital",
+    "email": "rahimhyder795@gmail.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "dentist;pharmacy",
+    "mobile": "+923421945217",
+    "name": "new gujjar khan medical store"
+  }
+},
+{
+  "type": "node",
+  "id": 12229985624,
+  "lat": 33.6621889,
+  "lon": 73.0215720,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "IIUI MEDICAL CENTRE"
+  }
+},
+{
+  "type": "node",
+  "id": 12384969502,
+  "lat": 33.6643883,
+  "lon": 72.8610327,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Ghulam mehdi memorial hospital GMMH"
+  }
+},
+{
+  "type": "node",
+  "id": 12461232349,
+  "lat": 33.6156763,
+  "lon": 73.1169352,
+  "tags": {
+    "addr:city": "Rawalpindi",
+    "addr:postcode": "46000",
+    "addr:street": "حاجی فیروز دین کھوکھر روڈ",
+    "amenity": "marketplace",
+    "name": "Hanif Market"
+  }
+},
+{
+  "type": "node",
+  "id": 12752323901,
+  "lat": 33.7155774,
+  "lon": 73.0289127,
+  "tags": {
+    "addr:street": "Shangrila Road",
+    "amenity": "university",
+    "internet_access": "wlan",
+    "name": "Bahria University - Islamabad Campus",
+    "opening_hours": "Mo-Fr 08:30-16:30",
+    "phone": "(051) 9260002",
+    "website": "http://www.bahria.edu.pk"
+  }
+},
+{
+  "type": "node",
+  "id": 12754325901,
+  "lat": 33.6302840,
+  "lon": 73.1149925,
+  "tags": {
+    "addr:street": "Service Road East",
+    "amenity": "hospital",
+    "name": "Elaaj International Hospital Islamabad",
+    "opening_hours": "24/7",
+    "phone": "(051) 2619276",
+    "website": "https://elaajinternationalhospital.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12754336401,
+  "lat": 33.6327853,
+  "lon": 73.1130521,
+  "tags": {
+    "addr:street": "Service Road East",
+    "amenity": "hospital",
+    "name": "Health International Hospital",
+    "opening_hours": "24/7",
+    "phone": "(051) 2619271"
+  }
+},
+{
+  "type": "node",
+  "id": 12754394001,
+  "lat": 33.6348996,
+  "lon": 73.1371117,
+  "tags": {
+    "addr:street": "Lehtrar Road",
+    "amenity": "university",
+    "name": "The University Spoken English & Computer Science-Islamabad Campus",
+    "opening_hours": "Mo-Sa 08:00-20:00",
+    "phone": "(051) 2247000"
+  }
+},
+{
+  "type": "node",
+  "id": 12768000918,
+  "lat": 33.6384532,
+  "lon": 73.0628312,
+  "tags": {
+    "addr:city": "Rawalpindio",
+    "addr:housenumber": "E-6",
+    "addr:postcode": "44000",
+    "addr:street": "Saidpur Road",
+    "name": "Talha Heights 2",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "phone": "+923331791777",
+    "shop": "mall",
+    "website": "https://ismbuilders.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12772052473,
+  "lat": 33.6687212,
+  "lon": 73.0720940,
+  "tags": {
+    "addr:city": "Islamabad",
+    "addr:housenumber": "53E",
+    "addr:postcode": "44790",
+    "addr:street": "Nusrat Fateh Ali Khan Road",
+    "name": "Century Business Park",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "operator": "Property Time Pvt Ltd",
+    "phone": "+92 304 111 1122",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 12772382512,
+  "lat": 33.6607038,
+  "lon": 73.0812807,
+  "tags": {
+    "addr:city": "Islamabad",
+    "addr:postcode": "44000",
+    "addr:street": "Faizabad",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Daewoo Express Faizabad Terminal",
+    "name:ur": "ڈائیوو ایکسپریس فیض آباد ٹرمینل",
+    "operator": "Daewoo",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12772382513,
+  "lat": 33.6621329,
+  "lon": 73.0839261,
+  "tags": {
+    "addr:city": "Islamabad",
+    "addr:postcode": "44000",
+    "addr:street": "Faizabad",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "check_date": "2025-11-18",
+    "name": "Faisal Movers Faizabad Al-Makkah Terminal",
+    "name:ur": "فیصل موورز",
+    "operator": "فیصل موورز",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12844548570,
+  "lat": 33.6689967,
+  "lon": 73.0004123,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "noor generar hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 13050945734,
+  "lat": 33.5548306,
+  "lon": 73.0593630,
+  "tags": {
+    "addr:city": "Rawalpindi",
+    "addr:postcode": "46606",
+    "addr:street": "Adiala Road",
+    "branch": "Meezan Bank",
+    "brand": "Smart Clothing",
+    "contact:facebook": "https://www.facebook.com/share/1AzYzo91XV/",
+    "email": "Drusamakhan25697@gmail.com",
+    "internet_access": "wlan",
+    "name": "Adyala Tower Shopping Mall and Flats",
+    "not:name": "Adiala Tower;Adyala plaza",
+    "opening_hours": "24/7",
+    "operator": "Dr Usama Khan",
+    "payment:app": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:notes": "yes",
+    "payment:visa": "yes",
+    "payment:visa_debit": "yes",
+    "phone": "03424326131",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 13124408501,
+  "lat": 33.6461008,
+  "lon": 72.9805797,
+  "tags": {
+    "amenity": "university",
+    "name": "NUST Gate no. 2, H-12, Islamabad",
+    "website": "https://nust.edu.pk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13130495601,
+  "lat": 33.6429645,
+  "lon": 72.9888616,
+  "tags": {
+    "addr:street": "Indus Loop",
+    "amenity": "university",
+    "name": "Gate 16 NUST"
+  }
+},
+{
+  "type": "node",
+  "id": 13142988701,
+  "lat": 33.6420923,
+  "lon": 72.9857111,
+  "tags": {
+    "amenity": "university",
+    "name": "NUST Gate 15"
+  }
+},
+{
+  "type": "node",
+  "id": 13155069201,
+  "lat": 33.6410653,
+  "lon": 72.9836721,
+  "tags": {
+    "amenity": "university",
+    "name": "NUST Gate 4"
+  }
+},
+{
+  "type": "node",
+  "id": 13155069301,
+  "lat": 33.6425471,
+  "lon": 72.9825669,
+  "tags": {
+    "amenity": "university",
+    "name": "NUST Gate"
+  }
+},
+{
+  "type": "node",
+  "id": 13233399419,
+  "lat": 33.5504519,
+  "lon": 73.1256581,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:housenumber": "118 block c civic center bahria town",
+    "addr:postcode": "46220",
+    "addr:street": "bahria town phase 4",
+    "amenity": "hospital",
+    "email": "standardcarehospitalsch@gmail.com",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;dentist;otolaryngology;radiology;physiotherapy;allergology",
+    "mobile": "051-2744321",
+    "name": "Standard Care Hospital",
+    "name:ur": "اسٹینڈرڈ کیئر ہسپتال",
+    "operator": "Standard Care Hospital",
+    "operator:type": "private",
+    "phone": "051-2744321"
+  }
+},
+{
+  "type": "node",
+  "id": 13240932685,
+  "lat": 33.5979608,
+  "lon": 73.0456500,
+  "tags": {
+    "addr:street": "Peshawar Road",
+    "amenity": "hospital",
+    "description": "Islamabad Diagnostic Center",
+    "name": "IDC",
+    "opening_hours": "Mo-Sa 09:00-22:00",
+    "phone": "+923111000432",
+    "website": "https://idc.net.pk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13243711349,
+  "lat": 33.6132190,
+  "lon": 73.1167428,
+  "tags": {
+    "name": "Dhoke Lalyal",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13243749766,
+  "lat": 33.6126717,
+  "lon": 73.1200714,
+  "tags": {
+    "name": "Sangar Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13243758421,
+  "lat": 33.6144245,
+  "lon": 73.1197602,
+  "tags": {
+    "name": "Azeem Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13243762407,
+  "lat": 33.6170401,
+  "lon": 73.1191889,
+  "tags": {
+    "name": "Shaheen Town Phase-II",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13243768806,
+  "lat": 33.6103218,
+  "lon": 73.1222333,
+  "tags": {
+    "name": "Shaheen Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13247805855,
+  "lat": 33.6193752,
+  "lon": 73.1164850,
+  "tags": {
+    "name": "Fazaia Colony",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13247821873,
+  "lat": 33.6139519,
+  "lon": 73.1141354,
+  "tags": {
+    "name": "Dhoke Gangal",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13247822381,
+  "lat": 33.6223189,
+  "lon": 73.1140003,
+  "tags": {
+    "name": "Shifa Society",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13247849603,
+  "lat": 33.6218901,
+  "lon": 73.1104812,
+  "tags": {
+    "name": "نصاح ٹاؤن",
+    "name:en": "Nussah Town",
+    "name:hi": "नुसाह टाउन",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13251927627,
+  "lat": 33.5599548,
+  "lon": 73.1194888,
+  "tags": {
+    "name": "بحریہ ٹاؤن فیز 2",
+    "name:en": "Bahria Town Phase 2",
+    "name:hi": "बहरिया टाउन फेज़-2",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13251927628,
+  "lat": 33.5701202,
+  "lon": 73.1163357,
+  "tags": {
+    "name": "بحریہ ٹاؤن فیز 1",
+    "name:en": "Bahria Town Phase 1",
+    "name:hi": "बहरिया टाउन फेज़-1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13275032076,
+  "lat": 33.6284384,
+  "lon": 73.1019370,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Jahaz Ground Stop"
+  }
+},
+{
+  "type": "node",
+  "id": 13383251565,
+  "lat": 33.6306405,
+  "lon": 72.9440783,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "check_date": "2025-12-17",
+    "name": "Faisal Movers / Sania Express 26 No.Terminal",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 13539488601,
+  "lat": 33.5798719,
+  "lon": 73.0459138,
+  "tags": {
+    "amenity": "hospital",
+    "name": "AFIP Lboratory CMH Rawalpindi"
+  }
+},
+{
+  "type": "node",
+  "id": 13709848601,
+  "lat": 33.6753228,
+  "lon": 73.0650097,
+  "tags": {
+    "addr:street": "Pitras Bukhari Road",
+    "amenity": "university",
+    "education": "university",
+    "name": "Pakistan Acedmy of Letters"
+  }
+},
+{
+  "type": "node",
+  "id": 13768037729,
+  "lat": 33.6136114,
+  "lon": 73.1999931,
+  "tags": {
+    "addr:city": "Islamabad",
+    "addr:postcode": "44000",
+    "addr:street": "Gulberg Greens",
+    "amenity": "university",
+    "name": "Riphah International University Gulberg Green Campus",
+    "website": "https://riphah.edu.pk"
+  }
+},
+{
+  "type": "node",
+  "id": 13984864301,
+  "lat": 33.6304269,
+  "lon": 72.9433451,
+  "tags": {
+    "amenity": "bus_station",
+    "check_date": "2026-05-22",
+    "name": "Faisal Movers Ghizali Terminal"
+  }
+},
+{
+  "type": "node",
+  "id": 14067836133,
+  "lat": 33.6720090,
+  "lon": 73.1405511,
+  "tags": {
+    "addr:city": "Islamabad",
+    "addr:suburb": "Chak Shahzad",
+    "name": "شہزاد ٹاؤن",
+    "name:en": "Shahzad Town",
+    "name:ur": "شہزاد ٹاؤن",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14098941001,
+  "lat": 33.6710501,
+  "lon": 72.9854306,
+  "tags": {
+    "addr:street": "سروس روڈ ویسٹ جی-11",
+    "amenity": "marketplace",
+    "name": "Jafar Chowk G-11"
+  }
+},
+{
+  "type": "node",
+  "id": 14274808554,
+  "lat": 33.6236278,
+  "lon": 73.1077051,
+  "tags": {
+    "addr:city": "Rawalpindi",
+    "addr:housenumber": "292",
+    "addr:postcode": "46000",
+    "addr:street": "Dr Qadeer Khan Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "dental_oral_maxillo_facial_surgery",
+    "mobile": "0092 3130056477",
+    "name": "Toothwise by Dr Osama Razzaq"
+  }
+},
+{
+  "type": "node",
+  "id": 14298965297,
+  "lat": 33.6319151,
+  "lon": 72.9385568,
+  "tags": {
+    "name": "26 Number Chungi",
+    "place": "quarter"
+  }
+},
+{
+  "type": "node",
+  "id": 14460048592,
+  "lat": 33.6196995,
+  "lon": 73.0640865,
+  "tags": {
+    "name": "Jhanghi Mohallah",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14482820801,
+  "lat": 33.6335360,
+  "lon": 73.0877833,
+  "tags": {
+    "addr:street": "Sadiqabad Road",
+    "amenity": "bus_station",
+    "name": "Transformers Chowk"
+  }
+},
+{
+  "type": "way",
+  "id": 18812629,
+  "center": {
+    "lat": 33.7213409,
+    "lon": 73.0507372
+  },
+  "tags": {
+    "is_in": "F-7, Islamabad",
+    "landuse": "residential",
+    "name": "F-7/2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 18812702,
+  "center": {
+    "lat": 33.7264808,
+    "lon": 73.0590056
+  },
+  "tags": {
+    "is_in": "F-7, Islamabad",
+    "landuse": "residential",
+    "name": "F-7/3",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 18812763,
+  "center": {
+    "lat": 33.7205001,
+    "lon": 73.0639972
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "landuse": "residential",
+    "name": "F-7/4",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 22328601,
+  "center": {
+    "lat": 33.7022057,
+    "lon": 73.0526383
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Ibn-e-Sina Road",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Pakistan Institute for Medical Sciences (PIMS)"
+  }
+},
+{
+  "type": "way",
+  "id": 22999246,
+  "center": {
+    "lat": 33.6994213,
+    "lon": 73.0535524
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:street": "حنا روڈ",
+    "amenity": "hospital",
+    "area": "yes",
+    "healthcare": "hospital",
+    "name": "نوری ہسپتال",
+    "name:ar": "مستشفى نوري",
+    "name:en": "Noori Hospital",
+    "name:ur": "نوری ہسپتال"
+  }
+},
+{
+  "type": "way",
+  "id": 23040333,
+  "center": {
+    "lat": 33.6759211,
+    "lon": 73.0667951
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Pitras Bukhari Road",
+    "amenity": "hospital",
+    "email": "info@shifa.com.pk",
+    "name": "Shifa International Hospital",
+    "phone": "+92-51-846-3000",
+    "website": "https://www.shifa.com.pk/contact/"
+  }
+},
+{
+  "type": "way",
+  "id": 23131106,
+  "center": {
+    "lat": 33.6406495,
+    "lon": 73.0569393
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "is_in": "Rawalpindi, Islamabad",
+    "name": "Holy Family Hospital",
+    "wikidata": "Q30279984",
+    "wikipedia": "en:Holy Family Hospital, Rawalpindi"
+  }
+},
+{
+  "type": "way",
+  "id": 23526696,
+  "center": {
+    "lat": 33.5989984,
+    "lon": 73.0611868
+  },
+  "tags": {
+    "amenity": "hospital",
+    "area": "yes",
+    "created_by": "Potlatch 0.8",
+    "name": "Al Ihsan Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 23615365,
+  "center": {
+    "lat": 33.6126522,
+    "lon": 73.0529771
+  },
+  "tags": {
+    "amenity": "hospital",
+    "area": "yes",
+    "healthcare": "hospital",
+    "name": "DHQ Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 23615388,
+  "center": {
+    "lat": 33.5971466,
+    "lon": 73.0448193
+  },
+  "tags": {
+    "addr:postcode": "23451",
+    "addr:street": "MH Entrance",
+    "amenity": "hospital",
+    "building": "yes",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "cardiology",
+    "name": "AFIC (Armed Forces Institute of Cardiology)",
+    "opening_hours": "24/7",
+    "phone": "0302 5002553"
+  }
+},
+{
+  "type": "way",
+  "id": 23627073,
+  "center": {
+    "lat": 33.7192289,
+    "lon": 73.0968214
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Service Road West G5;Service Road West F5",
+    "amenity": "university",
+    "name": "Center for Advanced Studies in Engineering"
+  }
+},
+{
+  "type": "way",
+  "id": 23628171,
+  "center": {
+    "lat": 33.5980993,
+    "lon": 73.0500847
+  },
+  "tags": {
+    "building": "yes",
+    "is_in": "Rawalpindi, Saddar",
+    "name": "Gakhar Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 23628336,
+  "center": {
+    "lat": 33.5970392,
+    "lon": 73.0469010
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:postcode": "46000",
+    "addr:street": "Mega Medical Complex, Saddar, Rawalpindi, Punjab 46000",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Mega Medical Complex,"
+  }
+},
+{
+  "type": "way",
+  "id": 23635809,
+  "center": {
+    "lat": 33.7166307,
+    "lon": 73.0799988
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 18",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "CDA Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 26270386,
+  "center": {
+    "lat": 33.5802205,
+    "lon": 73.0499032
+  },
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "is_in": "Rawalpindi, Punjab, Pakistan",
+    "name": "Combined Military Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 118915171,
+  "center": {
+    "lat": 33.6853728,
+    "lon": 73.0385601
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Faisal Market"
+  }
+},
+{
+  "type": "way",
+  "id": 118915883,
+  "center": {
+    "lat": 33.6810819,
+    "lon": 73.0371491
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Rohtas Road",
+    "amenity": "university",
+    "name": "FAST-NU HQ"
+  }
+},
+{
+  "type": "way",
+  "id": 125848951,
+  "center": {
+    "lat": 33.6376932,
+    "lon": 73.0703628
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "building": "no",
+    "name": "کمرشل مارکیٹ",
+    "name:en": "Commercial Market",
+    "name:ur": "کمرشل مارکیٹ",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 128511705,
+  "center": {
+    "lat": 33.5876897,
+    "lon": 73.0637267
+  },
+  "tags": {
+    "access": "yes",
+    "amenity": "university",
+    "name": "Fatima Jinnah Women University",
+    "wikidata": "Q5437851",
+    "wikimedia_commons": "Category:Fatima Jinnah Women University",
+    "wikipedia": "en:Fatima Jinnah Women University"
+  }
+},
+{
+  "type": "way",
+  "id": 154459249,
+  "center": {
+    "lat": 33.6730947,
+    "lon": 73.1473616
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "SAARC Human Resource Center"
+  }
+},
+{
+  "type": "way",
+  "id": 154535083,
+  "center": {
+    "lat": 33.6338507,
+    "lon": 73.0788869
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Sadiqabad Road",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;emergency",
+    "internet_access": "yes",
+    "name": "Bilal Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 154535328,
+  "center": {
+    "lat": 33.6815698,
+    "lon": 73.0450950
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "اتوار بازار",
+    "name:ar": "سوق الأحد",
+    "name:en": "Sunday Market",
+    "name:ur": "اتوار بازار"
+  }
+},
+{
+  "type": "way",
+  "id": 154971379,
+  "center": {
+    "lat": 33.6493707,
+    "lon": 73.1594611
+  },
+  "tags": {
+    "amenity": "university",
+    "education": "university",
+    "name": "Grafton College"
+  }
+},
+{
+  "type": "way",
+  "id": 154971381,
+  "center": {
+    "lat": 33.6771047,
+    "lon": 73.1398267
+  },
+  "tags": {
+    "amenity": "university",
+    "check_date": "2025-11-19",
+    "name": "National Agriculture Research Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 154971466,
+  "center": {
+    "lat": 33.6454770,
+    "lon": 73.1748058
+  },
+  "tags": {
+    "name": "Farooq Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 154971467,
+  "center": {
+    "lat": 33.6454603,
+    "lon": 73.1739677
+  },
+  "tags": {
+    "name": "Janjua Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 154971473,
+  "center": {
+    "lat": 33.6449330,
+    "lon": 73.1747979
+  },
+  "tags": {
+    "name": "Naeem Tufail Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 154974163,
+  "center": {
+    "lat": 33.6422381,
+    "lon": 73.0775421
+  },
+  "tags": {
+    "name": "Taj Mahal Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 154974171,
+  "center": {
+    "lat": 33.6400260,
+    "lon": 73.0749179
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Virtual University Campus-VURWP01"
+  }
+},
+{
+  "type": "way",
+  "id": 158532159,
+  "center": {
+    "lat": 33.6984875,
+    "lon": 73.0711781
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "اسٹریٹ 30",
+    "amenity": "university",
+    "name": "وفاقی جامعہ اردو",
+    "name:en": "Federal Urdu University",
+    "name:pa": "ਸੰਘੀ ਉਰਦੂ ਯੂਨੀਵਰਸਿਟੀ",
+    "name:ur": "وفاقی جامعہ اردو"
+  }
+},
+{
+  "type": "way",
+  "id": 158533809,
+  "center": {
+    "lat": 33.7043539,
+    "lon": 73.0715415
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Rehman Baba Road",
+    "amenity": "marketplace",
+    "name": "Libra market"
+  }
+},
+{
+  "type": "way",
+  "id": 158533819,
+  "center": {
+    "lat": 33.7039288,
+    "lon": 73.0715951
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "WholeSale Market"
+  }
+},
+{
+  "type": "way",
+  "id": 158535063,
+  "center": {
+    "lat": 33.7062695,
+    "lon": 73.0685974
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Sitara Market"
+  }
+},
+{
+  "type": "way",
+  "id": 158535596,
+  "center": {
+    "lat": 33.7071621,
+    "lon": 73.0730757
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Gool Market"
+  }
+},
+{
+  "type": "way",
+  "id": 158536217,
+  "center": {
+    "lat": 33.7050784,
+    "lon": 73.0796510
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 37",
+    "amenity": "university",
+    "name": "IIDC"
+  }
+},
+{
+  "type": "way",
+  "id": 159101058,
+  "center": {
+    "lat": 33.7304163,
+    "lon": 73.0911503
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Constitution Avenue",
+    "amenity": "university",
+    "name": "PCNA ( Pakistan Council of National Arts"
+  }
+},
+{
+  "type": "way",
+  "id": 159364882,
+  "center": {
+    "lat": 33.7116233,
+    "lon": 73.0882767
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Muncipal Road",
+    "amenity": "marketplace",
+    "name": "Weekly Market"
+  }
+},
+{
+  "type": "way",
+  "id": 177802459,
+  "center": {
+    "lat": 33.6542117,
+    "lon": 73.0822767
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "designation": "Sanitary Fittings Shop",
+    "name": "Farooq Corporation - deals in sanitary fittings",
+    "source": "Physical visit"
+  }
+},
+{
+  "type": "way",
+  "id": 183964215,
+  "center": {
+    "lat": 33.6509839,
+    "lon": 73.0792413
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "University Institute of Management Sciences",
+    "source": "Physical suvey -- SaafPindi"
+  }
+},
+{
+  "type": "way",
+  "id": 192219111,
+  "center": {
+    "lat": 33.6416914,
+    "lon": 73.0820015
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Paracha Market",
+    "source": "Physical suvey -- SaafPindi"
+  }
+},
+{
+  "type": "way",
+  "id": 205505089,
+  "center": {
+    "lat": 33.6920473,
+    "lon": 73.0298068
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Jahangir Market",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 208827279,
+  "center": {
+    "lat": 33.6463637,
+    "lon": 72.9878609
+  },
+  "tags": {
+    "amenity": "university",
+    "building": "school",
+    "name": "ASAB",
+    "official_name": "Atta ur Rahman School of Applied Biosciences"
+  }
+},
+{
+  "type": "way",
+  "id": 209189592,
+  "center": {
+    "lat": 33.6407038,
+    "lon": 72.9852353
+  },
+  "tags": {
+    "amenity": "university",
+    "building": "school",
+    "name": "NICE"
+  }
+},
+{
+  "type": "way",
+  "id": 209859224,
+  "center": {
+    "lat": 33.6441192,
+    "lon": 72.9978725
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Nust Medical Center"
+  }
+},
+{
+  "type": "way",
+  "id": 209972583,
+  "center": {
+    "lat": 33.6361197,
+    "lon": 72.9906956
+  },
+  "tags": {
+    "amenity": "university",
+    "building": "school",
+    "name": "SMME workshop"
+  }
+},
+{
+  "type": "way",
+  "id": 210059239,
+  "center": {
+    "lat": 33.7219358,
+    "lon": 73.0222902
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Service Road E8/E9",
+    "amenity": "university",
+    "building": "public",
+    "generator:source": "solar",
+    "level": "2",
+    "name": "National Defence University",
+    "power": "generator"
+  }
+},
+{
+  "type": "way",
+  "id": 212033242,
+  "center": {
+    "lat": 33.6564596,
+    "lon": 73.0164460
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:housenumber": "FAST University, 3 A.K. Brohi Road, H-11/4 H 11/4 H-11, Islamabad, Pakistan",
+    "addr:street": "FAST University, 3 A.K. Brohi Road, H-11/4 H 11/4 H-11, Islamabad, Pakistan",
+    "amenity": "university",
+    "education": "university",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "FAST - National University of Computer and Emerging Sciences, Islamabad",
+    "website": "https://isb.nu.edu.pk/"
+  }
+},
+{
+  "type": "way",
+  "id": 229815093,
+  "center": {
+    "lat": 33.6155931,
+    "lon": 73.0806386
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "cardiology",
+    "name": "Rawalpindi Institute of Cardiology",
+    "wikidata": "Q14956839",
+    "wikipedia": "en:Rawalpindi Institute of Cardiology"
+  }
+},
+{
+  "type": "way",
+  "id": 230098290,
+  "center": {
+    "lat": 33.5812680,
+    "lon": 73.0460561
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "AFPGMI"
+  }
+},
+{
+  "type": "way",
+  "id": 230405318,
+  "center": {
+    "lat": 33.6169236,
+    "lon": 72.9724526
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:place": "Sector I-14",
+    "addr:postcode": "45210",
+    "addr:street": "Main Road I-14",
+    "amenity": "university",
+    "layer": "1",
+    "name": "Riphah International University",
+    "phone": "+92 51 844 6000-7",
+    "website": "https://www.riphah.edu.pk/"
+  }
+},
+{
+  "type": "way",
+  "id": 230405376,
+  "center": {
+    "lat": 33.5542000,
+    "lon": 73.0806970
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Attock Hospital (Ptv) Limited"
+  }
+},
+{
+  "type": "way",
+  "id": 230792242,
+  "center": {
+    "lat": 33.6002652,
+    "lon": 73.0335362
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Qasim Market"
+  }
+},
+{
+  "type": "way",
+  "id": 230792274,
+  "center": {
+    "lat": 33.6034495,
+    "lon": 73.0290527
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Hassan Clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 230792287,
+  "center": {
+    "lat": 33.6040541,
+    "lon": 73.0242747
+  },
+  "tags": {
+    "addr:city": "New Awan Town",
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Valley Clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 230792289,
+  "center": {
+    "lat": 33.6039470,
+    "lon": 73.0245684
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Maryam Mamorial Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 231200602,
+  "center": {
+    "lat": 33.6224015,
+    "lon": 72.9540623
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "layer": "-1",
+    "name": "Daewoo Express Terminal",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 231202008,
+  "center": {
+    "lat": 33.6038210,
+    "lon": 73.0246884
+  },
+  "tags": {
+    "addr:city": "New Awan Town",
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Nusrat Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 231202009,
+  "center": {
+    "lat": 33.6040853,
+    "lon": 73.0240254
+  },
+  "tags": {
+    "addr:city": "New Awan Town",
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Azmat Rashid"
+  }
+},
+{
+  "type": "way",
+  "id": 231288591,
+  "center": {
+    "lat": 33.5592305,
+    "lon": 73.0879948
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Grand Trunk Road",
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Al Syed Hospital Kidney Center",
+    "opening_hours": "Mo-Sa 12:00-16:00"
+  }
+},
+{
+  "type": "way",
+  "id": 231288593,
+  "center": {
+    "lat": 33.5586435,
+    "lon": 73.0893861
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Basharat Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 231296885,
+  "center": {
+    "lat": 33.6145797,
+    "lon": 72.9958775
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Amjad Medical Center"
+  }
+},
+{
+  "type": "way",
+  "id": 231429556,
+  "center": {
+    "lat": 33.5819070,
+    "lon": 73.0451511
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Fruit and Vegetable"
+  }
+},
+{
+  "type": "way",
+  "id": 231879280,
+  "center": {
+    "lat": 33.5847496,
+    "lon": 73.0834288
+  },
+  "tags": {
+    "name": "عسکری 2",
+    "name:ar": "عسكري 2",
+    "name:en": "Askari 2",
+    "name:hi": "अस्करी 2",
+    "name:ur": "عسکری 2",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 235084098,
+  "center": {
+    "lat": 33.6250779,
+    "lon": 72.9730323
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:fr": "Islamabad",
+    "addr:city:pa": "ਇਸਲਾਮਾਬਾਦ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:postcode": "45210",
+    "addr:street": "سروس روڈ",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;psychiatry;chiropractic;orthopaedics;emergency;gynaecology;radiology;surgery;oncology",
+    "name": "Quaid-e-Azam International Hospital",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 235485422,
+  "center": {
+    "lat": 33.5512284,
+    "lon": 72.8269006
+  },
+  "tags": {
+    "addr:city": "Fateh Jang",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "1",
+    "addr:street": "Airport Avenue",
+    "aeroway": "aerodrome",
+    "barrier": "wall",
+    "ele": "537",
+    "iata": "ISB",
+    "icao": "OPIS",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "internet_access:ssid": "PCAA Public Wi-Fi",
+    "name": "اسلام آباد بین الاقوامی ہوائی اڈا",
+    "name:ar": "مطار إسلام آباد غاندارا الدولي",
+    "name:en": "Islamabad International Airport",
+    "name:fa": "فرودگاه بین‌المللی اسلام‌آباد",
+    "name:hi": "इस्लामाबाद अंतर्राष्ट्रीय हवाई अड्डा",
+    "name:ml": "ഇസ്ലാമാബാദ് അന്താരാഷ്ട്ര വിമാനത്താവളം",
+    "name:ur": "اسلام آباد بین الاقوامی ہوائی اڈہ‎",
+    "note": "opening 3 May 2018",
+    "operator": "Civil Aviation Authority",
+    "operator:type": "government",
+    "wikidata": "Q1190316"
+  }
+},
+{
+  "type": "way",
+  "id": 236166896,
+  "center": {
+    "lat": 33.5895387,
+    "lon": 73.0594517
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Hearts International"
+  }
+},
+{
+  "type": "way",
+  "id": 238271176,
+  "center": {
+    "lat": 33.6070014,
+    "lon": 73.0144948
+  },
+  "tags": {
+    "name": "Rafay",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 244848174,
+  "center": {
+    "lat": 33.7159319,
+    "lon": 73.0855737
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Melody Market"
+  }
+},
+{
+  "type": "way",
+  "id": 254988015,
+  "center": {
+    "lat": 33.6671035,
+    "lon": 73.0507066
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "NAZIR LIBRARY, NUML",
+    "phone": "051-9265100-50",
+    "website": "https://numl.edu.pk/Library12.aspx"
+  }
+},
+{
+  "type": "way",
+  "id": 255872308,
+  "center": {
+    "lat": 33.5819897,
+    "lon": 73.0992988
+  },
+  "tags": {
+    "name": "جان کالونی",
+    "name:en": "Jan Colony",
+    "name:ur": "جان کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 258756685,
+  "center": {
+    "lat": 33.6010695,
+    "lon": 73.0634012
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "Akbar Market"
+  }
+},
+{
+  "type": "way",
+  "id": 260274365,
+  "center": {
+    "lat": 33.6868972,
+    "lon": 73.1386525
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "check_date": "2025-11-19",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "name": "NIH"
+  }
+},
+{
+  "type": "way",
+  "id": 260973312,
+  "center": {
+    "lat": 33.5983113,
+    "lon": 73.1294433
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "Gulzaar e Quaid Market"
+  }
+},
+{
+  "type": "way",
+  "id": 260976766,
+  "center": {
+    "lat": 33.5904021,
+    "lon": 73.1325132
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "AECHS Main Market (Civic Centre)"
+  }
+},
+{
+  "type": "way",
+  "id": 263457301,
+  "center": {
+    "lat": 33.7252034,
+    "lon": 73.0727365
+  },
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "name": "FM Dental Clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 263743852,
+  "center": {
+    "lat": 33.6237072,
+    "lon": 73.0681904
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Gold Point Shopping Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 263829331,
+  "center": {
+    "lat": 33.6324354,
+    "lon": 73.1223103
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Rawal Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 263922691,
+  "center": {
+    "lat": 33.6446906,
+    "lon": 73.1705940
+  },
+  "tags": {
+    "addr:city": "Alipur",
+    "addr:street": "Lehtrar Road",
+    "amenity": "hospital",
+    "building": "yes",
+    "name": "Islamabad Medical Complex"
+  }
+},
+{
+  "type": "way",
+  "id": 263938546,
+  "center": {
+    "lat": 33.6261548,
+    "lon": 73.0534519
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "TB Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 268117265,
+  "center": {
+    "lat": 33.7457612,
+    "lon": 72.8172680
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Civil Hospital Taxila"
+  }
+},
+{
+  "type": "way",
+  "id": 268121695,
+  "center": {
+    "lat": 33.7448575,
+    "lon": 72.8016189
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Christian Hospital Taxila"
+  }
+},
+{
+  "type": "way",
+  "id": 297244261,
+  "center": {
+    "lat": 33.6826667,
+    "lon": 73.0600817
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Street 5",
+    "amenity": "university",
+    "name": "Women Institute of Science and Humanities (WISH)",
+    "operator": "Punjab University"
+  }
+},
+{
+  "type": "way",
+  "id": 361766392,
+  "center": {
+    "lat": 33.6853460,
+    "lon": 73.1405171
+  },
+  "tags": {
+    "addr:city": "چک شہزاد",
+    "addr:street": "پارک روڈ",
+    "amenity": "university",
+    "check_date": "2026-06-14",
+    "name": "National Institute of Health",
+    "name:ar": "المعهد الوطني للصحة",
+    "name:ur": "قومی ادارہ صحت",
+    "short_name": "NIH",
+    "vaccination": "poliomyelitis",
+    "website": "https://www.nih.org.pk/",
+    "wikidata": "Q6973660",
+    "wikipedia": "en:National Institute of Health, Islamabad"
+  }
+},
+{
+  "type": "way",
+  "id": 364612380,
+  "center": {
+    "lat": 33.5479386,
+    "lon": 73.1839915
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "MAJU University",
+    "name:en": "Cust University"
+  }
+},
+{
+  "type": "way",
+  "id": 365469332,
+  "center": {
+    "lat": 33.5835990,
+    "lon": 73.1024527
+  },
+  "tags": {
+    "name": "ایوب کالونی",
+    "name:ar": "أيوب كلوني",
+    "name:en": "Ayub Colony",
+    "name:hi": "अयूब कॉलोनी",
+    "name:ur": "ایوب کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 374254985,
+  "center": {
+    "lat": 33.6420508,
+    "lon": 73.0420246
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "I-10/1",
+    "name": "CDA Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 377882378,
+  "center": {
+    "lat": 33.6223583,
+    "lon": 73.0614279
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "commercial",
+    "name": "Bunni Market"
+  }
+},
+{
+  "type": "way",
+  "id": 386960869,
+  "center": {
+    "lat": 33.6298871,
+    "lon": 73.0420773
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "Pirwadhai Mor Bus Station",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 391947342,
+  "center": {
+    "lat": 33.6640472,
+    "lon": 72.9959488
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:postcode": "44000",
+    "addr:street": "اسٹریٹ 8",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "ویل میڈ ہسپتال",
+    "name:en": "Well Med Hospital",
+    "name:ur": "ویل میڈ ہسپتال",
+    "operator": "ڈاکٹر شعیب حمید",
+    "operator:en": "Dr. Shoaib Hameed",
+    "operator:ur": "ڈاکٹر شعیب حمید"
+  }
+},
+{
+  "type": "way",
+  "id": 407719491,
+  "center": {
+    "lat": 33.6441999,
+    "lon": 72.9922428
+  },
+  "tags": {
+    "addr:city": "islamabad",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "Sector H 12",
+    "addr:street": "kashmir highway",
+    "amenity": "university",
+    "education": "qualification",
+    "institute": "NUST",
+    "internet_access": "yes",
+    "name": "قومی جامعہ برائے سائنس و ٹیکنالوجی",
+    "name:en": "National University of Sciences and Technology (NUST)",
+    "name:hi": "राष्ट्रीय विज्ञान एवं प्रौद्योगिकी विश्वविद्यालय",
+    "name:ur": "قومی جامعہ برائے سائنس و ٹیکنالوجی",
+    "technology": "engineering",
+    "university": "institute",
+    "website": "https://www.nust.edu.pk/",
+    "wikidata": "Q3696003",
+    "wikipedia": "en:National University of Sciences & Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 432916133,
+  "center": {
+    "lat": 33.6208147,
+    "lon": 73.0017000
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Social Security Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 436944674,
+  "center": {
+    "lat": 33.6284240,
+    "lon": 73.0108858
+  },
+  "tags": {
+    "amenity": "university",
+    "landuse": "education",
+    "name": "National University Of Technology (NUTECH)"
+  }
+},
+{
+  "type": "way",
+  "id": 455310160,
+  "center": {
+    "lat": 33.6587911,
+    "lon": 73.0707936
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "Usmania Market",
+    "opening_hours": "07:00-22:00"
+  }
+},
+{
+  "type": "way",
+  "id": 460564167,
+  "center": {
+    "lat": 33.6627324,
+    "lon": 73.0700880
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "Darbar Market"
+  }
+},
+{
+  "type": "way",
+  "id": 460572406,
+  "center": {
+    "lat": 33.6683204,
+    "lon": 73.0660150
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "yes",
+    "name": "Abu Huraira Market"
+  }
+},
+{
+  "type": "way",
+  "id": 472380415,
+  "center": {
+    "lat": 33.7078937,
+    "lon": 73.0498666
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:ar": "إسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:ks": "اِسلام آبادٖ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ps": "اسلام آباد",
+    "addr:city:sd": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:street": "Nazim ud Din Road",
+    "building": "yes",
+    "height": "30",
+    "layer": "-2",
+    "name": "The Centaurus Mall",
+    "operator": "Sardar Yasir Illyas",
+    "payment:cash": "yes",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 472383520,
+  "center": {
+    "lat": 33.7078937,
+    "lon": 73.0498666
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "4",
+    "layer": "-1",
+    "name": "The Centaurus Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 476484646,
+  "center": {
+    "lat": 33.5924667,
+    "lon": 73.0658643
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Jhanda Chi Chi Road",
+    "amenity": "hospital",
+    "building": "hospital",
+    "name": "Jinnah Memorial Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 498512155,
+  "center": {
+    "lat": 33.5612789,
+    "lon": 73.0713395
+  },
+  "tags": {
+    "addr:city": "Rawalpindi City",
+    "addr:street": "Main parking Road",
+    "amenity": "university",
+    "name": "Foundation University Rawalpindi Campus"
+  }
+},
+{
+  "type": "way",
+  "id": 498544197,
+  "center": {
+    "lat": 33.6409822,
+    "lon": 73.0778168
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Iran Road",
+    "amenity": "university",
+    "name": "Barani Institute of Information Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 498798721,
+  "center": {
+    "lat": 33.6308926,
+    "lon": 73.0730238
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:street": "ایران روڈ",
+    "building": "yes",
+    "name": "راولپنڈی شاپنگ مال",
+    "name:en": "Rawalpindi Shopping Mall",
+    "name:ur": "راولپنڈی شاپنگ مال",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 498929197,
+  "center": {
+    "lat": 33.6885808,
+    "lon": 73.1497859
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Isolation Hospital and Infectious Treatment Center (IHITC)"
+  }
+},
+{
+  "type": "way",
+  "id": 498938188,
+  "center": {
+    "lat": 33.5932356,
+    "lon": 72.9332907
+  },
+  "tags": {
+    "boundary": "administrative",
+    "name": "آئ-16",
+    "name:ar": "آي-16",
+    "name:en": "I-16",
+    "name:ur": "آئ-16",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 498938236,
+  "center": {
+    "lat": 33.6250744,
+    "lon": 72.9167795
+  },
+  "tags": {
+    "boundary": "administrative",
+    "construction": "residential",
+    "landuse": "residential",
+    "name": "جی-16",
+    "name:ar": "جي-16",
+    "name:de": "G-16",
+    "name:en": "G-16",
+    "name:es": "G-16",
+    "name:ur": "جی-16",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 498938267,
+  "center": {
+    "lat": 33.6305638,
+    "lon": 72.9242449
+  },
+  "tags": {
+    "boundary": "administrative",
+    "name": "جی-15",
+    "name:ar": "جي-15",
+    "name:de": "G-15",
+    "name:en": "G-15",
+    "name:es": "G-15",
+    "name:hi": "जी-15",
+    "name:ur": "جی-15",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 498938268,
+  "center": {
+    "lat": 33.6402099,
+    "lon": 72.9165809
+  },
+  "tags": {
+    "boundary": "administrative",
+    "name": "F15/1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 550213541,
+  "center": {
+    "lat": 33.6844644,
+    "lon": 72.9880046
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Olympus Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 557958356,
+  "center": {
+    "lat": 33.6831418,
+    "lon": 72.9898654
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:fr": "Islamabad",
+    "addr:city:pa": "ਇਸਲਾਮਾਬਾਦ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "The MOI Mall",
+    "addr:postcode": "44000",
+    "addr:street": "Hilal Road, F-11 Markaz",
+    "air_conditioning": "yes",
+    "building": "yes",
+    "name": "The MOI Mall",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "+923473346926",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 558024269,
+  "center": {
+    "lat": 33.6854775,
+    "lon": 72.9858451
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Tuck Shop"
+  }
+},
+{
+  "type": "way",
+  "id": 560495163,
+  "center": {
+    "lat": 33.6896972,
+    "lon": 72.9755680
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Golra Hospital",
+    "name:ur": "گولڑہ ہسپتال"
+  }
+},
+{
+  "type": "way",
+  "id": 562144509,
+  "center": {
+    "lat": 33.6877919,
+    "lon": 73.2304353
+  },
+  "tags": {
+    "name": "بحریہ انکلیو",
+    "name:en": "Bahria Enclave",
+    "name:ur": "بحریہ انکلیو",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 595938846,
+  "center": {
+    "lat": 33.7272337,
+    "lon": 73.1200885
+  },
+  "tags": {
+    "name": "ڈپلومیٹک انکلیو",
+    "name:ar": "المنطقة الدبلوماسية",
+    "name:de": "Diplomatische Enklave",
+    "name:en": "Diplomatic Enclave",
+    "name:es": "Enclave Diplomático",
+    "name:fr": "Enclave Diplomatique",
+    "name:ur": "ڈپلومیٹک انکلیو",
+    "place": "neighbourhood",
+    "wikidata": "Q21244942",
+    "wikipedia": "en:Diplomatic Enclave, Islamabad"
+  }
+},
+{
+  "type": "way",
+  "id": 672221326,
+  "center": {
+    "lat": 33.6454912,
+    "lon": 73.1798926
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Al Harmain Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 672221749,
+  "center": {
+    "lat": 33.6450878,
+    "lon": 73.1794389
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Khan Zaman Shopping Center",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 686205092,
+  "center": {
+    "lat": 33.5986082,
+    "lon": 73.0503198
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "amenity": "hospital",
+    "name": "Cantonment Board Gen Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 687947027,
+  "center": {
+    "lat": 33.5544863,
+    "lon": 73.0554005
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Sunday Bazar"
+  }
+},
+{
+  "type": "way",
+  "id": 707559471,
+  "center": {
+    "lat": 33.7247534,
+    "lon": 73.0843423
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro Bus Terminal Parade Ground",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559472,
+  "center": {
+    "lat": 33.7346737,
+    "lon": 73.0925610
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "layer": "1",
+    "name": "Metro Bus Terminal Pak Secretariat",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559475,
+  "center": {
+    "lat": 33.7214993,
+    "lon": 73.0781189
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro Bus Terminal Shaheed-E-Millat",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559476,
+  "center": {
+    "lat": 33.7180384,
+    "lon": 73.0714923
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "layer": "1",
+    "name": "Metro Bus Terminal 7th Avenue",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559477,
+  "center": {
+    "lat": 33.7116557,
+    "lon": 73.0592990
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro Bus Terminal Stock Exchange",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559479,
+  "center": {
+    "lat": 33.7058830,
+    "lon": 73.0482906
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "PIMS Metro Bus Station",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 707559480,
+  "center": {
+    "lat": 33.7023419,
+    "lon": 73.0415053
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro Bus Terminal Katchery",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559481,
+  "center": {
+    "lat": 33.6957664,
+    "lon": 73.0385665
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro Bus Terminal Ibn-e-Sina",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559482,
+  "center": {
+    "lat": 33.6898123,
+    "lon": 73.0430386
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "layer": "-1",
+    "name": "Metro bus stand Islamabad",
+    "network": "Metro Bus Terminal Chaman",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559483,
+  "center": {
+    "lat": 33.6846199,
+    "lon": 73.0475558
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "layer": "-1",
+    "name": "Metro Bus Terminal Peshawar Mor",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559484,
+  "center": {
+    "lat": 33.6755449,
+    "lon": 73.0544806
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro Bus Terminal Faiz Ahmed Faiz",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559485,
+  "center": {
+    "lat": 33.6690244,
+    "lon": 73.0593886
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro Bus Terminal Khyban-e-Johar",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559486,
+  "center": {
+    "lat": 33.6607770,
+    "lon": 73.0656043
+  },
+  "tags": {
+    "building": "yes",
+    "layer": "1",
+    "name": "Metro Bus Terminal Photohar",
+    "network": "Saddar-Secretriat",
+    "operator": "Punjab",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559487,
+  "center": {
+    "lat": 33.6565014,
+    "lon": 73.0720425
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro Bus Terminal IJP",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559488,
+  "center": {
+    "lat": 33.6612631,
+    "lon": 73.0830340
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro Bus Terminal Faizabad",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559495,
+  "center": {
+    "lat": 33.5995232,
+    "lon": 73.0626625
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro bus Mareer Chowk station",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 707559496,
+  "center": {
+    "lat": 33.5937820,
+    "lon": 73.0561506
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "name": "Metro Bus Saddar station",
+    "public_transport": "station",
+    "trolleybus": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 722409632,
+  "center": {
+    "lat": 33.6157167,
+    "lon": 73.0565800
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Mochi Bazar"
+  }
+},
+{
+  "type": "way",
+  "id": 722409635,
+  "center": {
+    "lat": 33.6152282,
+    "lon": 73.0620568
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Lunda Bazar"
+  }
+},
+{
+  "type": "way",
+  "id": 722409637,
+  "center": {
+    "lat": 33.6147703,
+    "lon": 73.0554854
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Raja Bazar"
+  }
+},
+{
+  "type": "way",
+  "id": 722409639,
+  "center": {
+    "lat": 33.6145287,
+    "lon": 73.0510754
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Ganj Mandi"
+  }
+},
+{
+  "type": "way",
+  "id": 722409640,
+  "center": {
+    "lat": 33.6123786,
+    "lon": 73.0571375
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Bara Bazar"
+  }
+},
+{
+  "type": "way",
+  "id": 780155219,
+  "center": {
+    "lat": 33.6131907,
+    "lon": 73.0547630
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "yes",
+    "bus": "yes",
+    "name": "Fawara Chowk Bus Stop",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 780155232,
+  "center": {
+    "lat": 33.6066273,
+    "lon": 73.0624553
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:postcode": "46000",
+    "addr:street": "Liaqat Road",
+    "amenity": "university",
+    "name": "National College of Arts"
+  }
+},
+{
+  "type": "way",
+  "id": 780155233,
+  "center": {
+    "lat": 33.6120910,
+    "lon": 73.0220459
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "building": "commercial",
+    "name": "Pasban Market"
+  }
+},
+{
+  "type": "way",
+  "id": 788652967,
+  "center": {
+    "lat": 33.5939323,
+    "lon": 73.0558104
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:postcode": "46000",
+    "addr:street": "Murree Road",
+    "building": "commercial",
+    "building:levels": "2",
+    "name": "Zarkon Plaza",
+    "operator": "Zarkon Group",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:mastercard": "yes",
+    "payment:visa": "yes",
+    "phone": "(051) 5584444",
+    "shop": "mall",
+    "website": "https://www.zarkongroup.com"
+  }
+},
+{
+  "type": "way",
+  "id": 788652975,
+  "center": {
+    "lat": 33.5956249,
+    "lon": 73.0534770
+  },
+  "tags": {
+    "building": "yes",
+    "building:levels": "7",
+    "name": "Rania Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 788652976,
+  "center": {
+    "lat": 33.5956457,
+    "lon": 73.0518858
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Pehchan Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 788653007,
+  "center": {
+    "lat": 33.5880647,
+    "lon": 73.0710110
+  },
+  "tags": {
+    "name": "پولیس لائنز",
+    "name:en": "Police Lines",
+    "name:hi": "पुलिस लाइंस",
+    "name:ur": "پولیس لائنز",
+    "operator:type": "government",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 810454622,
+  "center": {
+    "lat": 33.6037536,
+    "lon": 73.0482948
+  },
+  "tags": {
+    "building": "train_station",
+    "name": "راولپنڈی ریلوے اسٹیشن",
+    "name:en": "Rawalpindi Railway Station",
+    "name:hi": "रावलपिंडी रेलवे स्टेशन",
+    "name:ur": "راولپنڈی ریلوے اسٹیشن",
+    "network": "Pakistan",
+    "operator": "Pakistan Railway",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "RWP",
+    "train": "yes",
+    "wikidata": "Q7296934",
+    "wikipedia": "en:Rawalpindi Railway Station"
+  }
+},
+{
+  "type": "way",
+  "id": 833358961,
+  "center": {
+    "lat": 33.6185713,
+    "lon": 73.0726405
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Leprosy Hospital Rawalpindi"
+  }
+},
+{
+  "type": "way",
+  "id": 871674793,
+  "center": {
+    "lat": 33.6626423,
+    "lon": 73.0270170
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:street": "سری نگر روڈ",
+    "amenity": "university",
+    "name": "بین الاقوامی اسلامی یونیورسٹی",
+    "name:ar": "الجامعة الإسلامية العالمية",
+    "name:de": "Internationale Islamische Universität, Islamabad",
+    "name:en": "International Islamic University, Islamabad",
+    "name:es": "Universidad Islámica Internacional, Islamabad",
+    "name:hi": "अंतर्राष्ट्रीय इस्लामी विश्वविद्यालय, इस्लामाबाद",
+    "name:pnb": "بین الاقوامی اسلامی یونیورسٹی",
+    "name:ps": "د اسلام آباد نړيوال اسلامي پوهنتون",
+    "name:ur": "بین الاقوامی اسلامی یونیورسٹی",
+    "operator": "حکومت پاکستان",
+    "operator:type": "public",
+    "wikidata": "Q3918518",
+    "wikipedia": "en:International Islamic University, Islamabad"
+  }
+},
+{
+  "type": "way",
+  "id": 960731710,
+  "center": {
+    "lat": 33.7257132,
+    "lon": 72.8205753
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "HITEC University Taxila",
+    "wikidata": "Q5629800",
+    "wikimedia_commons": "Category:HITEC University, Taxila",
+    "wikipedia": "en:HITEC University"
+  }
+},
+{
+  "type": "way",
+  "id": 974914718,
+  "center": {
+    "lat": 33.6124699,
+    "lon": 72.9599328
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-14/2",
+    "name:ar": "آئی-14/2",
+    "name:en": "I-14/2",
+    "name:ur": "آئی-14/2",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 974914719,
+  "center": {
+    "lat": 33.6046898,
+    "lon": 72.9656515
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-14/1",
+    "name:ar": "آئی-14/1",
+    "name:en": "I-14/1",
+    "name:ur": "آئی-14/1",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 974939238,
+  "center": {
+    "lat": 33.6079846,
+    "lon": 72.9722923
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-14/4",
+    "name:en": "I-14/4",
+    "name:ur": "آئی-14/4",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 974954166,
+  "center": {
+    "lat": 33.6166968,
+    "lon": 72.9700670
+  },
+  "tags": {
+    "name": "I-14/3",
+    "place": "quarter"
+  }
+},
+{
+  "type": "way",
+  "id": 978731853,
+  "center": {
+    "lat": 33.6118235,
+    "lon": 72.9675745
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:fr": "Islamabad",
+    "addr:city:pa": "ਇਸਲਾਮਾਬਾਦ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "Markaz A",
+    "addr:postcode": "45210",
+    "addr:street": "Main Road I-14",
+    "amenity": "marketplace",
+    "name": "I-14 Markaz",
+    "operator": "CDA"
+  }
+},
+{
+  "type": "way",
+  "id": 978731854,
+  "center": {
+    "lat": 33.6107824,
+    "lon": 72.9678626
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:city:en": "Islamabad",
+    "addr:city:fr": "Islamabad",
+    "addr:city:pa": "ਇਸਲਾਮਾਬਾਦ",
+    "addr:city:pnb": "اسلام آباد",
+    "addr:city:ur": "اسلام آباد",
+    "addr:housenumber": "Markaz B",
+    "addr:postcode": "45210",
+    "addr:street": "Main Road I-14",
+    "amenity": "marketplace",
+    "name": "I-14 Markaz",
+    "operator": "CDA"
+  }
+},
+{
+  "type": "way",
+  "id": 980560052,
+  "center": {
+    "lat": 33.5864929,
+    "lon": 72.9304635
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-16/1",
+    "name:ar": "آئی-16/1",
+    "name:en": "I-16/1",
+    "name:ur": "آئی-16/1",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 980560053,
+  "center": {
+    "lat": 33.5905743,
+    "lon": 72.9390557
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-16/4",
+    "name:ar": "آئی-16/4",
+    "name:en": "I-16/4",
+    "name:ur": "آئی-16/4",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 980560054,
+  "center": {
+    "lat": 33.5949541,
+    "lon": 72.9265568
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-16/2",
+    "name:ar": "آئی-16/2",
+    "name:en": "I-16/2",
+    "name:ur": "آئی-16/2",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 980560055,
+  "center": {
+    "lat": 33.5990608,
+    "lon": 72.9342046
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-16/3",
+    "name:ar": "آئی-16/3",
+    "name:en": "I-16/3",
+    "name:ur": "آئی-16/3",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 985794665,
+  "center": {
+    "lat": 33.7456558,
+    "lon": 73.1385025
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "QAU School of Law",
+    "operator:en": "Quaid-e-Azam University",
+    "operator:ur": "قائداعظم یونیورسٹی"
+  }
+},
+{
+  "type": "way",
+  "id": 990857006,
+  "center": {
+    "lat": 33.6326187,
+    "lon": 72.9230726
+  },
+  "tags": {
+    "addr:city": "اسلام آباد",
+    "addr:street": "مین روڈ 1",
+    "amenity": "marketplace",
+    "building": "commercial",
+    "layer": "1",
+    "name": "جی-15 مرکز",
+    "name:en": "G-15 Markaz",
+    "name:es": "Markaz G-15",
+    "name:ur": "جی-15 مرکز"
+  }
+},
+{
+  "type": "way",
+  "id": 993878019,
+  "center": {
+    "lat": 33.6124803,
+    "lon": 73.0659333
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Umer Road",
+    "building": "yes",
+    "name": "Mall Of Pindi",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 993889288,
+  "center": {
+    "lat": 33.6415229,
+    "lon": 73.0758800
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "6th Road",
+    "building": "yes",
+    "name": "MIDWAY SHOPPING CENTRE",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 995895934,
+  "center": {
+    "lat": 33.5600107,
+    "lon": 73.0919349
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Grand Trunk Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Al-Shifa Eye Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 996254508,
+  "center": {
+    "lat": 33.5661997,
+    "lon": 73.1298696
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "شفیع انٹرنیشنل ہسپتال",
+    "name:en": "Shaafi International Hospital",
+    "name:ur": "شفیع انٹرنیشنل ہسپتال"
+  }
+},
+{
+  "type": "way",
+  "id": 998136388,
+  "center": {
+    "lat": 33.5523248,
+    "lon": 73.0954809
+  },
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Fauji Foundation Hospital",
+    "name:en": "Fauji Foundation Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1072196600,
+  "center": {
+    "lat": 33.6081141,
+    "lon": 72.9533284
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-15/3",
+    "name:ar": "آئی-15/3",
+    "name:en": "I-15/3",
+    "name:ur": "آئی-15/3",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1072196601,
+  "center": {
+    "lat": 33.6012380,
+    "lon": 72.9585978
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-15/4",
+    "name:en": "I-15/4",
+    "name:ur": "آئی  پندرہ چار",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1072196603,
+  "center": {
+    "lat": 33.5956770,
+    "lon": 72.9492092
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-15/1",
+    "name:en": "I-15/1",
+    "name:ur": "آئی  پندرہ ایک",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1072196604,
+  "center": {
+    "lat": 33.6040279,
+    "lon": 72.9445085
+  },
+  "tags": {
+    "addr:postcode": "45210",
+    "name": "I-15/2",
+    "name:en": "I-15/2",
+    "name:ur": "آئی پندرہ دو",
+    "place": "quarter",
+    "postal_code": "45210",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1082902683,
+  "center": {
+    "lat": 33.6080198,
+    "lon": 72.9532511
+  },
+  "tags": {
+    "name": "I-15/3",
+    "name:ur": "آئی پندرہ تین",
+    "place": "quarter",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1084937959,
+  "center": {
+    "lat": 33.6552050,
+    "lon": 72.9719309
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Auto Repair Market"
+  }
+},
+{
+  "type": "way",
+  "id": 1085905902,
+  "center": {
+    "lat": 33.6514933,
+    "lon": 73.0734979
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Pandora"
+  }
+},
+{
+  "type": "way",
+  "id": 1085905913,
+  "center": {
+    "lat": 33.6720741,
+    "lon": 72.9914188
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Adnan Market"
+  }
+},
+{
+  "type": "way",
+  "id": 1134215786,
+  "center": {
+    "lat": 33.6827191,
+    "lon": 72.8270635
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Winston Mall & Residencia",
+    "shop": "mall",
+    "website": "https://winstonmall.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1134216136,
+  "center": {
+    "lat": 33.6845667,
+    "lon": 72.8253749
+  },
+  "tags": {
+    "building": "commercial",
+    "height": "120",
+    "levels": "30",
+    "name": "J7 Emporium",
+    "shop": "mall",
+    "website": "https://j7emporium.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1134216137,
+  "center": {
+    "lat": 33.6834327,
+    "lon": 72.8260169
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Capital Square",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1147076468,
+  "center": {
+    "lat": 33.5554356,
+    "lon": 73.1700999
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Kisaan Mandi"
+  }
+},
+{
+  "type": "way",
+  "id": 1147076469,
+  "center": {
+    "lat": 33.5766060,
+    "lon": 73.1515174
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "PWD Jummah Bazaar"
+  }
+},
+{
+  "type": "way",
+  "id": 1157424465,
+  "center": {
+    "lat": 33.6591436,
+    "lon": 72.8582626
+  },
+  "tags": {
+    "building": "commercial",
+    "building:levels": "5",
+    "building:levels:underground": "1",
+    "name": "J7 Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 1159464259,
+  "center": {
+    "lat": 33.6474457,
+    "lon": 73.1576618
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "shed",
+    "bus": "yes",
+    "image": "https://drive.google.com/file/d/1L3vPK910h0sUXj9cKaF_WHa5_OcFiJig/view?usp=sharing",
+    "name": "Bus stand",
+    "operator": "University Staff(Driver)",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1159464261,
+  "center": {
+    "lat": 33.6472907,
+    "lon": 73.1576961
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "shed",
+    "bus": "yes",
+    "image": "https://drive.google.com/file/d/1L3vPK910h0sUXj9cKaF_WHa5_OcFiJig/view?usp=sharing",
+    "name": "Bus stand",
+    "operator": "University staff",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1159562650,
+  "center": {
+    "lat": 33.6040675,
+    "lon": 72.9444328
+  },
+  "tags": {
+    "name": "I-15/2",
+    "place": "quarter",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1279575386,
+  "center": {
+    "lat": 33.6352278,
+    "lon": 72.9813563
+  },
+  "tags": {
+    "name": "F Block, Paris City",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1298545883,
+  "center": {
+    "lat": 33.6081656,
+    "lon": 72.8736662
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Faisal Town Phase 1 - F18",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 1309658628,
+  "center": {
+    "lat": 33.6824772,
+    "lon": 73.0543935
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "علامہ اقبال اوپن یونیورسٹی",
+    "name:ar": "جامعة العلامة إقبال المفتوحة",
+    "name:en": "Allama Iqbal Open University",
+    "name:ur": "علامہ اقبال اوپن یونیورسٹی",
+    "wikidata": "Q3694529",
+    "wikipedia": "ur:علامہ اقبال اوپن یونیورسٹی"
+  }
+},
+{
+  "type": "way",
+  "id": 1309658629,
+  "center": {
+    "lat": 33.6748699,
+    "lon": 73.0637893
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Preston University Islamabad"
+  }
+},
+{
+  "type": "way",
+  "id": 1341278990,
+  "center": {
+    "lat": 33.6956469,
+    "lon": 73.0556282
+  },
+  "tags": {
+    "name": "مسکین کالونی",
+    "name:en": "Miskeem Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1341278991,
+  "center": {
+    "lat": 33.6942583,
+    "lon": 73.0542307
+  },
+  "tags": {
+    "name": "مشرف کالونی",
+    "name:en": "Musharraff Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1341278992,
+  "center": {
+    "lat": 33.6911827,
+    "lon": 73.0511455
+  },
+  "tags": {
+    "name": "ہنسا کالونی",
+    "name:en": "Hansa Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1341278993,
+  "center": {
+    "lat": 33.6941543,
+    "lon": 73.0482664
+  },
+  "tags": {
+    "name": "جے سالک کالونی",
+    "name:en": "J Salik Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1375600682,
+  "center": {
+    "lat": 33.6555223,
+    "lon": 72.9931237
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "bus_station",
+    "bus": "yes",
+    "name": "NUST Metro Bus Area",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1422594284,
+  "center": {
+    "lat": 33.6141050,
+    "lon": 73.1193215
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Madni Market"
+  }
+},
+{
+  "type": "way",
+  "id": 1531420543,
+  "center": {
+    "lat": 33.6857178,
+    "lon": 73.1545888
+  },
+  "tags": {
+    "amenity": "hospital",
+    "barrier": "wall",
+    "healthcare": "hospital",
+    "name": "Isolation Hospital and Infectious Treatment Center (IHITC)"
+  }
+},
+{
+  "type": "way",
+  "id": 1570311188,
+  "center": {
+    "lat": 33.6520802,
+    "lon": 73.1541720
+  },
+  "tags": {
+    "amenity": "university",
+    "education": "university",
+    "name": "Shifa university Islamabad"
+  }
+},
+{
+  "type": "way",
+  "id": 1573604919,
+  "center": {
+    "lat": 33.6247526,
+    "lon": 73.0242737
+  },
+  "tags": {
+    "name": "Dhoke Hassu North",
+    "official_name": "Dhoke Hassu",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 1585546346,
+  "center": {
+    "lat": 33.6497541,
+    "lon": 73.1559428
+  },
+  "tags": {
+    "alt_name": "COMSATS Institute of Information Technology",
+    "amenity": "university",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "landuse": "education",
+    "name": "COMSATS University Islamabad",
+    "wikidata": "Q5013372",
+    "wikipedia": "en:COMSATS University Islamabad"
+  }
+},
+{
+  "type": "way",
+  "id": 1593441650,
+  "center": {
+    "lat": 33.5515356,
+    "lon": 73.1242153
+  },
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "gynaecology",
+    "levels": "8",
+    "name": "Medicsi Hospital",
+    "operator": "Medicsi Hospital",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "relation",
+  "id": 3094969,
+  "center": {
+    "lat": 33.5956615,
+    "lon": 73.0441680
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "landuse": "military",
+    "name": "ملٹری ہسپتال",
+    "name:ar": "المستشفى العسكري",
+    "name:en": "Military Hospital",
+    "name:ur": "ملٹری ہسپتال",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 3760704,
+  "center": {
+    "lat": 33.6211481,
+    "lon": 72.9600354
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Peshawar Road",
+    "amenity": "university",
+    "name": "College of EME, NUST",
+    "phone": "+92519278050",
+    "type": "multipolygon",
+    "website": "https://www.ceme.nust.edu.pk/",
+    "wikidata": "Q5146685"
+  }
+},
+{
+  "type": "relation",
+  "id": 13354288,
+  "center": {
+    "lat": 33.6475001,
+    "lon": 73.0826998
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:street": "Qadimi Masjid Wali Gali",
+    "amenity": "university",
+    "name": "Pir Mehr Ali Shah Arid Agriculture University",
+    "type": "multipolygon",
+    "wikidata": "Q4790314"
+  }
+},
+{
+  "type": "relation",
+  "id": 13972160,
+  "center": {
+    "lat": 33.7436018,
+    "lon": 73.1495521
+  },
+  "tags": {
+    "addr:city": "اسلام  آباد",
+    "addr:street": "Nurpur Road",
+    "amenity": "university",
+    "name": "قائداعظم یونیورسٹی",
+    "name:en": "Quaid-e-Azam University",
+    "name:hi": "क़ायद-ए-आज़म विश्वविद्यालय",
+    "name:ur": "قائداعظم یونیورسٹی",
+    "type": "multipolygon",
+    "wikidata": "Q2047109"
+  }
+},
+{
+  "type": "relation",
+  "id": 16448910,
+  "center": {
+    "lat": 33.6404835,
+    "lon": 72.9846739
+  },
+  "tags": {
+    "amenity": "university",
+    "building": "school",
+    "name": "NIT",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

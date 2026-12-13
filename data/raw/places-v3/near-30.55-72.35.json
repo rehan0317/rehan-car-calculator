@@ -1,0 +1,193 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:44:25Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2499653423,
+  "lat": 30.7654576,
+  "lon": 72.4344064,
+  "tags": {
+    "alt_name": "Pirmahal",
+    "capital": "6",
+    "name": "پیر محل",
+    "name:ar": "بير محل",
+    "name:de": "Pir Mahal",
+    "name:en": "Pir Mahal",
+    "name:es": "Pir Mahal",
+    "name:fr": "Pir Mahal",
+    "name:hi": "पीर महल",
+    "name:ja": "パー・マハール",
+    "name:pnb": "پیر محل",
+    "name:ur": "پیر محل",
+    "place": "town",
+    "population": "44219",
+    "wikidata": "Q11699498"
+  }
+},
+{
+  "type": "node",
+  "id": 2789636073,
+  "lat": 30.6290096,
+  "lon": 72.3641072,
+  "tags": {
+    "name": "سندھیلیانوالی",
+    "name:en": "Sandhilianwali",
+    "name:hi": "संधिलियाँवाली",
+    "place": "town",
+    "wikidata": "Q15275018",
+    "wikipedia": "en:Sandhilianwali"
+  }
+},
+{
+  "type": "node",
+  "id": 2789636120,
+  "lat": 30.7134695,
+  "lon": 72.3954238,
+  "tags": {
+    "name": "chak 674/15 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2916931507,
+  "lat": 30.7486408,
+  "lon": 72.4625211,
+  "tags": {
+    "name": "Chak 667/8 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9736214602,
+  "lat": 30.6071479,
+  "lon": 72.4066774,
+  "tags": {
+    "name": "Jungle Imam Shah",
+    "place": "village",
+    "population": "1333",
+    "source:population": "https://web.archive.org/web/20191114082059/https://www.pbs.gov.pk/sites/default/files/bwpsr/punjab/TOBA%20TEK%20SINGH_BLOCKWISE.pdf",
+    "source:population:date": "2017"
+  }
+},
+{
+  "type": "node",
+  "id": 9845585629,
+  "lat": 30.6414681,
+  "lon": 72.5396877,
+  "tags": {
+    "alt_name": "Chak 741/GB;Chak No. 741 GB",
+    "name": "Chak 741 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 288142110,
+  "center": {
+    "lat": 30.7487929,
+    "lon": 72.4629396
+  },
+  "tags": {
+    "name": "Chak 667/8 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 864663236,
+  "center": {
+    "lat": 30.6488624,
+    "lon": 72.5118189
+  },
+  "tags": {
+    "name": "Chak No 28",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 943128027,
+  "center": {
+    "lat": 30.7790082,
+    "lon": 72.4147171
+  },
+  "tags": {
+    "name": "Chak 320 GB",
+    "name:en": "Chak 320 GB",
+    "name:ur": "چک ٣٢٠ گ ب",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 943128031,
+  "center": {
+    "lat": 30.7519932,
+    "lon": 72.4559862
+  },
+  "tags": {
+    "name": "Chak 668/9 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 943128032,
+  "center": {
+    "lat": 30.7361742,
+    "lon": 72.5057618
+  },
+  "tags": {
+    "name": "Chak 669/10 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 943128033,
+  "center": {
+    "lat": 30.7463655,
+    "lon": 72.5229279
+  },
+  "tags": {
+    "name": "Chak 661/2 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 943128035,
+  "center": {
+    "lat": 30.7383357,
+    "lon": 72.5607318
+  },
+  "tags": {
+    "name": "Chak 667/18 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 943128036,
+  "center": {
+    "lat": 30.7250967,
+    "lon": 72.5857669
+  },
+  "tags": {
+    "name": "Nalkian Wali 5",
+    "name:en": "Nalkian Wali 5",
+    "name:ur": "نلکیاں والی 5",
+    "place": "village"
+  }
+}
+
+  ]
+}

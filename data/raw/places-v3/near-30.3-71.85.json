@@ -1,0 +1,385 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:41:19Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 251165455,
+  "lat": 30.3022528,
+  "lon": 71.9278916,
+  "tags": {
+    "capital": "5",
+    "is_in": "Pakistan, Punjab, Khanewal District",
+    "is_in:district": "Khanewal",
+    "name": "خانیوال",
+    "name:ar": "خانیوال",
+    "name:de": "Khanewal",
+    "name:en": "Khanewal",
+    "name:es": "Khanewal",
+    "name:et": "Khānewāl",
+    "name:fa": "خانیوال",
+    "name:fr": "Khanewal",
+    "name:hi": "खानेवाल",
+    "name:ja": "ハーネーワール",
+    "name:kn": "ಖಾನೆವಾಲ್",
+    "name:ml": "ഖാനെവാൽ",
+    "name:ne": "खानेवाल",
+    "name:pnb": "خانیوال",
+    "name:ps": "خانيوال",
+    "name:ru": "Ханевал",
+    "name:sd": "خانيوال",
+    "name:sr": "Ханевал",
+    "name:ur": "خانیوال",
+    "place": "city",
+    "population": "227059",
+    "source:population": "French Wikipedia",
+    "wikidata": "Q1253395",
+    "wikipedia": "en:Khanewal"
+  }
+},
+{
+  "type": "node",
+  "id": 1907492046,
+  "lat": 30.4033711,
+  "lon": 71.8692824,
+  "tags": {
+    "alt_name:pnb": "کبیروالا",
+    "name": "کبیروالہ",
+    "name:en": "Kabirwala",
+    "name:hi": "कबीरवाला",
+    "name:pnb": "کبیر والا",
+    "name:ur": "کبیروالہ",
+    "place": "town",
+    "wikidata": "Q5491590"
+  }
+},
+{
+  "type": "node",
+  "id": 4438546124,
+  "lat": 30.4634889,
+  "lon": 72.0723168,
+  "tags": {
+    "name": "Chak 11/8.R",
+    "note": "a small village",
+    "place": "village",
+    "population": "2000"
+  }
+},
+{
+  "type": "node",
+  "id": 4439934423,
+  "lat": 30.4581280,
+  "lon": 72.0412337,
+  "tags": {
+    "addr:postcode": "58170",
+    "alt_name:en": "Makhdum Pur Pahoran",
+    "name": "مخدوم پور پہوڑاں",
+    "name:en": "Makhdoom Pur Pahuran",
+    "name:hi": "मखदूमपुर पहूड़ाँ",
+    "place": "town",
+    "wikidata": "Q6739389"
+  }
+},
+{
+  "type": "node",
+  "id": 4440834098,
+  "lat": 30.4447171,
+  "lon": 72.0639369,
+  "tags": {
+    "name": "Chak 13/8.R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4444949468,
+  "lat": 30.4309154,
+  "lon": 72.0604562,
+  "tags": {
+    "name": "13/9 R چک",
+    "name:en": "Chak 13/9 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4447666421,
+  "lat": 30.4581942,
+  "lon": 72.0800751,
+  "tags": {
+    "name": "Chak 12/8.R",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 4447668016,
+  "lat": 30.4644192,
+  "lon": 72.0824967,
+  "tags": {
+    "name": "ڈاک والی بھینی",
+    "name:en": "Dak Wali Bhaini",
+    "name:pnb": "ڈاک والی بھینی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4447672853,
+  "lat": 30.4915514,
+  "lon": 72.0977467,
+  "tags": {
+    "name": "Chak 11B/8.R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4449367587,
+  "lat": 30.4906216,
+  "lon": 71.9459187,
+  "tags": {
+    "name": "Jodh Pur",
+    "name:ne": "जोधपुर",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4452154082,
+  "lat": 30.4477164,
+  "lon": 72.0975567,
+  "tags": {
+    "name": "Chak 10/8.R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4452677676,
+  "lat": 30.4327163,
+  "lon": 72.0186177,
+  "tags": {
+    "name": "Chak 2/A.H",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4452678532,
+  "lat": 30.4218842,
+  "lon": 72.0220023,
+  "tags": {
+    "name": "Chak 3/A.H",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4452687826,
+  "lat": 30.4266928,
+  "lon": 71.9938139,
+  "tags": {
+    "name": "Chak 5/A.H",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4452693573,
+  "lat": 30.4086201,
+  "lon": 71.9982606,
+  "tags": {
+    "name": "Chak 4/A.H",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362852,
+  "lat": 30.4317169,
+  "lon": 72.0843830,
+  "tags": {
+    "name": "9/9 R چک",
+    "name:en": "Chak 9/9 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362853,
+  "lat": 30.4110792,
+  "lon": 72.0706482,
+  "tags": {
+    "name": "14/9 R چک",
+    "name:en": "Chak 14/9 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362882,
+  "lat": 30.3433075,
+  "lon": 72.0914700,
+  "tags": {
+    "name": "38/10 R چک",
+    "name:en": "Chak 38/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362883,
+  "lat": 30.3069171,
+  "lon": 72.0745157,
+  "tags": {
+    "name": "39/10 R چک",
+    "name:en": "Chak 39/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362936,
+  "lat": 30.3465860,
+  "lon": 72.0700490,
+  "tags": {
+    "name": "79/10 R چک",
+    "name:en": "Chak 79/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362937,
+  "lat": 30.3253400,
+  "lon": 72.0566309,
+  "tags": {
+    "name": "78/10 R چک",
+    "name:en": "Chak 78/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362943,
+  "lat": 30.3095031,
+  "lon": 72.0352783,
+  "tags": {
+    "name": "77/10 R چک",
+    "name:en": "Chak 77/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362944,
+  "lat": 30.3161327,
+  "lon": 72.0234167,
+  "tags": {
+    "name": "81/10 R چک",
+    "name:en": "Chak 81/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362947,
+  "lat": 30.3074571,
+  "lon": 71.9980826,
+  "tags": {
+    "name": "83/10 R چک",
+    "name:en": "Chak 83/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362948,
+  "lat": 30.3077135,
+  "lon": 71.9886439,
+  "tags": {
+    "name": "85/10 R چک",
+    "name:en": "Chak 85/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362949,
+  "lat": 30.3212606,
+  "lon": 71.9818288,
+  "tags": {
+    "name": "84/10 R چک",
+    "name:en": "Chak 84/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362952,
+  "lat": 30.3353971,
+  "lon": 72.0340286,
+  "tags": {
+    "name": "پیرو وال",
+    "name:en": "Peerowal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11328958952,
+  "lat": 30.4727626,
+  "lon": 72.0738304,
+  "tags": {
+    "name": "New Abadi",
+    "place": "village",
+    "population": "200"
+  }
+},
+{
+  "type": "node",
+  "id": 14200125541,
+  "lat": 30.4111524,
+  "lon": 71.9947599,
+  "tags": {
+    "name": "Basti Imam Din Nagar",
+    "place": "village",
+    "population": "2000",
+    "population:date": "2025-03-06",
+    "short_name": "BIDN",
+    "short_name:ur": "بستی امام دین نگر",
+    "source:population": "المكتب المركزي للإحصاء"
+  }
+},
+{
+  "type": "way",
+  "id": 864656385,
+  "center": {
+    "lat": 30.3333215,
+    "lon": 72.0322421
+  },
+  "tags": {
+    "name": "Pirowal",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1221501964,
+  "center": {
+    "lat": 30.4725994,
+    "lon": 72.0738895
+  },
+  "tags": {
+    "place": "village"
+  }
+}
+
+  ]
+}

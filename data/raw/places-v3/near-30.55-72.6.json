@@ -1,0 +1,127 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:44:25Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 281413408,
+  "lat": 30.7269883,
+  "lon": 72.6450218,
+  "tags": {
+    "capital": "6",
+    "is_in": "Toba Tek Singh District, Punjab, Pakistan",
+    "name": "کمالیہ",
+    "name:ar": "كماليا",
+    "name:bn": "কামালিয়া",
+    "name:de": "Kamalia",
+    "name:en": "Kamalia",
+    "name:es": "Kamalia",
+    "name:fa": "کمالیا",
+    "name:fr": "Kamalia",
+    "name:hi": "कमालिया",
+    "name:ja": "カマリア",
+    "name:kn": "ಕಮಾಲಿಯ",
+    "name:ml": "കമാലിയ",
+    "name:pnb": "کمالیا",
+    "name:ru": "Камалия",
+    "name:ur": "کمالیہ",
+    "place": "city",
+    "population": "135641",
+    "wikidata": "Q2573596",
+    "wikipedia": "en:Kamalia"
+  }
+},
+{
+  "type": "node",
+  "id": 3098748770,
+  "lat": 30.6851380,
+  "lon": 72.8014709,
+  "tags": {
+    "name": "Bonga Bahawal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3098753571,
+  "lat": 30.6865405,
+  "lon": 72.8161586,
+  "tags": {
+    "name": "Ahmad Baghela",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3098754875,
+  "lat": 30.6751626,
+  "lon": 72.7797031,
+  "tags": {
+    "name": "Murad Ki Kathia",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14444840910,
+  "lat": 30.5548723,
+  "lon": 72.7927962,
+  "tags": {
+    "name": "Chak No. 7/11-L Ranwan Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 310092338,
+  "center": {
+    "lat": 30.7101205,
+    "lon": 72.6611135
+  },
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 310092341,
+  "center": {
+    "lat": 30.7126752,
+    "lon": 72.6166627
+  },
+  "tags": {
+    "name": "Chak 713 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 310092348,
+  "center": {
+    "lat": 30.7249014,
+    "lon": 72.6068612
+  },
+  "tags": {
+    "name": "Chak 708 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1262086482,
+  "center": {
+    "lat": 30.5864049,
+    "lon": 72.7608525
+  },
+  "tags": {
+    "place": "village"
+  }
+}
+
+  ]
+}

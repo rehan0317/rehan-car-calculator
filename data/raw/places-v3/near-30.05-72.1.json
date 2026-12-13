@@ -1,0 +1,103 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:39:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 9366362874,
+  "lat": 30.2905278,
+  "lon": 72.1819393,
+  "tags": {
+    "name": "28/10 R چک",
+    "name:en": "Chak 28/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362875,
+  "lat": 30.2918199,
+  "lon": 72.1478747,
+  "tags": {
+    "name": "29/10 R چک",
+    "name:en": "Chak 29/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362914,
+  "lat": 30.2727077,
+  "lon": 72.1292404,
+  "tags": {
+    "name": "31/10 R چک",
+    "name:en": "Chak 31/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9366362915,
+  "lat": 30.2670445,
+  "lon": 72.1077129,
+  "tags": {
+    "name": "32/10 R چک",
+    "name:en": "Chak 32/10 R",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 673938527,
+  "center": {
+    "lat": 30.0563390,
+    "lon": 72.2535691
+  },
+  "tags": {
+    "name": "83WB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 680681312,
+  "center": {
+    "lat": 30.0484482,
+    "lon": 72.3523013
+  },
+  "tags": {
+    "description": "Vehari also spelled Vihari (Urdu: وِہاڑی ‎), is a city about 100 km (62 mi) from the historical city of Multan and is the headquarters of Vehari District in the Punjab province of Pakistan. It is at the Multan Delhi Road constructed by Indian Muslim Emper",
+    "ele": "135",
+    "name": "وہاڑی",
+    "name:ar": "وهاري",
+    "name:en": "Vehari",
+    "name:fa": "وهاری",
+    "name:hi": "वेहाड़ी",
+    "name:ur": "وہاڑی",
+    "place": "city",
+    "population": "145464",
+    "wikidata": "Q1251249",
+    "wikipedia": "en:Vehari"
+  }
+},
+{
+  "type": "way",
+  "id": 975730446,
+  "center": {
+    "lat": 30.0484892,
+    "lon": 72.2325303
+  },
+  "tags": {
+    "name": "85WB",
+    "name:ur": "چک 85 ڈبلیو بی",
+    "place": "village"
+  }
+}
+
+  ]
+}

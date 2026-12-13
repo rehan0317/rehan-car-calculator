@@ -43,7 +43,7 @@ TODAY = "2026-12-13"
 CHI = (30.5354804, 72.6903375)
 CHI_ID = "chichawatni"
 NEAR_KM = 80.0
-FLAG = "APPROXIMATE: auto-added from OpenStreetMap + OSRM (2026-12-13), not owner-checked - verify with odometer"
+FLAG = "APPROXIMATE: OSM/OSRM km (2026-12-13), not owner-checked - verify with odometer"
 
 spec = importlib.util.spec_from_file_location(
     "exp", os.path.join(ROOT, "scripts", "build_seed_expansion_2026-11-25.py"))
@@ -67,8 +67,14 @@ def latin(s):
     return bool(s) and bool(LATIN.match(s.strip()))
 
 
+ROMAN = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5", "vi": "6", "vii": "7", "viii": "8", "ix": "9", "x": "10"}
+CITY_SUFFIX = re.compile(r"[\s,\-]+(lahore|islamabad|rawalpindi|faisalabad|multan|sahiwal|okara|gujranwala|bahawalpur)\s*$", re.I)
+
+
 def norm_key(s):
-    s = s.lower()
+    s = CITY_SUFFIX.sub("", s).lower()
+    s = re.sub(r"\b(phase|ph|sector|block)\s+(x|ix|viii|vii|vi|v|iv|iii|ii|i)\b",
+               lambda m: f"{m.group(1)} {ROMAN[m.group(2)]}", s)
     s = re.sub(r"[^a-z0-9]+", " ", s)
     s = re.sub(r"\b(chak|chuk|chk|no|number|nmbr|mouza|mauza)\b", " ", s)
     s = re.sub(r"(\d)\s*left\b", r"\1 l", s)
@@ -118,6 +124,19 @@ class Index:
                 yield from self.grid.get((cy + dy, cx + dx), ())
 
 
+def dha_aliases(name):
+    """'DHA Phase 6' -> ['Defence Phase 6', 'DHA 6']; 'Defence Phase VI' ->
+    ['DHA Phase VI', 'DHA VI']. Common ways the owner says the same area."""
+    m = re.match(r"^\s*(DHA|D\.H\.A\.?|Defen[cs]e(?: Housing Authority)?)\s*,?\s*Phase[\s-]*([0-9IVX]+)\b(.*)$", name, re.I)
+    if not m:
+        return []
+    num, rest = m.group(2).upper(), m.group(3).strip()
+    out = [f"DHA Phase {num}", f"Defence Phase {num}", f"DHA {num}"]
+    if rest:
+        out = [f"{o} {rest}" for o in out[:2]]
+    return [o for o in out if o.lower() != name.lower()]
+
+
 def element_rows(path, scope, parent_key):
     d = json.load(open(path, encoding="utf-8"))
     for e in d["elements"]:
@@ -132,6 +151,12 @@ def element_rows(path, scope, parent_key):
         if t.get("aeroway") == "aerodrome":
             typ, kind = "airport", "airport"
         elif t.get("amenity") == "hospital":
+            # Real hospitals only: clinics, dental/skin/lab centres and
+            # BHUs are tagged hospital in OSM but are not trip destinations.
+            nm = (name or "").lower()
+            if not re.search(r"hospital|medical complex|medical college|teaching|institute of|infirmary|sanatorium", nm) \
+                    or re.search(r"clinic|dental|laser|skin|lab\b|diagnostic|bhu|basic health|dispensary|maternity home", nm):
+                continue
             typ, kind = "landmark", "hospital"
         elif t.get("amenity") == "university":
             typ, kind = "landmark", "university"
@@ -140,9 +165,22 @@ def element_rows(path, scope, parent_key):
         elif t.get("amenity") == "marketplace":
             typ, kind = "landmark", "market"
         elif t.get("railway") == "station":
+            # Mainline stations only (Orange Line metro stops are tagged
+            # station=subway/light_rail or network Orange Line).
+            if t.get("station") in ("subway", "light_rail", "monorail") or t.get("subway") == "yes" \
+                    or "metro" in (t.get("network") or "").lower() or "orange" in (t.get("network") or "").lower() \
+                    or t.get("light_rail") == "yes":
+                continue
             typ, kind = "landmark", "railway station"
+            if name and "station" not in name.lower():
+                name = f"{name} Railway Station"
         elif t.get("amenity") == "bus_station":
+            nm = (name or "").lower()
+            if not re.search(r"terminal|adda|bus stand|bus station|daewoo|movers|niazi|skyways|road master|lari|metro bus terminal|general bus", nm):
+                continue
             typ, kind = "landmark", "bus station"
+        elif t.get("landuse") == "residential":
+            typ = "suburb"
         elif place in SETTLEMENT:
             typ = "neighbourhood" if place == "quarter" else place
         else:
@@ -153,7 +191,8 @@ def element_rows(path, scope, parent_key):
                 v = v.strip()
                 if v and latin(v) and v != name and v not in aliases:
                     aliases.append(v)
-        yield {"osm": f"{e['type'][0]}{e['id']}", "name": (name or "").strip(), "aliases": aliases[:4],
+        aliases = (dha_aliases(name) + aliases)[:5] if name else aliases[:4]
+        yield {"osm": f"{e['type'][0]}{e['id']}", "name": (name or "").strip(), "aliases": aliases,
                "type": typ, "kind": kind, "lat": round(lat, 7), "lon": round(lon, 7),
                "scope": scope, "parent_key": parent_key, "has_latin": bool(name),
                "raw_name": t.get("name")}
@@ -169,13 +208,13 @@ def stage_gaps():
         sigs = {chak_sig(n) for n in [p["name"]] + (p.get("aliases") or []) if latin(n)} - {None}
         idx.add({"id": p["id"], "lat": p["lat"], "lon": p["lon"], "keys": keys, "sigs": sigs,
                  "type": p["type"], "existing": True})
-    files = sorted(f for f in os.listdir(RAW) if f.endswith(".json") and (f.startswith("near-") or f.startswith("city-")))
+    files = sorted(f for f in os.listdir(RAW) if f.endswith(".json") and f.split("-")[0] in ("near", "city", "soc"))
     stats = Counter()
     reasons = defaultdict(list)
     cands = []
     for f in files:
         scope = "near" if f.startswith("near-") else "city"
-        pkey = None if scope == "near" else f[5:-5]
+        pkey = None if scope == "near" else re.sub(r"-q\d$", "", f.split("-", 1)[1][:-5])
         for r in element_rows(os.path.join(RAW, f), scope, pkey):
             stats["raw"] += 1
             if not r["has_latin"]:
@@ -190,12 +229,17 @@ def stage_gaps():
                 continue
             keys = {norm_key(n) for n in [r["name"]] + r["aliases"]} - {""}
             sig = chak_sig(r["name"])
+            # Chak-number dedupe only for canal-colony names ("Chak 43/12L",
+            # "87WB", "Chak 319"), never for "DHA Phase 1" / "Sector 1".
+            chakish = bool(sig) and ("/" in sig or re.search(r"[a-z]$", sig) is not None
+                                     or "chak" in r["name"].lower())
             dup = None
             for o in idx.near(r["lat"], r["lon"]):
                 d = hav(r["lat"], r["lon"], o["lat"], o["lon"])
-                if d <= 2.0 and keys & o["keys"]:
+                same_area = scope == "city" and r["type"] in ("suburb", "neighbourhood") and d <= 5.0
+                if (d <= 2.0 or same_area) and keys & o["keys"]:
                     dup = ("same_name_2km", o["id"], round(d, 2)); break
-                if sig and d <= 3.0 and sig in o["sigs"] and any(ch.isdigit() for ch in sig):
+                if sig and chakish and d <= 3.0 and sig in o["sigs"]:
                     dup = ("same_chak_number_3km", o["id"], round(d, 2)); break
                 if d <= 1.0 and any(len(k) >= 6 and lev1(k, ok) for k in keys for ok in o["keys"]):
                     dup = ("one_letter_variant_1km", o["id"], round(d, 2)); break
@@ -209,8 +253,22 @@ def stage_gaps():
                 continue
             # district / tehsil
             if scope == "city":
-                parent = by_id[CITY_PARENT[pkey]]
+                # City bboxes overlap (Islamabad/Rawalpindi): the parent is
+                # the nearest big-city centre, not the bbox it came from.
+                pid0 = min(set(CITY_PARENT.values()),
+                           key=lambda i: hav(r["lat"], r["lon"], by_id[i]["lat"], by_id[i]["lon"]))
+                for cid in CITY_PARENT.values():  # "Islamabad International Airport"
+                    if by_id[cid]["name"].lower() in r["name"].lower() and \
+                            hav(r["lat"], r["lon"], by_id[cid]["lat"], by_id[cid]["lon"]) <= 40:
+                        pid0 = cid
+                        break
+                parent = by_id[pid0]
                 district, tehsil, parent_id = parent.get("district"), parent.get("tehsil"), parent["id"]
+                if parent_id == "islamabad":
+                    # The seed files Islamabad under district "Rawalpindi"
+                    # (OSM admin quirk, left as is). New Islamabad areas say
+                    # Islamabad (Capital Territory), which is the fact.
+                    district = "Islamabad"
             else:
                 best = None
                 for o in idx.near(r["lat"], r["lon"]):
@@ -249,7 +307,7 @@ def stage_gaps():
 
 def load_cache():
     cache = {}
-    path = os.path.join(RAW, "osrm-cache.jsonl")
+    path = os.environ.get("OSRM_CACHE") or os.path.join(RAW, "osrm-cache.jsonl")
     if os.path.exists(path):
         for line in open(path, encoding="utf-8"):
             try:
@@ -264,7 +322,7 @@ def stage_routes(limit=None):
     cands = json.load(open(os.path.join(RAW, "candidates.json"), encoding="utf-8"))
     tolls = json.load(open(os.path.join(ROOT, "data", "tolls.json"), encoding="utf-8"))["plazas"]
     cache = load_cache()
-    out = open(os.path.join(RAW, "osrm-cache.jsonl"), "a", encoding="utf-8")
+    out = open(os.environ.get("OSRM_CACHE") or os.path.join(RAW, "osrm-cache.jsonl"), "a", encoding="utf-8")
     done = 0
     t0 = time.time()
     for c in cands:
@@ -281,7 +339,7 @@ def stage_routes(limit=None):
         out.write(json.dumps(rec) + "\n")
         out.flush()
         done += 1
-        time.sleep(1.0)
+        time.sleep(0.5)
     print(f"routes: fetched {done} in {time.time() - t0:.0f}s; cached {len(cache) + done}/{len(cands)}")
 
 

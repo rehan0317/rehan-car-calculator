@@ -1,0 +1,35 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:43:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 7677603386,
+  "lat": 30.5724792,
+  "lon": 72.0387064,
+  "tags": {
+    "name": "پل بگار",
+    "name:en": "Pull Bagar",
+    "name:hi": "पुल बगार",
+    "name:ml": "പുൽ ബഗാർ",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 13891362654,
+  "lat": 30.5615840,
+  "lon": 72.0444475,
+  "tags": {
+    "name": "PipliWala Sargana",
+    "place": "village"
+  }
+}
+
+  ]
+}

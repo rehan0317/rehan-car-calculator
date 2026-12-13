@@ -1,0 +1,351 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:04:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4004396848,
+  "lat": 30.4389367,
+  "lon": 72.3550547,
+  "tags": {
+    "capital": "6",
+    "is_in:district": "Khanewal",
+    "is_in:state": "punjab",
+    "name": "میاں چنوں",
+    "name:ar": "ميان تشانو",
+    "name:de": "Mian Channu",
+    "name:en": "Mian Channu",
+    "name:es": "Mian Channu",
+    "name:fr": "Mian Channu",
+    "name:hi": "मियां चन्नू",
+    "name:ml": "മിയാൻ ചന്നൂ",
+    "name:pnb": "میاں چنوں",
+    "name:ur": "میاں چنوں",
+    "place": "town",
+    "population": "70000",
+    "wikidata": "Q4311575"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481090,
+  "lat": 30.3429850,
+  "lon": 72.3579993,
+  "tags": {
+    "name": "Chak 119/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481091,
+  "lat": 30.3693273,
+  "lon": 72.4038716,
+  "tags": {
+    "name": "Chak 120/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481092,
+  "lat": 30.3764067,
+  "lon": 72.3756238,
+  "tags": {
+    "name": "Chak 121/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481093,
+  "lat": 30.3805925,
+  "lon": 72.3630220,
+  "tags": {
+    "name": "Chak 122/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481095,
+  "lat": 30.4098137,
+  "lon": 72.3824443,
+  "tags": {
+    "name": "Chak 124/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481096,
+  "lat": 30.4672127,
+  "lon": 72.3765605,
+  "tags": {
+    "name": "Chak 128/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481097,
+  "lat": 30.4631613,
+  "lon": 72.3601191,
+  "tags": {
+    "name": "Chak 129/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481099,
+  "lat": 30.4968869,
+  "lon": 72.3538933,
+  "tags": {
+    "name": "Chak 17/8BR",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481100,
+  "lat": 30.5083042,
+  "lon": 72.3682687,
+  "tags": {
+    "name": "Chak 18/8BR",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481101,
+  "lat": 30.5032227,
+  "lon": 72.3756077,
+  "tags": {
+    "name": "Chak 19/8BR",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481102,
+  "lat": 30.5163743,
+  "lon": 72.3962726,
+  "tags": {
+    "name": "Chak 20/8BR",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481105,
+  "lat": 30.3165028,
+  "lon": 72.3576941,
+  "tags": {
+    "name": "Chak 95/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4028481177,
+  "lat": 30.3936568,
+  "lon": 72.3857114,
+  "tags": {
+    "name": "Chak 124/15 L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4041390890,
+  "lat": 30.3103576,
+  "lon": 72.4089103,
+  "tags": {
+    "name": "32-35 chak",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4310151920,
+  "lat": 30.4671871,
+  "lon": 72.4569786,
+  "tags": {
+    "name": "اِقبال نگر‎",
+    "name:en": "Iqbal Nagar",
+    "name:hi": "इक़बाल नगर",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 4427365031,
+  "lat": 30.4930802,
+  "lon": 72.5242083,
+  "tags": {
+    "name": "Chak No 4/14.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427365032,
+  "lat": 30.4845139,
+  "lon": 72.5772146,
+  "tags": {
+    "name": "Chak No 116/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427365033,
+  "lat": 30.4821100,
+  "lon": 72.5579456,
+  "tags": {
+    "name": "Chak No 117/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427365035,
+  "lat": 30.4952754,
+  "lon": 72.5906042,
+  "tags": {
+    "name": "Chak No 115/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427365036,
+  "lat": 30.4815037,
+  "lon": 72.5455459,
+  "tags": {
+    "name": "Chak No 118/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4439572954,
+  "lat": 30.4258604,
+  "lon": 72.3726942,
+  "tags": {
+    "name": "chak 126/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4439577085,
+  "lat": 30.3530624,
+  "lon": 72.4046232,
+  "tags": {
+    "name": "chak 48/14L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4439578504,
+  "lat": 30.3136145,
+  "lon": 72.3819639,
+  "tags": {
+    "name": "Chak 50/15L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8090029263,
+  "lat": 30.4424673,
+  "lon": 72.3638695,
+  "tags": {
+    "name": "Husnain Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8090029264,
+  "lat": 30.4436605,
+  "lon": 72.3666108,
+  "tags": {
+    "name": "Yaseen Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 311807389,
+  "center": {
+    "lat": 30.4427085,
+    "lon": 72.3516825
+  },
+  "tags": {
+    "addr:city": "مياں چنوں",
+    "addr:district": "Khanewal",
+    "addr:postcode": "58000",
+    "is_in": "Pakistan, Punjab, Khanewal District",
+    "is_in:district": "Khanewal",
+    "is_in:state": "punjab",
+    "name": "مياں چنوں",
+    "name:ar": "ميان تشانو",
+    "name:en": "Mian Channu",
+    "name:hi": "मियां चन्नू",
+    "place": "town",
+    "population": "548026",
+    "population:date": "1998-03-01"
+  }
+},
+{
+  "type": "way",
+  "id": 399498202,
+  "center": {
+    "lat": 30.4490391,
+    "lon": 72.3525536
+  },
+  "tags": {
+    "addr:street": "Tulamba Road",
+    "landuse": "residential",
+    "name": "Bodla town",
+    "place": "town"
+  }
+},
+{
+  "type": "way",
+  "id": 399498206,
+  "center": {
+    "lat": 30.4305985,
+    "lon": 72.3571016
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Mohalla Eid Gah",
+    "place": "town"
+  }
+},
+{
+  "type": "way",
+  "id": 399498207,
+  "center": {
+    "lat": 30.4365091,
+    "lon": 72.3625505
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Mohalla Islamabad",
+    "place": "town"
+  }
+}
+
+  ]
+}

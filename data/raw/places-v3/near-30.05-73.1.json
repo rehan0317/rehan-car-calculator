@@ -1,0 +1,95 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:40:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2509644424,
+  "lat": 30.2849141,
+  "lon": 73.1262956,
+  "tags": {
+    "alt_name": "BALOCH HOUSE",
+    "name": "Chak 21EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509644427,
+  "lat": 30.2867482,
+  "lon": 73.1567314,
+  "tags": {
+    "name": "Chak 23EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509645924,
+  "lat": 30.2744056,
+  "lon": 73.1051055,
+  "tags": {
+    "name": "Chak 19EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509652829,
+  "lat": 30.2930277,
+  "lon": 73.1257184,
+  "tags": {
+    "name": "Kochaper Sharief",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443336639,
+  "lat": 30.2900944,
+  "lon": 73.2671233,
+  "tags": {
+    "name": "Chak Opana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357990,
+  "lat": 30.2555380,
+  "lon": 73.1159708,
+  "tags": {
+    "name": "Chak 31EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9369123644,
+  "lat": 30.0656303,
+  "lon": 73.1789989,
+  "tags": {
+    "name": "ماری مائیں صاحب",
+    "name:en": "Mari Main Sahib",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 260302627,
+  "center": {
+    "lat": 30.2930391,
+    "lon": 73.1256550
+  },
+  "tags": {
+    "place": "village"
+  }
+}
+
+  ]
+}

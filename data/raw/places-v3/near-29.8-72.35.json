@@ -1,0 +1,173 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:37:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1982584073,
+  "lat": 29.8948713,
+  "lon": 72.5581076,
+  "tags": {
+    "name": "لڈن",
+    "name:en": "Luddan",
+    "name:hi": "लुड्डन",
+    "name:ml": "ലുഡ്ഡൻ",
+    "place": "town",
+    "wikidata": "Q6698692"
+  }
+},
+{
+  "type": "node",
+  "id": 3752587292,
+  "lat": 29.8207237,
+  "lon": 72.5463389,
+  "tags": {
+    "name": "Pallah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4306542752,
+  "lat": 29.9035506,
+  "lon": 72.3573378,
+  "tags": {
+    "name": "Karampur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10744414626,
+  "lat": 30.0484086,
+  "lon": 72.5094290,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 680395676,
+  "center": {
+    "lat": 30.0416575,
+    "lon": 72.3483751
+  },
+  "tags": {
+    "name": "A block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680398052,
+  "center": {
+    "lat": 30.0425001,
+    "lon": 72.3508951
+  },
+  "tags": {
+    "name": "B block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680398053,
+  "center": {
+    "lat": 30.0434895,
+    "lon": 72.3534066
+  },
+  "tags": {
+    "name": "C block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680398054,
+  "center": {
+    "lat": 30.0444212,
+    "lon": 72.3564236
+  },
+  "tags": {
+    "name": "D block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680398055,
+  "center": {
+    "lat": 30.0454376,
+    "lon": 72.3593676
+  },
+  "tags": {
+    "name": "H block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399277,
+  "center": {
+    "lat": 30.0395389,
+    "lon": 72.3494268
+  },
+  "tags": {
+    "name": "E block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399278,
+  "center": {
+    "lat": 30.0402434,
+    "lon": 72.3519943
+  },
+  "tags": {
+    "name": "F block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399279,
+  "center": {
+    "lat": 30.0411912,
+    "lon": 72.3546224
+  },
+  "tags": {
+    "name": "G block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680681312,
+  "center": {
+    "lat": 30.0484482,
+    "lon": 72.3523013
+  },
+  "tags": {
+    "description": "Vehari also spelled Vihari (Urdu: وِہاڑی ‎), is a city about 100 km (62 mi) from the historical city of Multan and is the headquarters of Vehari District in the Punjab province of Pakistan. It is at the Multan Delhi Road constructed by Indian Muslim Emper",
+    "ele": "135",
+    "name": "وہاڑی",
+    "name:ar": "وهاري",
+    "name:en": "Vehari",
+    "name:fa": "وهاری",
+    "name:hi": "वेहाड़ी",
+    "name:ur": "وہاڑی",
+    "place": "city",
+    "population": "145464",
+    "wikidata": "Q1251249",
+    "wikipedia": "en:Vehari"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:45:29Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 251318946,
+  "lat": 30.6330564,
+  "lon": 72.8701682,
+  "tags": {
+    "is_in": "Pakistan, Punjab, Sahiwal District",
+    "name": "Harappa",
+    "name:hi": "हड़प्पा",
+    "name:ml": "ഹരപ്പ",
+    "name:ur": "ہڑپہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1851803803,
+  "lat": 30.6111757,
+  "lon": 72.9034668,
+  "tags": {
+    "name": "Gharibabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1851803916,
+  "lat": 30.6126531,
+  "lon": 72.8883692,
+  "tags": {
+    "name": "Abbaspur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1851804409,
+  "lat": 30.6248757,
+  "lon": 72.8833663,
+  "tags": {
+    "name": "Madan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2493393375,
+  "lat": 30.6345280,
+  "lon": 73.0761180,
+  "tags": {
+    "name": "Chak 134/9 L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2493416228,
+  "lat": 30.6437362,
+  "lon": 73.0812264,
+  "tags": {
+    "name": "Chak 135/9 L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2493416231,
+  "lat": 30.6364181,
+  "lon": 73.0549327,
+  "tags": {
+    "name": "Chak 136/9 L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510073235,
+  "lat": 30.5606530,
+  "lon": 73.0934417,
+  "tags": {
+    "name": "Chak 108/9L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510074589,
+  "lat": 30.6033977,
+  "lon": 73.0900972,
+  "tags": {
+    "name": "Chak 101/9L GadhianWala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510074590,
+  "lat": 30.6009962,
+  "lon": 73.0586152,
+  "tags": {
+    "name": "Chak 102/9L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510077116,
+  "lat": 30.5603214,
+  "lon": 73.0624712,
+  "tags": {
+    "name": "Chak 107/9L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510078632,
+  "lat": 30.5505777,
+  "lon": 73.0359538,
+  "tags": {
+    "name": "Chak 105/9L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3098748606,
+  "lat": 30.6886626,
+  "lon": 72.8587843,
+  "tags": {
+    "name": "Dadrah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3130580216,
+  "lat": 30.7925180,
+  "lon": 73.0561060,
+  "tags": {
+    "name": "Qutab Shahana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3130585766,
+  "lat": 30.7807143,
+  "lon": 73.0505973,
+  "tags": {
+    "name": "Bawanni",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3724066551,
+  "lat": 30.6766121,
+  "lon": 73.0823296,
+  "tags": {
+    "name": "Farid Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 10608662887,
+  "lat": 30.7398348,
+  "lon": 73.0934179,
+  "tags": {
+    "alt_name": "چک 56 گی ڈی;چک 56 جی ڈی",
+    "alt_name:en": "Chak 56 GD Modan;Chak 56 GD Modaan;Modan;Modaan",
+    "name": "مودان",
+    "name:en": "Chak 56 GD",
+    "name:pnb": "مودان",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11676360423,
+  "lat": 30.6362307,
+  "lon": 73.0018128,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11676360701,
+  "lat": 30.5793009,
+  "lon": 73.0295020,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11676360702,
+  "lat": 30.5682716,
+  "lon": 73.0126362,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11676360703,
+  "lat": 30.5600681,
+  "lon": 73.0049973,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11676407073,
+  "lat": 30.6584840,
+  "lon": 73.0186286,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11676407074,
+  "lat": 30.6500132,
+  "lon": 73.0020708,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12019735148,
+  "lat": 30.6282241,
+  "lon": 73.0888039,
+  "tags": {
+    "name": "شالیمار ٹاؤن ساہیوال",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1407285706,
+  "center": {
+    "lat": 30.5969532,
+    "lon": 72.9099511
+  },
+  "tags": {
+    "name": "Harappa",
+    "place": "town"
+  }
+}
+
+  ]
+}

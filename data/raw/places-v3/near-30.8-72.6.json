@@ -1,0 +1,280 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:49:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2499673759,
+  "lat": 30.8931740,
+  "lon": 72.7206401,
+  "tags": {
+    "name": "Muridwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2541858122,
+  "lat": 30.9013783,
+  "lon": 72.6788065,
+  "tags": {
+    "name": "Chak 253 GB Khautran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2541858368,
+  "lat": 30.8962912,
+  "lon": 72.7158980,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2541858370,
+  "lat": 30.8935991,
+  "lon": 72.7072510,
+  "tags": {
+    "name": "Chak 192 Augala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2541927237,
+  "lat": 30.8989668,
+  "lon": 72.6338872,
+  "tags": {
+    "name": "Chak 256 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2541927252,
+  "lat": 30.8906429,
+  "lon": 72.6688070,
+  "tags": {
+    "name": "Adda Sondh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2541927258,
+  "lat": 30.8861954,
+  "lon": 72.6625838,
+  "tags": {
+    "name": "Chak 254 GB Soondh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2541971042,
+  "lat": 30.8130274,
+  "lon": 72.8093247,
+  "tags": {
+    "name": "Mamunkanjan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2543013738,
+  "lat": 30.9939329,
+  "lon": 72.8494352,
+  "tags": {
+    "name": "Chak 213 GB Ladian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2543013739,
+  "lat": 31.0076510,
+  "lon": 72.8272436,
+  "tags": {
+    "name": "Chak 214 GB Jarar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2543013740,
+  "lat": 31.0228889,
+  "lon": 72.8053654,
+  "tags": {
+    "alt_name:en": "Chak 215 GB",
+    "alt_name:ur": "چک 215 گ ب",
+    "name": "داؤد حمزہ",
+    "name:en": "Daud Hamza",
+    "name:ur": "داؤد حمزہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2543013742,
+  "lat": 31.0348087,
+  "lon": 72.8305888,
+  "tags": {
+    "alt_name:en": "Chak 216 GB",
+    "alt_name:ur": "چک 216 گ ب",
+    "name": "جلال آباد",
+    "name:en": "Jalalabad",
+    "name:ur": "جلال آباد",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3173950935,
+  "lat": 30.9249989,
+  "lon": 72.7339582,
+  "tags": {
+    "name": "Chak 198 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3173955965,
+  "lat": 30.9707094,
+  "lon": 72.7061675,
+  "tags": {
+    "name": "Chak 248 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3173978128,
+  "lat": 30.9467983,
+  "lon": 72.7217597,
+  "tags": {
+    "name": "Chak 247 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4461896754,
+  "lat": 31.0480530,
+  "lon": 72.6954281,
+  "tags": {
+    "name": "Chak No 159 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4461896771,
+  "lat": 31.0280036,
+  "lon": 72.6952832,
+  "tags": {
+    "name": "KalayKi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9960493686,
+  "lat": 31.0348038,
+  "lon": 72.7755943,
+  "tags": {
+    "name": "چک 241 گ ب گڑھا",
+    "name:en": "Chak 241 GB Garha",
+    "name:pa": "ਚੱਕ 241 ਗ. ਬ. ਗੜ੍ਹਾ",
+    "name:pnb": "چک 241 گ ب گڑھا",
+    "name:ur": "چک 241 گ ب گڑھا",
+    "place": "village",
+    "wikidata": "Q25596853"
+  }
+},
+{
+  "type": "node",
+  "id": 12277819685,
+  "lat": 31.0479824,
+  "lon": 72.8035299,
+  "tags": {
+    "alt_name:en": "Chak 223 GB",
+    "alt_name:ue": "چک 223 گ ب",
+    "name": "بھوجیاں",
+    "name:en": "Bhojian",
+    "name:ur": "بھوجیاں",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 247278030,
+  "center": {
+    "lat": 30.9036501,
+    "lon": 72.6811317
+  },
+  "tags": {
+    "name": "chappar",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 449218089,
+  "center": {
+    "lat": 30.9103157,
+    "lon": 72.6483057
+  },
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 942755561,
+  "center": {
+    "lat": 30.9231505,
+    "lon": 72.8466674
+  },
+  "tags": {
+    "name": "Zafar Chowk",
+    "name:en": "Zafar Chowk",
+    "name:ur": "ظفر چوک",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1391322003,
+  "center": {
+    "lat": 30.8813988,
+    "lon": 72.7453708
+  },
+  "tags": {
+    "name": "Chak 196 G.B",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1408868563,
+  "center": {
+    "lat": 30.9454321,
+    "lon": 72.7207628
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Chak 247 GB Maurusipur",
+    "place": "village"
+  }
+}
+
+  ]
+}

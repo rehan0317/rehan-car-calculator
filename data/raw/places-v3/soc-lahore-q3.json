@@ -1,0 +1,86 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:19:02Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 232335136,
+  "center": {
+    "lat": 31.5458969,
+    "lon": 74.3939352
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Askari-1"
+  }
+},
+{
+  "type": "way",
+  "id": 1047318616,
+  "center": {
+    "lat": 31.5245046,
+    "lon": 74.4942913
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA Ph 8 Sec Z",
+    "name:ur": "ڈی ایچ اے فیز 8 سیکٹر زیڈ"
+  }
+},
+{
+  "type": "way",
+  "id": 1243375793,
+  "center": {
+    "lat": 31.5795521,
+    "lon": 74.4774639
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Al-Rehman Garden Phase-7"
+  }
+},
+{
+  "type": "way",
+  "id": 1243397611,
+  "center": {
+    "lat": 31.5846124,
+    "lon": 74.4697357
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Al-Hafeez Garden Phase-5",
+    "residential": "gated"
+  }
+},
+{
+  "type": "way",
+  "id": 1245233162,
+  "center": {
+    "lat": 31.5905704,
+    "lon": 74.4681624
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Al-Hafeez Garden Phase-1"
+  }
+},
+{
+  "type": "way",
+  "id": 1245233165,
+  "center": {
+    "lat": 31.5885449,
+    "lon": 74.4920312
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Al-Hafeez Garden Phase-2"
+  }
+}
+
+  ]
+}

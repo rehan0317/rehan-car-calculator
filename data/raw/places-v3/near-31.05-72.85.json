@@ -1,0 +1,459 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:52:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2499668067,
+  "lat": 31.0651430,
+  "lon": 72.9588416,
+  "tags": {
+    "name": "سمندری",
+    "name:ar": "ساموندري",
+    "name:en": "Samundri",
+    "name:fa": "سمندری",
+    "name:hi": "समुंद्री",
+    "name:ml": "സമുന്ദ്രി",
+    "name:pnb": "سمندری",
+    "name:ru": "Самунджи",
+    "name:ur": "سمندری",
+    "place": "city",
+    "population": "156991",
+    "wikidata": "Q377396"
+  }
+},
+{
+  "type": "node",
+  "id": 2499672222,
+  "lat": 31.2166497,
+  "lon": 72.9952660,
+  "tags": {
+    "alt_name:en": "Dujkot",
+    "name": "ڈجکوٹ‎",
+    "name:en": "Dijkot",
+    "name:hi": "दाजकोट",
+    "name:ml": "ഡിജ്കോട്ട്",
+    "name:pa": "ਡਜਕੋਟ",
+    "name:pnb": "ڈجکوٹ‎",
+    "name:ru": "Диджкот",
+    "name:ur": "ڈجکوٹ‎",
+    "place": "town",
+    "wikidata": "Q5276491",
+    "wikipedia": "pnb:ڈجکوٹ"
+  }
+},
+{
+  "type": "node",
+  "id": 3110139225,
+  "lat": 31.2609622,
+  "lon": 72.9335273,
+  "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "name": "Chand Chowk, Gurussar  گروسر",
+    "place": "village",
+    "population": "8000"
+  }
+},
+{
+  "type": "node",
+  "id": 4957065652,
+  "lat": 31.2656119,
+  "lon": 72.9934698,
+  "tags": {
+    "alt_name": "Jahangir Khurd",
+    "name": "Chak 257 RB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5200618044,
+  "lat": 31.1269800,
+  "lon": 73.0673600,
+  "tags": {
+    "name": "Chak 166 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11087854186,
+  "lat": 31.2685739,
+  "lon": 73.0331360,
+  "tags": {
+    "name": "Bogran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11087854188,
+  "lat": 31.2536975,
+  "lon": 73.0531449,
+  "tags": {
+    "alt_name:en": "Chak 255 RB",
+    "alt_name:ur": "چک 255 ر ب",
+    "name": "نواں پنڈ",
+    "name:en": "Nawan Pind",
+    "name:ur": "نواں پنڈ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11087854189,
+  "lat": 31.2409672,
+  "lon": 73.0261375,
+  "tags": {
+    "alt_name:en": "Chak 258 RB",
+    "alt_name:ur": "چک 258 رب",
+    "name": "لماں پنڈ",
+    "name:en": "Laman Pind",
+    "name:ur": "لماں پنڈ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12009225640,
+  "lat": 31.2269064,
+  "lon": 73.0164465,
+  "tags": {
+    "alt_name:en": "Chak 258 RB",
+    "alt_name:ur": "چک 258 رب",
+    "name": "پھڑآلہ",
+    "name:en": "Pharala",
+    "name:ur": "پھڑآلہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12009225655,
+  "lat": 31.2451278,
+  "lon": 73.0103308,
+  "tags": {
+    "name": "چک 254 ر ب",
+    "name:en": "Chak 254 RB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12009225659,
+  "lat": 31.2678285,
+  "lon": 73.0709017,
+  "tags": {
+    "alt_name:en": "Chak 83 GB",
+    "alt_name:ur": "چک 83 رب",
+    "name": "ٹھنڈیاں",
+    "name:en": "Thundian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566058,
+  "lat": 31.0596980,
+  "lon": 72.9088376,
+  "tags": {
+    "alt_name:en": "Chak 143 GB",
+    "alt_name:ur": "چک 143 گ ب",
+    "name": "خالصہ آباد",
+    "name:en": "Khalisabad",
+    "name:ur": "خالصہ آباد",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566059,
+  "lat": 31.0664139,
+  "lon": 72.9205527,
+  "tags": {
+    "alt_name:en": "Chak 140 GB",
+    "alt_name:ur": "چک 140 گ ب",
+    "name": "سردار",
+    "name:en": "Sardar",
+    "name:ur": "سردار",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566060,
+  "lat": 31.0793657,
+  "lon": 72.9229138,
+  "tags": {
+    "alt_name:en": "Chak 139 GB",
+    "alt_name:ur": "چک 139 گ ب",
+    "name": "رامپور",
+    "name:en": "Rampur",
+    "name:ur": "رامپور",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566062,
+  "lat": 31.0902112,
+  "lon": 72.9533942,
+  "tags": {
+    "alt_name:en": "Chak 390 GB",
+    "alt_name:ur": "چک 390 گ ب",
+    "name": "موہن",
+    "name:en": "Mohan",
+    "name:ur": "موہن",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566063,
+  "lat": 31.1000146,
+  "lon": 72.9326006,
+  "tags": {
+    "alt_name:en": "Chak 137 GB",
+    "alt_name:ur": "چک 137 گ ب",
+    "name": "نانک کوٹ",
+    "name:en": "Nanak Kot",
+    "name:ur": "نانک کوٹ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265567758,
+  "lat": 31.1053429,
+  "lon": 72.9539362,
+  "tags": {
+    "alt_name:en": "Chak 389 GB",
+    "alt_name:ur": "چک 389 گ ب",
+    "name": "صالح پور",
+    "name:en": "Salehpur",
+    "name:ur": "صالح پور",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265573537,
+  "lat": 31.1011817,
+  "lon": 72.9653737,
+  "tags": {
+    "name": "چک  390 گ ب",
+    "name:en": "Chak 390 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265573538,
+  "lat": 31.1252981,
+  "lon": 72.9501716,
+  "tags": {
+    "alt_name:en": "Chak 136 GB",
+    "alt_name:ur": "چک 136 گ ب",
+    "name": "بغداد پور",
+    "name:en": "Baghdadpur",
+    "name:ur": "بغداد پور",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265573539,
+  "lat": 31.1348699,
+  "lon": 72.9601107,
+  "tags": {
+    "alt_name:en": "Chak 136 GB",
+    "alt_name:ur": "چک 136 گ ب",
+    "name": "کلاں",
+    "name:en": "Kalan",
+    "name:ur": "کلاں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265573540,
+  "lat": 31.1279321,
+  "lon": 72.9738695,
+  "tags": {
+    "alt_name:en": "Chak 373 GB",
+    "alt_name:ur": "چک 373 گ ب",
+    "name": "خلدی",
+    "name:en": "Khaldi",
+    "name:ur": "خلدی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265573545,
+  "lat": 31.1220294,
+  "lon": 72.9820881,
+  "tags": {
+    "alt_name:en": "Chak 387 GB",
+    "alt_name:ur": "چک 387 گ ب",
+    "name": "منڈیھار",
+    "name:en": "Mandihar",
+    "name:ur": "منڈیھار",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265573546,
+  "lat": 31.1152747,
+  "lon": 73.0012341,
+  "tags": {
+    "alt_name:en": "Chak 388 GB",
+    "alt_name:ur": "چک 388 گ ب",
+    "name": "دُلچی مجرال",
+    "name:en": "Dulchi Majral",
+    "name:ur": "دُلچی مجرال",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265573558,
+  "lat": 31.1106458,
+  "lon": 73.0306538,
+  "tags": {
+    "name": "چک 461 گ ب",
+    "name:en": "Chak 461 GB",
+    "name:ur": "چک 461 گ ب",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265573559,
+  "lat": 31.1229188,
+  "lon": 73.0508151,
+  "tags": {
+    "name": "چک 385 گ ب",
+    "name:en": "Chak 385 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265573560,
+  "lat": 31.1302476,
+  "lon": 73.0323841,
+  "tags": {
+    "alt_name:en": "Chak 386 GB",
+    "alt_name:ur": "چک 386 گ ب",
+    "name": "سلطان پور",
+    "name:en": "Sultanpur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265573561,
+  "lat": 31.1319729,
+  "lon": 73.0177365,
+  "tags": {
+    "alt_name:en": "Chak 387 GB",
+    "alt_name:ur": "چک 386 گ ب",
+    "name": "بھری سمندری",
+    "name:en": "Bhari Samundri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265589912,
+  "lat": 31.1360250,
+  "lon": 72.9931926,
+  "tags": {
+    "alt_name:en": "Chak 573 GB",
+    "alt_name:ur": "چک 373 گ ب",
+    "name": "کرم سعد",
+    "name:en": "Karamsar",
+    "name:ur": "کرم سعد",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265589913,
+  "lat": 31.1457539,
+  "lon": 73.0030323,
+  "tags": {
+    "alt_name:en": "Chak 659 GB",
+    "alt_name:ur": "چک 659 گ ب",
+    "name": "پروان والہ",
+    "name:en": "Parwanwala",
+    "name:ur": "پروان والہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12290986595,
+  "lat": 31.2264682,
+  "lon": 73.0450177,
+  "tags": {
+    "alt_name:en": "Chak 88 GB",
+    "alt_name:ur": "چک ٨٨ گ ب",
+    "name": "ارونہ",
+    "name:en": "Rura",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12290986596,
+  "lat": 31.2364733,
+  "lon": 73.0621767,
+  "tags": {
+    "alt_name:en": "Chak 87 GB",
+    "alt_name:ur": "چک 87 گ ب",
+    "name": "با بے دی بیری",
+    "name:en": "Babe di Beri",
+    "name:ur": "ب با بے دی بیری",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12290986597,
+  "lat": 31.2417525,
+  "lon": 73.0838778,
+  "tags": {
+    "alt_name:en": "Chak 86 GB",
+    "alt_name:ur": "چک 86 گ ب",
+    "name": "گڑالہ",
+    "name:en": "Garala",
+    "name:ur": "گڑالہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12290986598,
+  "lat": 31.2544229,
+  "lon": 73.0959151,
+  "tags": {
+    "alt_name:en": "Chak 85 GB",
+    "alt_name:ur": "چک 85 گ ب",
+    "name": "مہانپور",
+    "name:en": "Mahanpur",
+    "name:ur": "مہانپور",
+    "place": "village"
+  }
+}
+
+  ]
+}

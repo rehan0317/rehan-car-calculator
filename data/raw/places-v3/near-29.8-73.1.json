@@ -1,0 +1,576 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:39:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 281410118,
+  "lat": 29.9935922,
+  "lon": 73.2527621,
+  "tags": {
+    "capital": "5",
+    "name": "بہاولنگر",
+    "name:ar": "بهاولنكر",
+    "name:bn": "ভাওয়ালনগর",
+    "name:de": "Bahawalnagar",
+    "name:en": "Bahawalnagar",
+    "name:es": "Bahawalnagar",
+    "name:et": "Bahawalnagar",
+    "name:fa": "بهاولنگر",
+    "name:fr": "Bahawalnagar",
+    "name:hi": "बहावलनगर",
+    "name:ja": "バハーワルナガル",
+    "name:kn": "ಬಹಾವಲ್ನಗರ್",
+    "name:ml": "ബഹാവൽനഗർ",
+    "name:pa": "ਬਹਾਵਲਨਗਰ",
+    "name:pnb": "بہاولنگر",
+    "name:ps": "بهاولنگر",
+    "name:ru": "Бахавалнагар",
+    "name:sd": "بهاولنگر",
+    "name:sr": "Бахавалнагар",
+    "name:uk": "Багавалнаґар",
+    "name:ur": "بہاولنگر",
+    "place": "city",
+    "population": "161033",
+    "wikidata": "Q1249932",
+    "wikipedia": "ur:بہاولنگر"
+  }
+},
+{
+  "type": "node",
+  "id": 1159088501,
+  "lat": 29.9167522,
+  "lon": 73.3377451,
+  "tags": {
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159088530,
+  "lat": 29.9190963,
+  "lon": 73.3315327,
+  "tags": {
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159100382,
+  "lat": 29.8345056,
+  "lon": 73.2821232,
+  "tags": {
+    "name": "چندے والی",
+    "name:en": "Chanday Wali",
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159100463,
+  "lat": 29.8516846,
+  "lon": 73.2890095,
+  "tags": {
+    "name": "جگا سنتیکا",
+    "name:en": "Jagga Sanateka",
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159100508,
+  "lat": 29.9187072,
+  "lon": 73.3221988,
+  "tags": {
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159100575,
+  "lat": 29.8967176,
+  "lon": 73.3162340,
+  "tags": {
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159125519,
+  "lat": 29.8155565,
+  "lon": 73.3156072,
+  "tags": {
+    "name": "رام پورا",
+    "name:en": "Rampura",
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 1159125676,
+  "lat": 29.8119431,
+  "lon": 73.3319872,
+  "tags": {
+    "name": "کوڑیاں والی",
+    "name:en": "Korian Wali",
+    "place": "village",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 9369123645,
+  "lat": 30.0434698,
+  "lon": 73.1349897,
+  "tags": {
+    "name": "سنتیکا",
+    "name:en": "Santeka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370841609,
+  "lat": 29.8162396,
+  "lon": 73.2508858,
+  "tags": {
+    "name": "قعلہ اقبال خاں",
+    "name:en": "Qila Iqbal khan",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9370841610,
+  "lat": 29.8367953,
+  "lon": 73.2305078,
+  "tags": {
+    "name": "کشن گڑھ",
+    "name:en": "Kishan Garh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871521,
+  "lat": 30.0071458,
+  "lon": 73.1833595,
+  "tags": {
+    "name": "نادر شاہ",
+    "name:en": "Nadir Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871522,
+  "lat": 30.0209351,
+  "lon": 73.1946609,
+  "tags": {
+    "name": "متران",
+    "name:en": "Matran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871523,
+  "lat": 30.0368674,
+  "lon": 73.2309432,
+  "tags": {
+    "name": "چک ہوتیانہ",
+    "name:en": "Chak Hotiana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871524,
+  "lat": 29.9594765,
+  "lon": 73.1963010,
+  "tags": {
+    "name": "مرلی گڑھ",
+    "name:en": "Murligarh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871525,
+  "lat": 29.9571875,
+  "lon": 73.2032480,
+  "tags": {
+    "name": "بستی اللہ دتہ بلوچ",
+    "name:en": "Basti Allah Data Baloch",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871530,
+  "lat": 29.9511254,
+  "lon": 73.1830814,
+  "tags": {
+    "name": "نماز والا",
+    "name:en": "Namaz Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871531,
+  "lat": 30.0110287,
+  "lon": 73.3039298,
+  "tags": {
+    "name": "چک سرور",
+    "name:en": "Chak Sarwar",
+    "old_name": "Samand Singh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871533,
+  "lat": 29.9477643,
+  "lon": 73.2329933,
+  "tags": {
+    "alt_name": "Hafizwala",
+    "name": "حافظ والا",
+    "name:en": "Hafiz Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871534,
+  "lat": 29.9337476,
+  "lon": 73.2535754,
+  "tags": {
+    "alt_name": "Bairwala",
+    "name": "بیروالہ",
+    "name:en": "Bair Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871535,
+  "lat": 29.9279106,
+  "lon": 73.2121726,
+  "tags": {
+    "alt_name": "Munawarpura",
+    "name": "چک جیتو منورپورہ",
+    "name:en": "Chak Jeto",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370871536,
+  "lat": 29.9753667,
+  "lon": 73.2643979,
+  "tags": {
+    "name": "چوغطہ آرِئیاں",
+    "name:en": "Choughta Arain",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627007,
+  "lat": 29.9779964,
+  "lon": 73.2824111,
+  "tags": {
+    "name": "کاٹ غلام رسول",
+    "name:en": "Kat Ghulam Rasool",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627008,
+  "lat": 29.9659384,
+  "lon": 73.2925030,
+  "tags": {
+    "name": "کاٹ کالے والی",
+    "name:en": "Kat Kalay Wali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627009,
+  "lat": 29.9688271,
+  "lon": 73.3073312,
+  "tags": {
+    "name": "Lukhmir Dhudi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627010,
+  "lat": 29.9491204,
+  "lon": 73.3245323,
+  "tags": {
+    "name": "کاٹ بولے والی",
+    "name:en": "Kat Bolay Wali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627011,
+  "lat": 29.8633746,
+  "lon": 73.2514483,
+  "tags": {
+    "name": "اڈا گجیانی",
+    "name:en": "Adda Gajiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627012,
+  "lat": 29.8769771,
+  "lon": 73.2598547,
+  "tags": {
+    "name": "کوٹ ہمیراج",
+    "name:en": "Kot Hammeraj",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627017,
+  "lat": 29.8881059,
+  "lon": 73.2739546,
+  "tags": {
+    "name": "کوٹ وزیرکا",
+    "name:en": "Kot Wazirka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627018,
+  "lat": 29.8965509,
+  "lon": 73.2826136,
+  "tags": {
+    "name": "Ghumana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627019,
+  "lat": 29.8747350,
+  "lon": 73.2829158,
+  "tags": {
+    "name": "بستی کلوکی",
+    "name:en": "Basti Kaloki",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627021,
+  "lat": 29.8514252,
+  "lon": 73.2747206,
+  "tags": {
+    "name": "جگا سنتیکا",
+    "name:en": "Moza Meena Sanateka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627022,
+  "lat": 29.8648038,
+  "lon": 73.2856635,
+  "tags": {
+    "name": "کاٹ شیر محمد",
+    "name:en": "Kat Sher Muhammad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627023,
+  "lat": 29.8172134,
+  "lon": 73.2902734,
+  "tags": {
+    "name": "Kot Dial Wali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627024,
+  "lat": 29.8099782,
+  "lon": 73.2853525,
+  "tags": {
+    "name": "کامل پورہ",
+    "name:en": "Kamil Pura",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627025,
+  "lat": 29.8279017,
+  "lon": 73.2529370,
+  "tags": {
+    "name": "گوبند پورہ",
+    "name:en": "Gobindpura",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627026,
+  "lat": 29.8439712,
+  "lon": 73.2473784,
+  "tags": {
+    "name": "سوائی والا",
+    "name:en": "Sawaiwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627027,
+  "lat": 29.8089648,
+  "lon": 73.2371461,
+  "tags": {
+    "name": "Jawahran Wali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627028,
+  "lat": 29.8092434,
+  "lon": 73.2133414,
+  "tags": {
+    "name": "Nanksar Naiwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627029,
+  "lat": 29.8225107,
+  "lon": 73.2030769,
+  "tags": {
+    "name": "منگلا نی والا",
+    "name:en": "Mangla Naiwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627056,
+  "lat": 29.8566866,
+  "lon": 73.1948144,
+  "tags": {
+    "name": "مہار وری",
+    "name:en": "Maharwali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627057,
+  "lat": 29.8303558,
+  "lon": 73.1702874,
+  "tags": {
+    "name": "نجیب آباد",
+    "name:en": "Najeebabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627058,
+  "lat": 29.8285191,
+  "lon": 73.1589123,
+  "tags": {
+    "name": "روہانہ",
+    "name:en": "Rohana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627059,
+  "lat": 29.8433427,
+  "lon": 73.1592174,
+  "tags": {
+    "name": "گجیانہ",
+    "name:en": "Gajyana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627060,
+  "lat": 29.8485330,
+  "lon": 73.1589206,
+  "tags": {
+    "name": "محمد پور",
+    "name:en": "Muhammad Pur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10742627061,
+  "lat": 29.8091534,
+  "lon": 73.1628599,
+  "tags": {
+    "name": "پنجکوسی",
+    "name:en": "Punjkosi",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 741166319,
+  "center": {
+    "lat": 29.8892769,
+    "lon": 73.1033272
+  },
+  "tags": {
+    "name": "IslamPur (Ganga-Singh)",
+    "place": "village",
+    "population": "500"
+  }
+},
+{
+  "type": "way",
+  "id": 907651611,
+  "center": {
+    "lat": 30.0059613,
+    "lon": 73.2414988
+  },
+  "tags": {
+    "name": "Basti hafizabad",
+    "place": "village"
+  }
+}
+
+  ]
+}

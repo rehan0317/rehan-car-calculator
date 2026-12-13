@@ -1,0 +1,259 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:07:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4310082025,
+  "lat": 30.0390352,
+  "lon": 72.3415849,
+  "tags": {
+    "name": "Faisal Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4310082026,
+  "lat": 30.0424149,
+  "lon": 72.3349535,
+  "tags": {
+    "name": "Allama Iqbal Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4310082071,
+  "lat": 30.0478655,
+  "lon": 72.3608736,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "General Bus Stand"
+  }
+},
+{
+  "type": "node",
+  "id": 4310102359,
+  "lat": 30.0432343,
+  "lon": 72.3535666,
+  "tags": {
+    "name": "Mandir Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5180636021,
+  "lat": 30.0289639,
+  "lon": 72.3124066,
+  "tags": {
+    "addr:postcode": "61100",
+    "addr:street": "Mailsi-Vehari Road",
+    "amenity": "hospital",
+    "email": "idrasif@hotmail.com",
+    "name": "KAM PEDIATRICS",
+    "name:en": "KAM PEDIATRICS",
+    "phone": "00923335313677",
+    "website": "http://kampediatrics.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13357467522,
+  "lat": 30.0449270,
+  "lon": 72.3500952,
+  "tags": {
+    "name": "وہاڑی",
+    "name:en": "Vehari",
+    "name:ur": "وہاڑی",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "VHR",
+    "train": "yes",
+    "wikidata": "Q7918401",
+    "wikipedia": "en:Vehari railway station"
+  }
+},
+{
+  "type": "way",
+  "id": 431786576,
+  "center": {
+    "lat": 30.0320414,
+    "lon": 72.3163092
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "COMSATS University Islamabad Vehari Campus",
+    "name:ur": "کامسٹس یونیورسٹی اسلام آباد وہاڑی کیمپس",
+    "website": "https://vehari.comsats.edu.pk/"
+  }
+},
+{
+  "type": "way",
+  "id": 680395676,
+  "center": {
+    "lat": 30.0416575,
+    "lon": 72.3483751
+  },
+  "tags": {
+    "name": "A block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680398052,
+  "center": {
+    "lat": 30.0425001,
+    "lon": 72.3508951
+  },
+  "tags": {
+    "name": "B block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680398053,
+  "center": {
+    "lat": 30.0434895,
+    "lon": 72.3534066
+  },
+  "tags": {
+    "name": "C block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680398054,
+  "center": {
+    "lat": 30.0444212,
+    "lon": 72.3564236
+  },
+  "tags": {
+    "name": "D block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680398055,
+  "center": {
+    "lat": 30.0454376,
+    "lon": 72.3593676
+  },
+  "tags": {
+    "name": "H block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399277,
+  "center": {
+    "lat": 30.0395389,
+    "lon": 72.3494268
+  },
+  "tags": {
+    "name": "E block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399278,
+  "center": {
+    "lat": 30.0402434,
+    "lon": 72.3519943
+  },
+  "tags": {
+    "name": "F block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399279,
+  "center": {
+    "lat": 30.0411912,
+    "lon": 72.3546224
+  },
+  "tags": {
+    "name": "G block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399847,
+  "center": {
+    "lat": 30.0395849,
+    "lon": 72.3468483
+  },
+  "tags": {
+    "name": "Sarhand Colony",
+    "name:ur": "سرہند کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399848,
+  "center": {
+    "lat": 30.0388954,
+    "lon": 72.3447629
+  },
+  "tags": {
+    "name": "Sheikh Cotton Colony",
+    "name:ur": "شیخ کاٹن کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399849,
+  "center": {
+    "lat": 30.0370193,
+    "lon": 72.3455798
+  },
+  "tags": {
+    "name": "Rehmania Colony",
+    "name:ur": "رحمانیہ کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399850,
+  "center": {
+    "lat": 30.0377425,
+    "lon": 72.3476922
+  },
+  "tags": {
+    "name": "Madina Colony",
+    "name:ur": "رحمانیہ کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680401049,
+  "center": {
+    "lat": 30.0376950,
+    "lon": 72.3318877
+  },
+  "tags": {
+    "name": "Peoples Colony",
+    "place": "suburb"
+  }
+}
+
+  ]
+}

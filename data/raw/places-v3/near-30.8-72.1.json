@@ -1,0 +1,269 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:07:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3375048078,
+  "lat": 30.9040497,
+  "lon": 72.1195089,
+  "tags": {
+    "name": "Sundhian Wali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3375050171,
+  "lat": 30.9635045,
+  "lon": 72.1528815,
+  "tags": {
+    "name": "قائم بھروانہ",
+    "name:en": "Qaim Bharwana",
+    "name:ur": "قائم بھروانہ",
+    "place": "village",
+    "wikidata": "Q7265856"
+  }
+},
+{
+  "type": "node",
+  "id": 5419871643,
+  "lat": 30.9646865,
+  "lon": 72.2528803,
+  "tags": {
+    "name": "وریام والا",
+    "name:en": "Waryam Wala",
+    "name:ur": "وریام والا",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265523187,
+  "lat": 30.8441165,
+  "lon": 72.1052565,
+  "tags": {
+    "name": "رکھ بھنگو",
+    "name:en": "Rakh Bhangoo",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265523196,
+  "lat": 30.8463739,
+  "lon": 72.1086198,
+  "tags": {
+    "name": "Ghagh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265523197,
+  "lat": 30.8470363,
+  "lon": 72.1142080,
+  "tags": {
+    "name": "Batrian Wali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566860,
+  "lat": 31.0222084,
+  "lon": 72.1542818,
+  "tags": {
+    "name": "بستی محرم سیال",
+    "name:en": "Basti Mahram Sial",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566898,
+  "lat": 31.0261233,
+  "lon": 72.1295062,
+  "tags": {
+    "name": "Bela Surbana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265570927,
+  "lat": 30.8511651,
+  "lon": 72.1194666,
+  "tags": {
+    "name": "دربار کالونی",
+    "name:en": "Darbar Colony",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265570951,
+  "lat": 30.8581680,
+  "lon": 72.1289874,
+  "tags": {
+    "name": "Bootay Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265570985,
+  "lat": 30.8825112,
+  "lon": 72.1522626,
+  "tags": {
+    "name": "Chak 502 JB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265570990,
+  "lat": 30.8948450,
+  "lon": 72.1370745,
+  "tags": {
+    "name": "Chak 503 JB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571105,
+  "lat": 30.9188831,
+  "lon": 72.1195141,
+  "tags": {
+    "name": "میرک سیال",
+    "name:en": "Mirak Sial",
+    "name:ur": "میرک سیال",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571154,
+  "lat": 30.9257001,
+  "lon": 72.1296228,
+  "tags": {
+    "name": "راسخ آباد",
+    "name:en": "Rasikh Abad",
+    "name:ur": "راسخ آباد",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571170,
+  "lat": 30.9330892,
+  "lon": 72.1344083,
+  "tags": {
+    "name": "اڈہ قاسم آباد",
+    "name:en": "Adda Qasim Abad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571171,
+  "lat": 30.9236677,
+  "lon": 72.1421436,
+  "tags": {
+    "name": "Qaim Kathia",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571175,
+  "lat": 30.9213122,
+  "lon": 72.1546957,
+  "tags": {
+    "name": "Pir Bahadar Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571193,
+  "lat": 30.9397509,
+  "lon": 72.1602344,
+  "tags": {
+    "name": "Shah Sadiq Nehang",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571194,
+  "lat": 30.9430345,
+  "lon": 72.1476822,
+  "tags": {
+    "name": "بستی سردار محمد کاٹھیہ",
+    "name:en": "Basti Sardar Muhammad Kathia",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571294,
+  "lat": 30.9930234,
+  "lon": 72.1384992,
+  "tags": {
+    "name": "چک غلام جیلانی",
+    "name:en": "Chak Ghulam Jilani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571312,
+  "lat": 30.9804339,
+  "lon": 72.1304393,
+  "tags": {
+    "name": "Nawan Shehar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571330,
+  "lat": 30.9809356,
+  "lon": 72.1445017,
+  "tags": {
+    "name": "Chak 46 HF",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571331,
+  "lat": 31.0013886,
+  "lon": 72.1461439,
+  "tags": {
+    "name": "Dera Mahar Noor Budhwana",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 942911096,
+  "center": {
+    "lat": 30.7986353,
+    "lon": 72.2559672
+  },
+  "tags": {
+    "name": "Chak 327 GB",
+    "place": "village"
+  }
+}
+
+  ]
+}

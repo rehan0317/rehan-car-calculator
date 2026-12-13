@@ -1,0 +1,25 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:10:52Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 287542063,
+  "center": {
+    "lat": 31.4963566,
+    "lon": 73.0642979
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sargodha Industrial Estate",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

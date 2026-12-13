@@ -1,0 +1,86 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:00:48Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4723841689,
+  "lat": 30.2959633,
+  "lon": 71.9206824,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Al-Noor Hospital",
+    "name:en": "Al-Noor Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4845522025,
+  "lat": 30.3067362,
+  "lon": 71.9166999,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Noreen Nishat",
+    "name:en": "Noreen Nishat"
+  }
+},
+{
+  "type": "node",
+  "id": 5424316021,
+  "lat": 30.2818738,
+  "lon": 71.9145437,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "DHQ KHANEWAL"
+  }
+},
+{
+  "type": "node",
+  "id": 13308145776,
+  "lat": 30.2970044,
+  "lon": 71.9226255,
+  "tags": {
+    "addr:city": "Khanewal",
+    "addr:postcode": "58250",
+    "addr:street": "Ehlay Hadees Choek",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "dentist",
+    "name": "Khanewal Dental Complex",
+    "operator": "Dr Sheraz Rana",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 1373822932,
+  "center": {
+    "lat": 30.3097443,
+    "lon": 71.9297962
+  },
+  "tags": {
+    "building": "train_station",
+    "name": "خانیوال جنکشن ریلوے اسٹیشن",
+    "name:en": "Khanewal Junction Railway Station",
+    "name:ur": "خانیوال جنکشن ریلوے اسٹیشن",
+    "network": "Pakistan",
+    "operator": "Pakistan Railway",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KWL",
+    "train": "yes",
+    "wikidata": "Q14638610",
+    "wikipedia": "en:Khanewal Junction Railway Station"
+  }
+}
+
+  ]
+}

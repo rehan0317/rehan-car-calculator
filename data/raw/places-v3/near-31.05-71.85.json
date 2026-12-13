@@ -1,0 +1,89 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:50:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 302929255,
+  "lat": 31.1661781,
+  "lon": 72.0972149,
+  "tags": {
+    "capital": "6",
+    "is_in": "Pakistan, Punjab, Jhang District",
+    "name": "اٹهاره ہزارى",
+    "name:ar": "أتارا هازاري",
+    "name:de": "Athara Hazari",
+    "name:en": "Atharan Hazari",
+    "name:es": "Athara Hazari",
+    "name:fr": "Athara Hazari",
+    "name:hi": "अठारह हज़ारी",
+    "name:ja": "アターラ・ハザリ",
+    "name:ml": "അഠാര ഹസാരി",
+    "name:pnb": "اٹھاراں ہزاری",
+    "name:ru": "Атхаран-Хазари",
+    "name:ur": "اٹهاره ہزارى",
+    "place": "town",
+    "population": "27561",
+    "wikidata": "Q4813276",
+    "wikipedia": "en:Athara Hazari"
+  }
+},
+{
+  "type": "node",
+  "id": 3591035305,
+  "lat": 31.1797879,
+  "lon": 72.0911134,
+  "tags": {
+    "name": "Munirabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3591035306,
+  "lat": 31.1873695,
+  "lon": 72.0749986,
+  "tags": {
+    "name": "Wasu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3591035307,
+  "lat": 31.1933902,
+  "lon": 72.0801056,
+  "tags": {
+    "name": "Astana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10749628763,
+  "lat": 31.2574724,
+  "lon": 71.9108563,
+  "tags": {
+    "name": "بھریڑی",
+    "name:en": "Bhareri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10749628764,
+  "lat": 31.2679385,
+  "lon": 71.9106185,
+  "tags": {
+    "name": "Kallaun Wala",
+    "place": "village"
+  }
+}
+
+  ]
+}

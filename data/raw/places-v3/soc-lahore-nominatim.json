@@ -1,0 +1,104 @@
+{
+"elements": [
+{
+"type": "relation",
+"id": 17405125,
+"lat": 31.4800151,
+"lon": 74.3938664,
+"tags": {
+"name": "DHA Phase 1",
+"landuse": "residential",
+"source:hark": "Nominatim search 2026-12-13"
+}
+},
+{
+"type": "way",
+"id": 628077008,
+"lat": 31.476647,
+"lon": 74.4052017,
+"tags": {
+"name": "DHA Phase 2",
+"landuse": "residential",
+"source:hark": "Nominatim search 2026-12-13"
+}
+},
+{
+"type": "way",
+"id": 1267596208,
+"lat": 31.4739986,
+"lon": 74.3773856,
+"tags": {
+"name": "DHA Phase 3",
+"landuse": "residential",
+"source:hark": "Nominatim search 2026-12-13"
+}
+},
+{
+"type": "way",
+"id": 628492172,
+"lat": 31.461237,
+"lon": 74.3876385,
+"tags": {
+"name": "DHA Phase 4",
+"landuse": "residential",
+"source:hark": "Nominatim search 2026-12-13"
+}
+},
+{
+"type": "way",
+"id": 1267594352,
+"lat": 31.4634629,
+"lon": 74.4104255,
+"tags": {
+"name": "DHA Phase 5",
+"landuse": "residential",
+"source:hark": "Nominatim search 2026-12-13"
+}
+},
+{
+"type": "way",
+"id": 1266940195,
+"lat": 31.4790807,
+"lon": 74.4629725,
+"tags": {
+"name": "DHA Phase 6",
+"landuse": "residential",
+"source:hark": "Nominatim search 2026-12-13"
+}
+},
+{
+"type": "way",
+"id": 628500912,
+"lat": 31.4634638,
+"lon": 74.4900654,
+"tags": {
+"name": "DHA Phase 7",
+"landuse": "residential",
+"source:hark": "Nominatim search 2026-12-13"
+}
+},
+{
+"type": "way",
+"id": 628502289,
+"lat": 31.4910985,
+"lon": 74.4448543,
+"tags": {
+"name": "DHA Phase 8",
+"landuse": "residential",
+"source:hark": "Nominatim search 2026-12-13"
+}
+},
+{
+"type": "relation",
+"id": 17414530,
+"lat": 31.442939,
+"lon": 74.4427101,
+"tags": {
+"name": "DHA Phase 9",
+"landuse": "residential",
+"source:hark": "Nominatim search 2026-12-13"
+}
+}
+],
+"note": "Built from Nominatim search results nom-dha-N.json (DHA Phase N Lahore), 2026-12-13"
+}

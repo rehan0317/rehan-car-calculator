@@ -1,0 +1,332 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:37:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2496259453,
+  "lat": 30.0138258,
+  "lon": 72.2487690,
+  "tags": {
+    "name": "103WB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2496259483,
+  "lat": 30.0212839,
+  "lon": 72.2573880,
+  "tags": {
+    "name": "89WB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2496259532,
+  "lat": 30.0329829,
+  "lon": 72.1953047,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2496259541,
+  "lat": 30.0350067,
+  "lon": 72.2151996,
+  "tags": {
+    "name": "155WB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2585615086,
+  "lat": 29.8259790,
+  "lon": 72.1005259,
+  "tags": {
+    "name": "Halim Khichchi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2585616109,
+  "lat": 29.8475519,
+  "lon": 72.1058903,
+  "tags": {
+    "name": "Safeer Nagar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4310044284,
+  "lat": 30.0351742,
+  "lon": 72.3128743,
+  "tags": {
+    "name": "Pir Murad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4310082025,
+  "lat": 30.0390352,
+  "lon": 72.3415849,
+  "tags": {
+    "name": "Faisal Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4310082026,
+  "lat": 30.0424149,
+  "lon": 72.3349535,
+  "tags": {
+    "name": "Allama Iqbal Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8455746340,
+  "lat": 30.0447871,
+  "lon": 72.3489871,
+  "tags": {
+    "name": "وِہاڑی‎",
+    "name:en": "Vehari",
+    "name:hi": "वेहाड़ी",
+    "name:ml": "വെഹാരി",
+    "name:pa": "ਵਿਹਾੜੀ",
+    "name:pnb": "وہاڑی",
+    "name:ps": "ويهاړي",
+    "name:sd": "وهاڙي",
+    "name:ur": "وہاڑی",
+    "place": "city"
+  }
+},
+{
+  "type": "way",
+  "id": 242075512,
+  "center": {
+    "lat": 30.0135250,
+    "lon": 72.2710026
+  },
+  "tags": {
+    "name": "97WB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 392200749,
+  "center": {
+    "lat": 29.9563551,
+    "lon": 72.3035167
+  },
+  "tags": {
+    "addr:city": "VEhari",
+    "addr:housenumber": "Chak Number 65/WB",
+    "addr:postcode": "61100",
+    "name": "Chak Number 65/WB",
+    "place": "village",
+    "population": "25000"
+  }
+},
+{
+  "type": "way",
+  "id": 405746689,
+  "center": {
+    "lat": 29.9776608,
+    "lon": 72.2241008
+  },
+  "tags": {
+    "name": "107 W/B",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 405748966,
+  "center": {
+    "lat": 29.9645891,
+    "lon": 72.2785722
+  },
+  "tags": {
+    "name": "Chak 69 W/B",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 673938863,
+  "center": {
+    "lat": 30.0348300,
+    "lon": 72.2468099
+  },
+  "tags": {
+    "name": "87WB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 677260239,
+  "center": {
+    "lat": 30.0267666,
+    "lon": 72.2457699
+  },
+  "tags": {
+    "name": "Adda Chakrala",
+    "name:pnb": "اڈہ چکڑالہ",
+    "name:ur": "اڈہ چکڑالہ",
+    "place": "town"
+  }
+},
+{
+  "type": "way",
+  "id": 680395676,
+  "center": {
+    "lat": 30.0416575,
+    "lon": 72.3483751
+  },
+  "tags": {
+    "name": "A block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680398052,
+  "center": {
+    "lat": 30.0425001,
+    "lon": 72.3508951
+  },
+  "tags": {
+    "name": "B block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399277,
+  "center": {
+    "lat": 30.0395389,
+    "lon": 72.3494268
+  },
+  "tags": {
+    "name": "E block",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399847,
+  "center": {
+    "lat": 30.0395849,
+    "lon": 72.3468483
+  },
+  "tags": {
+    "name": "Sarhand Colony",
+    "name:ur": "سرہند کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399848,
+  "center": {
+    "lat": 30.0388954,
+    "lon": 72.3447629
+  },
+  "tags": {
+    "name": "Sheikh Cotton Colony",
+    "name:ur": "شیخ کاٹن کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399849,
+  "center": {
+    "lat": 30.0370193,
+    "lon": 72.3455798
+  },
+  "tags": {
+    "name": "Rehmania Colony",
+    "name:ur": "رحمانیہ کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680399850,
+  "center": {
+    "lat": 30.0377425,
+    "lon": 72.3476922
+  },
+  "tags": {
+    "name": "Madina Colony",
+    "name:ur": "رحمانیہ کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680401049,
+  "center": {
+    "lat": 30.0376950,
+    "lon": 72.3318877
+  },
+  "tags": {
+    "name": "Peoples Colony",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 680681312,
+  "center": {
+    "lat": 30.0484482,
+    "lon": 72.3523013
+  },
+  "tags": {
+    "description": "Vehari also spelled Vihari (Urdu: وِہاڑی ‎), is a city about 100 km (62 mi) from the historical city of Multan and is the headquarters of Vehari District in the Punjab province of Pakistan. It is at the Multan Delhi Road constructed by Indian Muslim Emper",
+    "ele": "135",
+    "name": "وہاڑی",
+    "name:ar": "وهاري",
+    "name:en": "Vehari",
+    "name:fa": "وهاری",
+    "name:hi": "वेहाड़ी",
+    "name:ur": "وہاڑی",
+    "place": "city",
+    "population": "145464",
+    "wikidata": "Q1251249",
+    "wikipedia": "en:Vehari"
+  }
+},
+{
+  "type": "way",
+  "id": 975730446,
+  "center": {
+    "lat": 30.0484892,
+    "lon": 72.2325303
+  },
+  "tags": {
+    "name": "85WB",
+    "name:ur": "چک 85 ڈبلیو بی",
+    "place": "village"
+  }
+}
+
+  ]
+}

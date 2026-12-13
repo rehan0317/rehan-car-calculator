@@ -78,6 +78,18 @@ def q_city(b):
     return "[out:json][timeout:120];(" + ";".join(sel) + ";);out center tags;"
 
 
+SOC_CITIES = ["lahore", "islamabad", "rawalpindi", "faisalabad", "multan", "sahiwal"]
+
+
+def q_soc(b):
+    """Named housing phases/sectors (DHA, Defence, Bahria, Askari, '... Phase N')
+    that OSM maps as landuse=residential areas rather than place nodes."""
+    bb = f"{b[0]},{b[1]},{b[2]},{b[3]}"
+    rx = "(DHA|D[.]H[.]A|Defen[cs]e|Bahria|Askari|Phase)"
+    return (f'[out:json][timeout:120];(way["landuse"="residential"]["name"~"{rx}",i]({bb});'
+            f'relation["landuse"="residential"]["name"~"{rx}",i]({bb}););out center tags;')
+
+
 def fetch(path, query):
     if os.path.exists(path):
         try:
@@ -116,6 +128,20 @@ def main():
     if which in ("all", "cities"):
         for name, b in CITIES.items():
             jobs.append((os.path.join(RAW, f"city-{name}.json"), q_city(b)))
+    if which in ("all", "soc"):
+        for name in SOC_CITIES:
+            jobs.append((os.path.join(RAW, f"soc-{name}.json"), q_soc(CITIES[name])))
+    if which in ("all", "split"):
+        # Tiles that kept timing out on the mirror, split in four.
+        for prefix, b, qf in [("near-30.55-73.1", (30.55, 73.1, 30.8, 73.35), q_near),
+                              ("soc-lahore", CITIES["lahore"], q_soc)]:
+            if os.path.exists(os.path.join(RAW, prefix + ".json")):
+                continue
+            mlat, mlon = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+            for i, sb in enumerate([(b[0], b[1], mlat, mlon), (b[0], mlon, mlat, b[3]),
+                                    (mlat, b[1], b[2], mlon), (mlat, mlon, b[2], b[3])]):
+                sb = tuple(round(x, 3) for x in sb)
+                jobs.append((os.path.join(RAW, f"{prefix}-q{i}.json"), qf(sb)))
     for path, q in jobs:
         st = fetch(path, q)
         n = len(json.load(open(path))["elements"]) if st != "FAILED" else -1

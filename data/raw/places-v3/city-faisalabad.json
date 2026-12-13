@@ -1,0 +1,4644 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:54:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 894685630,
+  "lat": 31.3854571,
+  "lon": 73.0798517,
+  "tags": {
+    "name": "علامہ اقبال کالونی",
+    "name:en": "Allama Iqbal Colony",
+    "name:ur": "علامہ اقبال کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2758021939,
+  "lat": 31.3807290,
+  "lon": 73.0791501,
+  "tags": {
+    "name": "D Type Colony",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2758046293,
+  "lat": 31.3873247,
+  "lon": 73.0675951,
+  "tags": {
+    "name": "سمن آباد",
+    "name:en": "Samanabad",
+    "name:ur": "سمن آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2758047726,
+  "lat": 31.3809660,
+  "lon": 73.0678590,
+  "tags": {
+    "name": "نثار کالونی",
+    "name:en": "Nisar Colony",
+    "name:ur": "نثار کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2912530954,
+  "lat": 31.4086096,
+  "lon": 73.0988767,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Rex City"
+  }
+},
+{
+  "type": "node",
+  "id": 2912532536,
+  "lat": 31.4076857,
+  "lon": 73.0985199,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Satiana Road",
+    "name": "Rehman Heights",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 2913717138,
+  "lat": 31.4132029,
+  "lon": 73.1136047,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Jaranwala Road",
+    "name": "Mediacom Shopping Cneter",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 2913762181,
+  "lat": 31.4226762,
+  "lon": 73.0865772,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Club Road",
+    "amenity": "hospital",
+    "contact:email": "ms.ic.fsd@punjab.gov.pk",
+    "contact:phone": "+92 41-9201529",
+    "contact:website": "http://www.fic.gop.pk/",
+    "healthcare": "hospital",
+    "healthcare:speciality": "cardiology",
+    "name": "Faisalabad Institute of Cardiology"
+  }
+},
+{
+  "type": "node",
+  "id": 2913762441,
+  "lat": 31.4221890,
+  "lon": 73.0902068,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Mall Road",
+    "name": "Regency Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 2913763715,
+  "lat": 31.4163410,
+  "lon": 73.0719575,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "النور ہسپتال",
+    "name:en": "Al Noor Hospital",
+    "name:ur": "النور ہسپتال"
+  }
+},
+{
+  "type": "node",
+  "id": 2913842704,
+  "lat": 31.4092598,
+  "lon": 73.1103494,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Ripple Lane",
+    "name": "Hassan Shopping Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 2913846210,
+  "lat": 31.4089216,
+  "lon": 73.1101401,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Ripple Lane",
+    "name": "Ripple Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4130580999,
+  "lat": 31.3851864,
+  "lon": 73.0664689,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Hospital Road",
+    "amenity": "hospital",
+    "name": "Government General Hospital Samanabad",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 4218549289,
+  "lat": 31.4421405,
+  "lon": 73.0314347,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Independent University Hospital",
+    "website": "https://indmedcol.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4501928635,
+  "lat": 31.4596300,
+  "lon": 73.1067125,
+  "tags": {
+    "name": "غازی آباد 1",
+    "name:en": "Ghaziabad 1",
+    "name:ur": "غازی آباد 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4547898290,
+  "lat": 31.4478490,
+  "lon": 73.0792811,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:postcode": "38000",
+    "addr:street": "Punj Pullian Road",
+    "amenity": "bus_station",
+    "internet_access": "wlan",
+    "name": "Daewoo Terminal Faisalabad",
+    "name:en": "Daewoo Terminal Faisalabad",
+    "phone": "041111007008",
+    "website": "https://daewoo.com.pk/"
+  }
+},
+{
+  "type": "node",
+  "id": 4570439189,
+  "lat": 31.4141979,
+  "lon": 73.1129579,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:postcode": "38000",
+    "addr:street": "Jaranwala Road",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Kardar Specialist Hospital",
+    "name:en": "Kardar Specialist Hospital",
+    "name:ur": "کار دار ہسپتال",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4739080643,
+  "lat": 31.4159616,
+  "lon": 73.1020506,
+  "tags": {
+    "addr:city": "Lahore",
+    "addr:street": "East Canal Road",
+    "amenity": "hospital",
+    "name": "Faisal Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4739080644,
+  "lat": 31.4158475,
+  "lon": 73.1019231,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Faisal Hospital",
+    "name:en": "Faisal Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4793485622,
+  "lat": 31.4270802,
+  "lon": 73.1273911,
+  "tags": {
+    "amenity": "hospital",
+    "email": "info@primecarehospital.com",
+    "name": "Prime Care Hospital",
+    "name:en": "Prime Care Hospital",
+    "opening_hours": "24/7",
+    "phone": "+923228882323",
+    "website": "https://www.primecarehospital.com/",
+    "wikidata": "Q30591344"
+  }
+},
+{
+  "type": "node",
+  "id": 5106898222,
+  "lat": 31.4178099,
+  "lon": 73.0950987,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Rajbah Road",
+    "amenity": "bus_station",
+    "name": "New Subhan",
+    "name:en": "New Subhan"
+  }
+},
+{
+  "type": "node",
+  "id": 5137257337,
+  "lat": 31.4174158,
+  "lon": 73.0946630,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Rajbah Road",
+    "amenity": "bus_station",
+    "name": "Kohistan Bus Station"
+  }
+},
+{
+  "type": "node",
+  "id": 5169625525,
+  "lat": 31.4492173,
+  "lon": 73.0814780,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:postcode": "38000",
+    "addr:street": "Jail Road",
+    "amenity": "hospital",
+    "facebook": "https://www.facebook.com/alliedhospital/",
+    "name": "Allied Hospital",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 5193820226,
+  "lat": 31.4352488,
+  "lon": 73.0805041,
+  "tags": {
+    "addr:postcode": "38000",
+    "addr:street": "Race Course Road",
+    "amenity": "hospital",
+    "name": "Umar Hospital",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 5208202328,
+  "lat": 31.4190989,
+  "lon": 73.1146579,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Susan Road",
+    "amenity": "hospital",
+    "name": "Global Medical Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 5254139609,
+  "lat": 31.4208745,
+  "lon": 73.0760374,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Eid Gah Road",
+    "amenity": "bus_station",
+    "name": "Urban Transport Terminal"
+  }
+},
+{
+  "type": "node",
+  "id": 5254139611,
+  "lat": 31.4205794,
+  "lon": 73.0718921,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Narwala Road",
+    "name": "Allied Center",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5254139614,
+  "lat": 31.4159626,
+  "lon": 73.0723430,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Imam Bargah Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Office District Officer Health III"
+  }
+},
+{
+  "type": "node",
+  "id": 5254139732,
+  "lat": 31.4081620,
+  "lon": 73.0741625,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Dijkot Road",
+    "amenity": "marketplace",
+    "name": "Quaid-e-Azam Market"
+  }
+},
+{
+  "type": "node",
+  "id": 5254213552,
+  "lat": 31.3949491,
+  "lon": 73.0695860,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "College Road",
+    "amenity": "university",
+    "name": "University of Education, Faisalabad Campus"
+  }
+},
+{
+  "type": "node",
+  "id": 5254213574,
+  "lat": 31.3740542,
+  "lon": 73.0363349,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Boulevard Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Noor Samand Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5254213582,
+  "lat": 31.3926757,
+  "lon": 73.0732128,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Samanabad Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Elahi General Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5254213584,
+  "lat": 31.3922954,
+  "lon": 73.0735774,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Samanabad Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dogar Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5254213592,
+  "lat": 31.3931886,
+  "lon": 72.9705493,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Air Port Sarhala Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Rahman Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5255258610,
+  "lat": 31.4181740,
+  "lon": 73.0738318,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "اقبال ہسپتال",
+    "name:en": "Iqbal Hospital",
+    "name:ur": "اقبال ہسپتال"
+  }
+},
+{
+  "type": "node",
+  "id": 5255258615,
+  "lat": 31.4461876,
+  "lon": 73.0890791,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad-Sheikhupura-Lahore Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Saahil Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5255259228,
+  "lat": 31.4228437,
+  "lon": 73.0787144,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Chiniot Bazar",
+    "name": "City Heart Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255259229,
+  "lat": 31.4223684,
+  "lon": 73.0787591,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Chiniot Bazar",
+    "name": "Gulkari by NCA",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255259237,
+  "lat": 31.4208424,
+  "lon": 73.0766419,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Kotwali Road",
+    "name": "Rasool Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255259244,
+  "lat": 31.4207691,
+  "lon": 73.0788923,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Gol Bazar",
+    "amenity": "marketplace",
+    "name": "Chiniot Bazar"
+  }
+},
+{
+  "type": "node",
+  "id": 5255320033,
+  "lat": 31.4199079,
+  "lon": 73.0813078,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:street": "Outer Gound",
+    "name": "Jubilee Centre",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255320035,
+  "lat": 31.4205998,
+  "lon": 73.0819426,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Circular Road",
+    "name": "Sadeeq Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255320040,
+  "lat": 31.4185570,
+  "lon": 73.0740377,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Kotwali Road",
+    "amenity": "marketplace",
+    "name": "Nazria Pakistan Square"
+  }
+},
+{
+  "type": "node",
+  "id": 5255390613,
+  "lat": 31.4117290,
+  "lon": 73.1051880,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Chenone Road",
+    "name": "Paradise Atrium Site",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255390617,
+  "lat": 31.4253754,
+  "lon": 73.0914374,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad - Sargodha Road",
+    "name": "Arshad Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255390618,
+  "lat": 31.4253379,
+  "lon": 73.0922967,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad - Sargodha Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Mian Muhammad Trust Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5255391832,
+  "lat": 31.4115346,
+  "lon": 73.0680565,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Old Grand Market Road",
+    "amenity": "marketplace",
+    "name": "Old Vegetable Market"
+  }
+},
+{
+  "type": "node",
+  "id": 5255617521,
+  "lat": 31.4078674,
+  "lon": 73.0595974,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Street 6",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Anmol Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5255617524,
+  "lat": 31.4076451,
+  "lon": 73.0628572,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Old Grand Market Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sughra Trust Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5255617528,
+  "lat": 31.4195400,
+  "lon": 73.1158963,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Susan Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Punjab Social Security Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5255617529,
+  "lat": 31.4201692,
+  "lon": 73.1174485,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Susan Road",
+    "amenity": "marketplace",
+    "name": "Chenab Market"
+  }
+},
+{
+  "type": "node",
+  "id": 5255617544,
+  "lat": 31.4113163,
+  "lon": 73.1118116,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Ripple Lane",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Makki Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5255617547,
+  "lat": 31.4050393,
+  "lon": 73.1076608,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Main Blvd",
+    "name": "Rabi Centre",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255617548,
+  "lat": 31.4049332,
+  "lon": 73.1082927,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Main Blvd",
+    "name": "Galaxy Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255617555,
+  "lat": 31.4070327,
+  "lon": 73.1089761,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "D Ground Road",
+    "name": "City Mega Mart",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255873671,
+  "lat": 31.4088921,
+  "lon": 73.0973496,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Satiana road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Maqsooda Zia Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5255873672,
+  "lat": 31.4086574,
+  "lon": 73.0973000,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Satiana Road",
+    "name": "Ismail Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5255971121,
+  "lat": 31.4475206,
+  "lon": 73.0869220,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Al Halal Travels",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5259239733,
+  "lat": 31.4227880,
+  "lon": 73.0648396,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Gulberg Thana Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Yaseen Memorial Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5259239742,
+  "lat": 31.4200586,
+  "lon": 73.0621142,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Gulberg Thana Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "National Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5259239765,
+  "lat": 31.4176509,
+  "lon": 73.0649379,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Gulberg Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Chiniot General Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5259239766,
+  "lat": 31.4180777,
+  "lon": 73.0644002,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:street": "گلبرگ روڈ",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "الرحمٰن ہسپتال",
+    "name:en": "Al Rehman Hospital",
+    "name:ur": "الرحمٰن ہسپتال"
+  }
+},
+{
+  "type": "node",
+  "id": 5259239774,
+  "lat": 31.4184215,
+  "lon": 73.0690310,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Bakar Mandi link Road",
+    "name": "BC Tower",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5259596722,
+  "lat": 31.4071476,
+  "lon": 73.1124329,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Hakeem Sultan Ahmad Dawoodi Road",
+    "name": "Paradise Tower",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5259596729,
+  "lat": 31.4103513,
+  "lon": 73.1077030,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Chenone Road",
+    "name": "City Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5259596731,
+  "lat": 31.4106043,
+  "lon": 73.1074160,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Chenone Road",
+    "name": "Regent Mall & Hotel",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5259596733,
+  "lat": 31.4472583,
+  "lon": 73.0763456,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Green View Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Muhammad Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5259596741,
+  "lat": 31.4463383,
+  "lon": 73.0802892,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Jail Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Siddique Orthopaedic & Rehabilitation Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 5259596742,
+  "lat": 31.4477241,
+  "lon": 73.0795462,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Punj Pullian Road",
+    "name": "Mujtaba Center",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5259596744,
+  "lat": 31.4500299,
+  "lon": 73.0831993,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Jail Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Punjab Institute of Nuclear Medicine"
+  }
+},
+{
+  "type": "node",
+  "id": 5259596752,
+  "lat": 31.4501677,
+  "lon": 73.0859736,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad - Sargodha Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Maqsooda Zia Executive Clinics Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5259596759,
+  "lat": 31.4180630,
+  "lon": 73.0406177,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Bakar Mandi Road",
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "name": "Government Veterinary Hospital Chak No 220 RB Faisalabad"
+  }
+},
+{
+  "type": "node",
+  "id": 5259931201,
+  "lat": 31.4061061,
+  "lon": 73.1118378,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "D Ground Road",
+    "amenity": "marketplace",
+    "name": "D Ground Market"
+  }
+},
+{
+  "type": "node",
+  "id": 5259931206,
+  "lat": 31.4042909,
+  "lon": 73.1155608,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Hakeem Sultan Ahmad Dawood Road",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Shifa Internation Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5259931219,
+  "lat": 31.4026052,
+  "lon": 73.1123236,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Imam Hussain Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dr.Shagufta Zaheer Maternity Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 5259932325,
+  "lat": 31.4040492,
+  "lon": 73.1093797,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Imam Hussain Road",
+    "amenity": "university",
+    "name": "Preston University Faisalabad"
+  }
+},
+{
+  "type": "node",
+  "id": 5259932326,
+  "lat": 31.4024490,
+  "lon": 73.1058349,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Satiana Road",
+    "amenity": "marketplace",
+    "name": "Kohistan Market"
+  }
+},
+{
+  "type": "node",
+  "id": 5259932329,
+  "lat": 31.4030194,
+  "lon": 73.1041586,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Satiana Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Saad Surgimed Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5260083598,
+  "lat": 31.4339972,
+  "lon": 73.0927874,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad - Sargodha Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Omer Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263409087,
+  "lat": 31.4198987,
+  "lon": 73.0769111,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Gol Bazar",
+    "name": "Hameed Center",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5263409100,
+  "lat": 31.4134145,
+  "lon": 73.0868471,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Tata Bazar Road",
+    "name": "Sitara Laal Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5263409106,
+  "lat": 31.4061424,
+  "lon": 73.0769529,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Nishtar Road",
+    "amenity": "marketplace",
+    "name": "Dosobarah Market"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913083,
+  "lat": 31.4195775,
+  "lon": 73.1042520,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad-Sangla Hill Road Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Doctors Specialist Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913084,
+  "lat": 31.4432116,
+  "lon": 73.0990829,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Raja Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Aziz Fatima Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913085,
+  "lat": 31.4420136,
+  "lon": 73.0256753,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Bhawana-Aminpur Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Independent University Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913086,
+  "lat": 31.4201747,
+  "lon": 73.1221338,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Green Belt Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Mujahid Hospital Medical Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913089,
+  "lat": 31.4203019,
+  "lon": 73.0926401,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Mall Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Asghar General Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913090,
+  "lat": 31.4205146,
+  "lon": 73.0931274,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Mall Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Liver Center"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913091,
+  "lat": 31.4199755,
+  "lon": 73.0938123,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:street": "مال روڈ",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "کارڈیک سنٹر",
+    "name:en": "Cardiac Centre",
+    "name:ur": "کارڈیک سنٹر"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913094,
+  "lat": 31.4213288,
+  "lon": 73.0929432,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Mall Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Medicare Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913096,
+  "lat": 31.4471953,
+  "lon": 73.0975185,
+  "tags": {
+    "addr:city": "Faislabad",
+    "addr:street": "Lahore Sheikhupura Faisalabad Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Al Amin Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913097,
+  "lat": 31.4826741,
+  "lon": 73.0793325,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad - Sargodha Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Darul Sehat Trust Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913101,
+  "lat": 31.4036940,
+  "lon": 73.1299724,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad Jaranwala Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Jinnah Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913108,
+  "lat": 31.4234044,
+  "lon": 73.0654897,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Gulberg Thana Road",
+    "name": "Bareeze",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913110,
+  "lat": 31.4228851,
+  "lon": 73.0578657,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Gulberg Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Haleema Medicare Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913113,
+  "lat": 31.4004856,
+  "lon": 73.1325914,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Farid Town",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Al-Madina Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913115,
+  "lat": 31.3811832,
+  "lon": 73.1229873,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Younas Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Syeda Khatoon-e-Jannat Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913116,
+  "lat": 31.3838148,
+  "lon": 73.0818394,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Main Road, Allama Iqbal Colony",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Rehman Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913117,
+  "lat": 31.4262768,
+  "lon": 73.0350866,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Bakar Mandi Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Tahir Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913119,
+  "lat": 31.4004359,
+  "lon": 73.1003622,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Tufail Shaheed Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Aqsa Trust Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913120,
+  "lat": 31.4038407,
+  "lon": 73.1357297,
+  "tags": {
+    "addr:city": "Fareed Town",
+    "addr:street": "Jaranwala Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Ali Sher Trust Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913721,
+  "lat": 31.4041074,
+  "lon": 73.1353689,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Jaranwala Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Adam Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913727,
+  "lat": 31.4445925,
+  "lon": 73.0989989,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Raja Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Mother Care Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913733,
+  "lat": 31.4418746,
+  "lon": 73.0455823,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Kashmir Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government General Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913735,
+  "lat": 31.4418521,
+  "lon": 73.0427999,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Ghulam Muhammadabad Road",
+    "amenity": "marketplace",
+    "name": "Fruit & Vegetables Market"
+  }
+},
+{
+  "type": "node",
+  "id": 5263913738,
+  "lat": 31.4265879,
+  "lon": 73.1147406,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "West Canal Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "FESCO Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5265379121,
+  "lat": 31.4651080,
+  "lon": 73.0816851,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad - Sargodha Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Chiniot General Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5265379128,
+  "lat": 31.4629794,
+  "lon": 73.0814082,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad - Sargodha Road",
+    "name": "Pearl City",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5265379130,
+  "lat": 31.4621210,
+  "lon": 73.0813124,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad - Sargodha Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Rathore Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5265379137,
+  "lat": 31.4311148,
+  "lon": 73.0559161,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Narwala Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Muaz Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5265379171,
+  "lat": 31.3942788,
+  "lon": 73.0930700,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Local Street",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Q A Awan Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5265764830,
+  "lat": 31.4384892,
+  "lon": 73.1039330,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Chibban Road",
+    "name": "Gulistan Shopping Mal",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5265764833,
+  "lat": 31.4395426,
+  "lon": 73.1052725,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Ghosia Park Road",
+    "name": "Khudaie Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5265764834,
+  "lat": 31.4390202,
+  "lon": 73.1059645,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Ghosia Park Road",
+    "name": "Goraya Shopping Center",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5265764839,
+  "lat": 31.4040592,
+  "lon": 73.0996024,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Tufail Shaheed Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Rabia Trust Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5265764840,
+  "lat": 31.4061222,
+  "lon": 73.1012726,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Satiana Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Fatima Maternity Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5265764849,
+  "lat": 31.4054073,
+  "lon": 73.1010878,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Satiana Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Fauji Foundation Hospital Faisalabad"
+  }
+},
+{
+  "type": "node",
+  "id": 5265764852,
+  "lat": 31.4306096,
+  "lon": 73.1149828,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Rasool Masjid Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Insan Welfare Medical Care Center"
+  }
+},
+{
+  "type": "node",
+  "id": 5265764853,
+  "lat": 31.4302572,
+  "lon": 73.1146271,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Rasool Masjid Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Fozia Mother Care"
+  }
+},
+{
+  "type": "node",
+  "id": 5265764855,
+  "lat": 31.3846431,
+  "lon": 73.0918721,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Waris Pura Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hameed Medicare"
+  }
+},
+{
+  "type": "node",
+  "id": 5267804912,
+  "lat": 31.4217259,
+  "lon": 73.0608141,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:street": "گلبرگ روڈ",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "یاسین میموریل",
+    "name:en": "Yasin Memorial",
+    "name:ur": "یاسین میموریل"
+  }
+},
+{
+  "type": "node",
+  "id": 5267806222,
+  "lat": 31.4526993,
+  "lon": 73.1165091,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Lahore Sheikhupura Faisalabad Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "City Medical Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 5267806224,
+  "lat": 31.4532279,
+  "lon": 73.1147641,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Lahore Sheikhupura Faisalabad Road",
+    "name": "Misakul Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5267806228,
+  "lat": 31.4502945,
+  "lon": 73.1117929,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Lahore Sheikhupura Faisalabad Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Al Mansoor Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5267806231,
+  "lat": 31.4330318,
+  "lon": 73.1233187,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "West Canal Road",
+    "name": "The Grand Atrium Shopping Mall Faisalabad",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5267806240,
+  "lat": 31.4344595,
+  "lon": 73.1284221,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "East Canal Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Rehman Free Dialysis Center"
+  }
+},
+{
+  "type": "node",
+  "id": 5267806262,
+  "lat": 31.4380711,
+  "lon": 73.1318610,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "East Canal Road",
+    "name": "Lyallpur Galleria",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5267806266,
+  "lat": 31.4102006,
+  "lon": 73.0830580,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Tata Bazar Road",
+    "name": "Star Shopping Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5267806276,
+  "lat": 31.4072224,
+  "lon": 73.0776796,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Nishtar Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Zohra Medical Center Dr Waseem"
+  }
+},
+{
+  "type": "node",
+  "id": 5267806277,
+  "lat": 31.4084682,
+  "lon": 73.0527324,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Jhang Road",
+    "name": "Karachi Center",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5267889378,
+  "lat": 31.4101505,
+  "lon": 73.1084426,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Chenone Road",
+    "name": "Star Plaza",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5267889385,
+  "lat": 31.3853240,
+  "lon": 73.0921223,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Waris Pura Road",
+    "name": "Pasha's Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5267889386,
+  "lat": 31.3856856,
+  "lon": 73.0917498,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Waris Pura Road",
+    "name": "Mobile World",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5267889389,
+  "lat": 31.4115480,
+  "lon": 73.1158745,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Jaranwala Road",
+    "name": "Do Burj Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5267889390,
+  "lat": 31.4381398,
+  "lon": 73.1384097,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Chak 208 Road",
+    "name": "Mall of Faisalabad",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5267889391,
+  "lat": 31.4387684,
+  "lon": 73.1376357,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Chak 208 Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "United Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5271733862,
+  "lat": 31.3716260,
+  "lon": 73.0822948,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Karim Town Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "AL Mumtaz Hospital Farooq Town"
+  }
+},
+{
+  "type": "node",
+  "id": 5271733863,
+  "lat": 31.3717649,
+  "lon": 73.0832491,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Karim Town Road",
+    "amenity": "marketplace",
+    "name": "Sunday Market"
+  }
+},
+{
+  "type": "node",
+  "id": 5271733886,
+  "lat": 31.3925229,
+  "lon": 73.1012781,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Ayyoub Street",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Govt General Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5271946661,
+  "lat": 31.4144366,
+  "lon": 73.0757172,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Rajbah Road",
+    "amenity": "marketplace",
+    "name": "Dry Fruit Market"
+  }
+},
+{
+  "type": "node",
+  "id": 5271946662,
+  "lat": 31.4141375,
+  "lon": 73.0762076,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Rajbah road",
+    "amenity": "marketplace",
+    "name": "Landa Bazar Faisalabad"
+  }
+},
+{
+  "type": "node",
+  "id": 5271956153,
+  "lat": 31.4929918,
+  "lon": 73.1054673,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Millat Road",
+    "amenity": "university",
+    "name": "Allama Iqbal Open University Faisalabad campus"
+  }
+},
+{
+  "type": "node",
+  "id": 5271956158,
+  "lat": 31.4044013,
+  "lon": 73.1035180,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Satiana Road",
+    "amenity": "university",
+    "name": "Virtual University Campus, Faisalabad"
+  }
+},
+{
+  "type": "node",
+  "id": 5271956159,
+  "lat": 31.4040391,
+  "lon": 73.1039560,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Satiana Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Doctors Plaza Diagnostic Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 5271956169,
+  "lat": 31.3986243,
+  "lon": 73.1440044,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Jaranwala Road",
+    "amenity": "university",
+    "name": "University of Central Punjab, Faisalabad Campus"
+  }
+},
+{
+  "type": "node",
+  "id": 5271956178,
+  "lat": 31.3389815,
+  "lon": 73.1549758,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Satiana Road",
+    "amenity": "university",
+    "name": "University of Sargodha, Lyallpur Campus Faisalabad"
+  }
+},
+{
+  "type": "node",
+  "id": 5273202173,
+  "lat": 31.3721469,
+  "lon": 73.0394275,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Boulevard Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Ali Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5273202175,
+  "lat": 31.3779525,
+  "lon": 73.0574228,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Risalewala Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "BHU 222 RB Dr. A.Sattar Gill"
+  }
+},
+{
+  "type": "node",
+  "id": 5273603416,
+  "lat": 31.4281098,
+  "lon": 73.0951329,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad - Sargodha Road",
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "فیصل آباد لاری اڈا",
+    "name:en": "Faisalabad Lari Adda",
+    "name:ur": "فیصل آباد لاری اڈا",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 5273603417,
+  "lat": 31.4258910,
+  "lon": 73.0924585,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Faisalabad - Sargodha Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Mian Muhammad Trust Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5273603621,
+  "lat": 31.4202769,
+  "lon": 73.0886225,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Regency Road",
+    "name": "Lyallpur Regency",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5277671506,
+  "lat": 31.4035641,
+  "lon": 73.1397095,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Jaranwala Road",
+    "name": "COD Shopping",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5277671512,
+  "lat": 31.4042896,
+  "lon": 73.1272162,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Jaranwala Road",
+    "amenity": "marketplace",
+    "name": "Jalvi Market"
+  }
+},
+{
+  "type": "node",
+  "id": 5277671514,
+  "lat": 31.4053993,
+  "lon": 73.1230460,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Jaranwala Road",
+    "name": "Pakistan Shopping Solutions",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 5277800118,
+  "lat": 31.4210746,
+  "lon": 73.1205021,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Green Belt Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Azam Majeed Medical Complex"
+  }
+},
+{
+  "type": "node",
+  "id": 5279568798,
+  "lat": 31.5067170,
+  "lon": 73.1094576,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Millat Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Ali Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5279569527,
+  "lat": 31.4605899,
+  "lon": 73.1776418,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Canal Crossing",
+    "name": "Canal Heights",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 9913564243,
+  "lat": 31.4313739,
+  "lon": 73.1867879,
+  "tags": {
+    "name": "لائرز ہاوسنگ سوسائٹی",
+    "name:en": "Lawyers Housing Society",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10740163148,
+  "lat": 31.4545776,
+  "lon": 72.9627872,
+  "tags": {
+    "name": "Issa Nagri",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10747761252,
+  "lat": 31.4432093,
+  "lon": 73.1007696,
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:housenumber": "35-G, Raja Road",
+    "addr:postcode": "38000",
+    "addr:street": "Gulistan Colony No.01",
+    "amenity": "hospital",
+    "email": "ceo@diascient.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "dermatology;gynaecology;dental_oral_maxillo_facial_surgery;gastroenterology;physiotherapy;homeopathy;physiatry;blood_check",
+    "name": "Dia Scient Medical Complex",
+    "operator": "Dia Scient",
+    "operator:type": "hospital",
+    "website": "https://diascient.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 11090215572,
+  "lat": 31.3477826,
+  "lon": 73.0667682,
+  "tags": {
+    "name": "Sehgal City",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11090215573,
+  "lat": 31.3420592,
+  "lon": 73.0651104,
+  "tags": {
+    "name": "Four Seasons Housing",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11090215574,
+  "lat": 31.3465063,
+  "lon": 73.0773458,
+  "tags": {
+    "name": "Chenab Gardens",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11090339406,
+  "lat": 31.4657438,
+  "lon": 73.1686734,
+  "tags": {
+    "name": "Al Qadar Gardens",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11090339407,
+  "lat": 31.4626748,
+  "lon": 73.1726152,
+  "tags": {
+    "name": "Faisal Gardens",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11090339408,
+  "lat": 31.4697509,
+  "lon": 73.1765569,
+  "tags": {
+    "name": "Judicial Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11090339409,
+  "lat": 31.3733561,
+  "lon": 73.1447705,
+  "tags": {
+    "name": "Punjab Social Security Housing Colony",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11090339411,
+  "lat": 31.3741974,
+  "lon": 73.1239386,
+  "tags": {
+    "name": "Telecom Engineers Cooperative Housing Society",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11496582269,
+  "lat": 31.4154162,
+  "lon": 73.0887015,
+  "tags": {
+    "addr:housenumber": "01",
+    "addr:postcode": "38000",
+    "addr:street": "ریلوے روڈ",
+    "amenity": "hospital",
+    "name": "Saint Raphael Hospital",
+    "opening_hours": "24/7",
+    "phone": "0412642518"
+  }
+},
+{
+  "type": "node",
+  "id": 11962263369,
+  "lat": 31.4322445,
+  "lon": 73.1221989,
+  "tags": {
+    "addr:street": "West Canal Road",
+    "amenity": "university",
+    "contact:instagram": "tmucpakistan",
+    "internet_access": "wlan",
+    "name": "The Millennium Universal College TMUC",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "website": "https://tmuc.edu.pk/"
+  }
+},
+{
+  "type": "node",
+  "id": 13993317840,
+  "lat": 31.4489495,
+  "lon": 73.0970756,
+  "tags": {
+    "addr:city": "Faislabad",
+    "addr:housenumber": "351/A",
+    "addr:place": "Gulistan Colony No.02",
+    "addr:postcode": "38000",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "gynaecology;emergency",
+    "name": "Zainab General Hospital",
+    "operator": "Mian Shoaib",
+    "operator:type": "private_individual"
+  }
+},
+{
+  "type": "way",
+  "id": 72617195,
+  "center": {
+    "lat": 31.4347292,
+    "lon": 73.0685793
+  },
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:street": "یونیورسٹی مین روڈ",
+    "amenity": "university",
+    "name": "جامعہ زرعیہ فیصل آباد",
+    "name:en": "University of Agriculture, Faisalabad",
+    "name:pnb": "زرعی یونیورسٹی فیصل آباد",
+    "name:ur": "جامعہ زرعیہ فیصل آباد",
+    "wikidata": "Q7895024"
+  }
+},
+{
+  "type": "way",
+  "id": 262405369,
+  "center": {
+    "lat": 31.4191531,
+    "lon": 73.1165821
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "emergency": "yes",
+    "name": "Punjab Social Security Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 287516793,
+  "center": {
+    "lat": 31.3959479,
+    "lon": 73.0905039
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sarfraz Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287517090,
+  "center": {
+    "lat": 31.4043929,
+    "lon": 73.0895292
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Jilani Pura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287517996,
+  "center": {
+    "lat": 31.3663262,
+    "lon": 73.0764009
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sahib Nager",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287518065,
+  "center": {
+    "lat": 31.3749803,
+    "lon": 73.0924301
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Karim Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287518522,
+  "center": {
+    "lat": 31.3796776,
+    "lon": 73.0890371
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Waris Pura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519102,
+  "center": {
+    "lat": 31.3859477,
+    "lon": 73.0954590
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Yaseen Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519295,
+  "center": {
+    "lat": 31.3844626,
+    "lon": 73.1024980
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Karim Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519314,
+  "center": {
+    "lat": 31.3800397,
+    "lon": 73.0979239
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Fateh Din 24",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519392,
+  "center": {
+    "lat": 31.3888807,
+    "lon": 73.1071803
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Rabbani Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519507,
+  "center": {
+    "lat": 31.3989085,
+    "lon": 73.1047826
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Gulbahar Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519571,
+  "center": {
+    "lat": 31.3932795,
+    "lon": 73.1044787
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Haseeb Shaheed Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519579,
+  "center": {
+    "lat": 31.3977999,
+    "lon": 73.1088361
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Muhammad Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519634,
+  "center": {
+    "lat": 31.4084682,
+    "lon": 73.1074094
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Peoples Colony No.01",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519793,
+  "center": {
+    "lat": 31.4200327,
+    "lon": 73.1191181
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "مدینہ ٹاؤن",
+    "name:en": "Madina Town",
+    "name:ur": "مدینہ ٹاؤن",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519893,
+  "center": {
+    "lat": 31.4311086,
+    "lon": 73.1279674
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Saeed Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287519982,
+  "center": {
+    "lat": 31.4239824,
+    "lon": 73.1076465
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Abdullah Pur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520015,
+  "center": {
+    "lat": 31.4339140,
+    "lon": 73.1172031
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Mansoora Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520041,
+  "center": {
+    "lat": 31.4424046,
+    "lon": 73.1248624
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "امین ٹاؤن",
+    "name:en": "Amin Town",
+    "name:hi": "अमीन टाउन",
+    "place": "suburb",
+    "wikidata": "Q48728154"
+  }
+},
+{
+  "type": "way",
+  "id": 287520078,
+  "center": {
+    "lat": 31.4267546,
+    "lon": 73.1029611
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Tariq Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520136,
+  "center": {
+    "lat": 31.4388457,
+    "lon": 73.1010467
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Gulistan Colony No.01",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520161,
+  "center": {
+    "lat": 31.4440491,
+    "lon": 73.1031529
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Gulistan Colony No.02",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520233,
+  "center": {
+    "lat": 31.4412047,
+    "lon": 73.0924558
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Taj Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520706,
+  "center": {
+    "lat": 31.4376702,
+    "lon": 73.0953825
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Hajvari Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520781,
+  "center": {
+    "lat": 31.4319149,
+    "lon": 73.1016203
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Mahmoodabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520812,
+  "center": {
+    "lat": 31.4340083,
+    "lon": 73.1042420
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Chibban",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520865,
+  "center": {
+    "lat": 31.4426670,
+    "lon": 73.1112547
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Nighaban pura",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 287520899,
+  "center": {
+    "lat": 31.4469213,
+    "lon": 73.1078619
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Ahmadabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520962,
+  "center": {
+    "lat": 31.4485682,
+    "lon": 73.1109922
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Gulshan-e-Habib",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287520976,
+  "center": {
+    "lat": 31.4509269,
+    "lon": 73.1152986
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Mughal Pura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287521161,
+  "center": {
+    "lat": 31.4566023,
+    "lon": 73.1100385
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Jameelabad",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 287521343,
+  "center": {
+    "lat": 31.4723364,
+    "lon": 73.1249789
+  },
+  "tags": {
+    "name": "Bhaiwala",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287521792,
+  "center": {
+    "lat": 31.4897359,
+    "lon": 73.1149852
+  },
+  "tags": {
+    "name": "Ghona",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287522144,
+  "center": {
+    "lat": 31.4771946,
+    "lon": 73.0992763
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Gokhowal",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287540348,
+  "center": {
+    "lat": 31.5093857,
+    "lon": 73.1061545
+  },
+  "tags": {
+    "name": "Dhanola",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287541516,
+  "center": {
+    "lat": 31.5159109,
+    "lon": 73.0790203
+  },
+  "tags": {
+    "name": "Motorway City",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 287541676,
+  "center": {
+    "lat": 31.5254864,
+    "lon": 73.0876034
+  },
+  "tags": {
+    "name": "FDA City",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 287541903,
+  "center": {
+    "lat": 31.4968689,
+    "lon": 73.0796426
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "University Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287542063,
+  "center": {
+    "lat": 31.4963566,
+    "lon": 73.0642979
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sargodha Industrial Estate",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287542143,
+  "center": {
+    "lat": 31.4917294,
+    "lon": 73.0718931
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Zeenat Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287542190,
+  "center": {
+    "lat": 31.4878870,
+    "lon": 73.0695221
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Ghafoor Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287542367,
+  "center": {
+    "lat": 31.4818129,
+    "lon": 73.0676767
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Chak No.07 JB Panjwar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287542444,
+  "center": {
+    "lat": 31.4896619,
+    "lon": 73.0785450
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Gulshan-e-Madina",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287542488,
+  "center": {
+    "lat": 31.4738696,
+    "lon": 73.0896708
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Khyaban Gardens",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287542516,
+  "center": {
+    "lat": 31.4798629,
+    "lon": 73.0815491
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Bajwa Chak 120 JB",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287542632,
+  "center": {
+    "lat": 31.4618543,
+    "lon": 73.0881428
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "مُسلم ٹاؤن",
+    "name:en": "Muslim Town",
+    "name:ur": "مسلم ٹاؤن",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287542766,
+  "center": {
+    "lat": 31.4579254,
+    "lon": 73.0970896
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Noor Pur",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 287543069,
+  "center": {
+    "lat": 31.4542578,
+    "lon": 73.0914546
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Officer Block",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287544816,
+  "center": {
+    "lat": 31.4561628,
+    "lon": 73.0798796
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Muslim Town B Block",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287546023,
+  "center": {
+    "lat": 31.4672739,
+    "lon": 73.0658317
+  },
+  "tags": {
+    "name": "Ismail City",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287546069,
+  "center": {
+    "lat": 31.4592440,
+    "lon": 73.0711337
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Lasani Garden",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287546241,
+  "center": {
+    "lat": 31.4547419,
+    "lon": 73.0638929
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sindhu Pura 123 JB",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287546794,
+  "center": {
+    "lat": 31.4511926,
+    "lon": 73.0753753
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "International Housing Society",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287547109,
+  "center": {
+    "lat": 31.4462551,
+    "lon": 73.0734358
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Greenview Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287548515,
+  "center": {
+    "lat": 31.4408719,
+    "lon": 73.0464272
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Ghulam Muhammad Abad",
+    "place": "suburb",
+    "wikidata": "Q5557628"
+  }
+},
+{
+  "type": "way",
+  "id": 287549286,
+  "center": {
+    "lat": 31.4495431,
+    "lon": 73.0206707
+  },
+  "tags": {
+    "name": "Chak No.100 JB",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287549649,
+  "center": {
+    "lat": 31.4340277,
+    "lon": 73.0272715
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "کلیم شہید کالونی",
+    "name:en": "Kaleem Shaheed Colony",
+    "name:ur": "کلیم شہید کالونی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287549948,
+  "center": {
+    "lat": 31.4288179,
+    "lon": 73.0446044
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "رضا آباد",
+    "name:en": "Raza Abad",
+    "name:ur": "رضا آباد",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287550202,
+  "center": {
+    "lat": 31.4282968,
+    "lon": 73.0557793
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Fareed Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287550293,
+  "center": {
+    "lat": 31.4267317,
+    "lon": 73.0572947
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Raja Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287550579,
+  "center": {
+    "lat": 31.4243027,
+    "lon": 73.0612864
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Gulberg",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287551629,
+  "center": {
+    "lat": 31.4204275,
+    "lon": 73.0665264
+  },
+  "tags": {
+    "name": "جناح کالونی",
+    "name:en": "Jinnah Colony",
+    "name:ur": "جناح کالونی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287552120,
+  "center": {
+    "lat": 31.4162586,
+    "lon": 73.0751900
+  },
+  "tags": {
+    "name": "Diglus Pura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287552615,
+  "center": {
+    "lat": 31.4149425,
+    "lon": 73.0720041
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sant Pura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287656445,
+  "center": {
+    "lat": 31.4014190,
+    "lon": 73.0149712
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "شاداب کالونی",
+    "name:en": "Shadab Colony",
+    "name:ur": "شاداب کالونی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287656447,
+  "center": {
+    "lat": 31.4073655,
+    "lon": 73.0206575
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "علی ہاؤسنگ کالونی",
+    "name:en": "Ali Housing Colony",
+    "name:ur": "علی ہاؤسنگ کالونی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287656554,
+  "center": {
+    "lat": 31.4156621,
+    "lon": 73.0284626
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "شہباز ٹاؤن",
+    "name:en": "Shahbaz Town",
+    "name:ur": "شہباز ٹاؤن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 287656559,
+  "center": {
+    "lat": 31.4090469,
+    "lon": 73.0401835
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "شیخ کالونی",
+    "name:en": "Sheikh Colony",
+    "name:ur": "شیخ کالونی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287656598,
+  "center": {
+    "lat": 31.4101908,
+    "lon": 73.0637832
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Partab Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287656724,
+  "center": {
+    "lat": 31.4045324,
+    "lon": 73.0606222
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sardar Pura",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 287656933,
+  "center": {
+    "lat": 31.4086057,
+    "lon": 73.0687459
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Nazim Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287657053,
+  "center": {
+    "lat": 31.4103199,
+    "lon": 73.0709230
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Khalidabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287657321,
+  "center": {
+    "lat": 31.4172594,
+    "lon": 73.0419881
+  },
+  "tags": {
+    "name": "Bakar Mandi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287657763,
+  "center": {
+    "lat": 31.4270640,
+    "lon": 73.0353976
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "منیر آباد",
+    "name:en": "Muneerabad",
+    "name:ur": "منیر آباد",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287657823,
+  "center": {
+    "lat": 31.4231262,
+    "lon": 73.0461888
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "رحمان پورہ",
+    "name:en": "Rehman Pura",
+    "name:ur": "رحمان پورہ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 287657857,
+  "center": {
+    "lat": 31.4124803,
+    "lon": 73.0553302
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "فیصل آباد",
+    "name:en": "Faisalabad",
+    "name:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "name:ur": "فیصل آباد",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658170,
+  "center": {
+    "lat": 31.3883745,
+    "lon": 73.0683467
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "سمن آباد",
+    "name:en": "Samman Abad",
+    "name:ur": "سمن آباد",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658198,
+  "center": {
+    "lat": 31.3843073,
+    "lon": 73.0629851
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Nowaban Wala",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658221,
+  "center": {
+    "lat": 31.3790085,
+    "lon": 73.0621536
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "نثار کالونی",
+    "name:en": "Nisar Colony",
+    "name:ur": "نثار کالونی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658228,
+  "center": {
+    "lat": 31.3724061,
+    "lon": 73.0571791
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Raheem Gardens",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658298,
+  "center": {
+    "lat": 31.3782387,
+    "lon": 73.0678843
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "سیٹلائٹ ٹاؤن",
+    "name:en": "Satellite Town",
+    "name:ur": "سیٹلائٹ ٹاؤن",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658737,
+  "center": {
+    "lat": 31.3621164,
+    "lon": 73.1474087
+  },
+  "tags": {
+    "name": "Awan Wala",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658860,
+  "center": {
+    "lat": 31.3862598,
+    "lon": 73.1205272
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Rachna Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658862,
+  "center": {
+    "lat": 31.3925108,
+    "lon": 73.1132175
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Al-Fayaz Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658902,
+  "center": {
+    "lat": 31.3799519,
+    "lon": 73.1085029
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Elahi Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658967,
+  "center": {
+    "lat": 31.4037955,
+    "lon": 73.1197461
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "AL Najaf Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658971,
+  "center": {
+    "lat": 31.3992961,
+    "lon": 73.1151008
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Shadman Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287658981,
+  "center": {
+    "lat": 31.3971342,
+    "lon": 73.1179434
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Muhammad Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287659006,
+  "center": {
+    "lat": 31.3948864,
+    "lon": 73.1215560
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Gulzar Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287659067,
+  "center": {
+    "lat": 31.4009698,
+    "lon": 73.1240598
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Rasool Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287659094,
+  "center": {
+    "lat": 31.4028895,
+    "lon": 73.1301892
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Akbar Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287662978,
+  "center": {
+    "lat": 31.4019278,
+    "lon": 73.1386445
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Abbas Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287663061,
+  "center": {
+    "lat": 31.4007864,
+    "lon": 73.1359377
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Fareed Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287663096,
+  "center": {
+    "lat": 31.3991715,
+    "lon": 73.1331493
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Madina Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287663338,
+  "center": {
+    "lat": 31.4069221,
+    "lon": 73.1283111
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "National Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287663526,
+  "center": {
+    "lat": 31.4111132,
+    "lon": 73.1303680
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Kahkashan Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287663672,
+  "center": {
+    "lat": 31.4070855,
+    "lon": 73.1358334
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Hemat Pura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287663729,
+  "center": {
+    "lat": 31.4031977,
+    "lon": 73.1518119
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Hamayon Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287666676,
+  "center": {
+    "lat": 31.4347675,
+    "lon": 73.1366249
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Khayban Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287666793,
+  "center": {
+    "lat": 31.4276274,
+    "lon": 73.1447585
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Eden Garden",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287666978,
+  "center": {
+    "lat": 31.4274189,
+    "lon": 73.1331609
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Masoodabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287667034,
+  "center": {
+    "lat": 31.4411867,
+    "lon": 73.1443756
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Zia Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287667114,
+  "center": {
+    "lat": 31.4550312,
+    "lon": 73.1682302
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Zia Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287667228,
+  "center": {
+    "lat": 31.4586043,
+    "lon": 73.1625807
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Faisal Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287667297,
+  "center": {
+    "lat": 31.4595572,
+    "lon": 73.1556106
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "AL Qamar Garden",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287667597,
+  "center": {
+    "lat": 31.4569110,
+    "lon": 73.1491381
+  },
+  "tags": {
+    "landuse": "residential",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 287667696,
+  "center": {
+    "lat": 31.4520237,
+    "lon": 73.1331618
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Malik Pur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287668074,
+  "center": {
+    "lat": 31.4730447,
+    "lon": 73.1953103
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Paradise Valley",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287668306,
+  "center": {
+    "lat": 31.4650184,
+    "lon": 73.1594198
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sabina Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287668481,
+  "center": {
+    "lat": 31.4631932,
+    "lon": 73.1520723
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "National Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287668489,
+  "center": {
+    "lat": 31.4635071,
+    "lon": 73.1444560
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Yousaf Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 287669048,
+  "center": {
+    "lat": 31.4314755,
+    "lon": 73.1501720
+  },
+  "tags": {
+    "name": "Hassan Villas",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 298095667,
+  "center": {
+    "lat": 31.3913298,
+    "lon": 72.9703660
+  },
+  "tags": {
+    "name": "Chak 66 Dhandran",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 361875108,
+  "center": {
+    "lat": 31.3999793,
+    "lon": 73.1020520
+  },
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Main Blvd",
+    "amenity": "hospital",
+    "name": "Dr Nargis Clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 361875383,
+  "center": {
+    "lat": 31.3989629,
+    "lon": 73.1026074
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Shehroze Dental Clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 829381878,
+  "center": {
+    "lat": 31.4313759,
+    "lon": 73.1231914
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Boulevard Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 887754408,
+  "center": {
+    "lat": 31.3919589,
+    "lon": 73.1027108
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building:levels": "3",
+    "height": "15",
+    "name": "Govt. General Hospital",
+    "operator": "Punjab Govt."
+  }
+},
+{
+  "type": "way",
+  "id": 995197866,
+  "center": {
+    "lat": 31.4158742,
+    "lon": 73.0686873
+  },
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:postcode": "38000",
+    "addr:street": "Allama Iqbal Road",
+    "amenity": "university",
+    "contact:facebook": "https://www.facebook.com/gcufits",
+    "contact:linkedin": "https://www.linkedin.com/school/govt.-college-university-faisala",
+    "contact:youtube": "https://www.youtube.com/c/GovernmentCollegeUniversityFaisalabad",
+    "email": "info@gcuf.edu.pk",
+    "name": "Government College University Faisalabad",
+    "name:en": "Government College University Faisalabad",
+    "name:pa": "ਗੌਰਮਿੰਟ ਕਾਲਜ ਯੂਨੀਵਰਸਿਟੀ ਫ਼ੈਸਲਾਬਾਦ",
+    "name:pnb": "گورنمنٹ کالج یونیورسٹی فیصل آباد",
+    "name:ur": "گورنمنٹ کالج یونیورسٹی فیصل آباد",
+    "phone": "+92 41 9200886",
+    "short_name": "GCUF",
+    "start_date": "1963",
+    "website": "https://gcuf.edu.pk/",
+    "website:en": "https://gcuf.edu.pk/",
+    "wikidata": "Q5588732",
+    "wikimedia_commons": "Category:Government College University, Faisalabad",
+    "wikipedia": "ur:جی سی یونیورسٹی فیصل آباد"
+  }
+},
+{
+  "type": "way",
+  "id": 1024714099,
+  "center": {
+    "lat": 31.4186629,
+    "lon": 73.0525773
+  },
+  "tags": {
+    "alt_name:en": "Afghan Abad",
+    "alt_name:pa": "ਅਫਗਾਨਾਬਾਦ;ਅਫਗਾਨ ਆਬਾਦ;ਅਫ਼ਗ਼ਾਨ ਆਬਾਦ",
+    "name": "افغان آباد",
+    "name:en": "Afghanabad",
+    "name:pa": "ਅਫ਼ਗ਼ਾਨਾਬਾਦ",
+    "name:pnb": "افغان آباد",
+    "name:ur": "افغان آباد",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1155709033,
+  "center": {
+    "lat": 31.4432697,
+    "lon": 73.1007909
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dia Scient Medical Complex",
+    "operator": "Dia Scient",
+    "operator:type": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1370682521,
+  "center": {
+    "lat": 31.4497833,
+    "lon": 73.1194864
+  },
+  "tags": {
+    "building": "train_station",
+    "name": "نشاط آباد ریلوے اسٹیشن",
+    "name:en": "Nishatabad Railway Station",
+    "name:ur": "نشاط آباد ریلوے اسٹیشن",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "NSTD",
+    "train": "yes",
+    "wikidata": "Q18516204",
+    "wikipedia": "en:Nishatabad Railway Station"
+  }
+},
+{
+  "type": "way",
+  "id": 1370688641,
+  "center": {
+    "lat": 31.4909133,
+    "lon": 73.1430482
+  },
+  "tags": {
+    "building": "train_station",
+    "name": "فیصل آباد ڈرائی پورٹ",
+    "name:en": "Faisalabad Dry Port",
+    "name:ur": "فیصل آباد ڈرائی پورٹ",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "FDP",
+    "train": "yes",
+    "wikidata": "Q18389804",
+    "wikipedia": "en:Faisalabad Dry Port railway station"
+  }
+},
+{
+  "type": "way",
+  "id": 1482588770,
+  "center": {
+    "lat": 31.3915763,
+    "lon": 73.0651036
+  },
+  "tags": {
+    "building": "train_station",
+    "name": "سمن آباد ریلوے اسٹیشن",
+    "name:en": "Saman Abad Railway Station",
+    "name:ur": "سمن آباد ریلوے اسٹیشن",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "SMBD",
+    "train": "yes",
+    "wikidata": "Q18516047",
+    "wikipedia": "en:Saman Abad Railway Station"
+  }
+},
+{
+  "type": "way",
+  "id": 1482595853,
+  "center": {
+    "lat": 31.3672885,
+    "lon": 73.0191625
+  },
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:street": "Risalewala Road",
+    "building": "train_station",
+    "name": "رسالیوالہ ریلوے اسٹیشن",
+    "name:en": "Risalewala Railway Station",
+    "name:ur": "رسالیوالہ ریلوے اسٹیشن",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "RSE",
+    "train": "yes",
+    "wikidata": "Q18516077",
+    "wikipedia": "en:Risalewala Railway Station"
+  }
+},
+{
+  "type": "way",
+  "id": 1500718240,
+  "center": {
+    "lat": 31.3665037,
+    "lon": 72.9966578
+  },
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:postcode": "38000",
+    "addr:street": "ایئرپورٹ روڈ",
+    "aerodrome": "international",
+    "aeroway": "aerodrome",
+    "ele": "180",
+    "iata": "LYP",
+    "icao": "OPFA",
+    "name": "فیصل آباد بین الاقوامی ہوائی اڈا",
+    "name:ar": "مطار فيصل آباد الدولي",
+    "name:en": "Faisalabad International Airport",
+    "name:es": "Aeropuerto Internacional de Faisalabad",
+    "name:fa": "فرودگاه بین‌المللی فیصل‌آباد",
+    "name:pnb": "فیصل آباد انٹرنیشنل ایئر پورٹ",
+    "name:ur": "فیصل آباد بین الاقوامی ہوائی اڈا",
+    "operator": "پاکستان سول ایوی ایشن اتھارٹی",
+    "operator:type": "government",
+    "operator:ur": "پاکستان سول ایوی ایشن اتھارٹی",
+    "wikidata": "Q31580",
+    "wikipedia": "ur:فیصل آباد بین الاقوامی ہوائی اڈا",
+    "wikipedia:ur": "فیصل آباد بین الاقوامی ہوائی اڈا"
+  }
+},
+{
+  "type": "relation",
+  "id": 13420773,
+  "center": {
+    "lat": 31.4576809,
+    "lon": 73.1581775
+  },
+  "tags": {
+    "addr:city": "فیصل آباد",
+    "addr:city:en": "Faisalabad",
+    "addr:city:fr": "Faisalabad",
+    "addr:city:pa": "ਫ਼ੈਸਲਾਬਾਦ",
+    "addr:city:pnb": "فیصل آباد",
+    "addr:city:ur": "فیصل آباد",
+    "addr:housenumber": "1",
+    "addr:postcode": "38000",
+    "addr:street": "Engineers Street",
+    "amenity": "university",
+    "building": "yes",
+    "building:levels": "3",
+    "height": "10",
+    "name": "The University of Faisalabad",
+    "office": "educational_institution",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

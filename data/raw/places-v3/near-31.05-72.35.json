@@ -1,0 +1,162 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:51:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 11941047107,
+  "lat": 31.1153241,
+  "lon": 72.5936322,
+  "tags": {
+    "name": "Bhikhhi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11941047109,
+  "lat": 31.1416087,
+  "lon": 72.5956413,
+  "tags": {
+    "name": "Sarokay",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11941047114,
+  "lat": 31.1294554,
+  "lon": 72.5803485,
+  "tags": {
+    "name": "Bhopal Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11941047116,
+  "lat": 31.1615962,
+  "lon": 72.5853384,
+  "tags": {
+    "name": "Bobak",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12001785198,
+  "lat": 31.2257451,
+  "lon": 72.4885704,
+  "tags": {
+    "alt_name:en": "Chak 446",
+    "name": "Bhojia",
+    "name:en": "Bhojia",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12001785209,
+  "lat": 31.2544287,
+  "lon": 72.4981882,
+  "tags": {
+    "alt_name:en": "Chak 451",
+    "alt_name:ur": "چک 452",
+    "name": "Ram Kishan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12001785210,
+  "lat": 31.2499466,
+  "lon": 72.4743027,
+  "tags": {
+    "alt_name:en": "Chak 452",
+    "alt_name:ur": "چک 452",
+    "name": "Ahiran Wala",
+    "name:en": "Ahiran Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12001785211,
+  "lat": 31.2612150,
+  "lon": 72.4481926,
+  "tags": {
+    "alt_name:ur": "چک 454",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12001785225,
+  "lat": 31.2603792,
+  "lon": 72.4187961,
+  "tags": {
+    "name": "چک 455",
+    "name:en": "Chak 455",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12001785226,
+  "lat": 31.2640625,
+  "lon": 72.3987214,
+  "tags": {
+    "name": "کھوکھرا چک",
+    "name:en": "Khokhra Chak",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12001785262,
+  "lat": 31.2469004,
+  "lon": 72.4338382,
+  "tags": {
+    "name": "چک 456",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12001785267,
+  "lat": 31.2216644,
+  "lon": 72.4635918,
+  "tags": {
+    "name": "چک 445",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12001785268,
+  "lat": 31.1979708,
+  "lon": 72.4400533,
+  "tags": {
+    "name": "چک 460",
+    "name:en": "Chak 460 JB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14420554611,
+  "lat": 31.1419185,
+  "lon": 72.5956003,
+  "tags": {
+    "name": "Chak No 307 JB",
+    "place": "village"
+  }
+}
+
+  ]
+}
