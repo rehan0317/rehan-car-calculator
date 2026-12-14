@@ -9,6 +9,7 @@
  * App.tsx use them); only the look behind them changed.
  */
 @import "./theme/tokens.css";
+@import "./theme/directions-v2.css";
 
 /* =========================================================== base */
 * { box-sizing: border-box; }

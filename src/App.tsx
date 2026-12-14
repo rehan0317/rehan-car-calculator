@@ -1,3 +1,4 @@
+import { Ic } from "./theme/icons";
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { currentAuthUid, logInWithEmail, logOut, sendPasswordReset, signUpWithEmail, watchAuth, type AuthUserInfo } from "./lib/auth";
 import { AutoSync, statusView, type SyncState as AutoSyncState } from "./lib/autoSync";
@@ -57,7 +58,7 @@ function InfoTip(props: { label: string; children: any; testId?: string }) {
   return (
     <div class="infotip">
       <button type="button" class={open ? "infotip-btn open" : "infotip-btn"} aria-expanded={open} aria-label={`About ${props.label}`} data-testid={props.testId} onClick={() => setOpen(!open)}>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5.5M12 7.6v.4" /></svg>
+        <Ic n="info" fallback={<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 11v5.5M12 7.6v.4" /></svg>} />
         <span>{props.label}</span>
       </button>
       <div class="infotip-body" hidden={!open}>{props.children}</div>
@@ -351,7 +352,7 @@ function PlacePicker(props: {
     <div class="field">
       <label htmlFor={props.testId}>{props.label}</label>
       <div class="place-search">
-        <svg class="place-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+        <Ic n="search" fallback={<svg class="place-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>} />
         <input ref={inputRef} data-testid={props.testId} id={props.testId} aria-label={props.label} type="text" autocomplete="off" autoFocus={props.autoFocus}
           value={open ? q : props.value ? props.value.name : q}
           placeholder="Search a place…"
@@ -372,7 +373,7 @@ function PlacePicker(props: {
         {speechCtor && (
           <button type="button" class={listening ? "place-search-btn listening" : "place-search-btn"} data-testid={`${props.testId}-mic`}
             aria-label={listening ? "Listening…" : "Search by voice"} onClick={startVoice}>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg>
+            <Ic n="mic" fallback={<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3" /></svg>} />
           </button>
         )}
       </div>
@@ -649,14 +650,14 @@ export default function App() {
   return (
     <div class="app">
       <header class="appbar">
-        <span class="appbar-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16.5h14M6.2 11l1.6-4.2A2 2 0 0 1 9.7 5.5h4.6a2 2 0 0 1 1.9 1.3L17.8 11" /><path d="M4 16.5v-3.2A2.3 2.3 0 0 1 6.3 11h11.4a2.3 2.3 0 0 1 2.3 2.3v3.2" /><path d="M6 16.5V19M18 16.5V19" /><circle cx="7.5" cy="13.8" r=".6" fill="currentColor" /><circle cx="16.5" cy="13.8" r=".6" fill="currentColor" /></svg></span>
-        <div class="appbar-title"><h1>Rehan Car Calculator</h1><span class="appbar-loc"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z" fill="currentColor" /><circle cx="12" cy="9" r="2.5" fill="var(--surface)" /></svg>Chichawatni</span></div>
+        <span class="appbar-mark" aria-hidden="true"><Ic n="car" fallback={<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16.5h14M6.2 11l1.6-4.2A2 2 0 0 1 9.7 5.5h4.6a2 2 0 0 1 1.9 1.3L17.8 11" /><path d="M4 16.5v-3.2A2.3 2.3 0 0 1 6.3 11h11.4a2.3 2.3 0 0 1 2.3 2.3v3.2" /><path d="M6 16.5V19M18 16.5V19" /><circle cx="7.5" cy="13.8" r=".6" fill="currentColor" /><circle cx="16.5" cy="13.8" r=".6" fill="currentColor" /></svg>} /></span>
+        <div class="appbar-title"><h1>Rehan Car Calculator</h1><span class="appbar-loc"><Ic n="pin" fallback={<svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z" fill="currentColor" /><circle cx="12" cy="9" r="2.5" fill="var(--surface)" /></svg>} />Chichawatni</span></div>
         {/* Backup chip (2026-12-13). Signed out: the one-tap file-backup
             pill stays exactly as before while the file backup is stale;
             otherwise a small "Not backed up" nudge opens the account.
             Signed in: the live cloud-backup state (tap to retry on error). */}
         {!authUser && backupStale && tab !== "more" ? (
-          <button type="button" class="backup-pill" data-testid="backup-pill" onClick={doBackupNow} title="Download a backup copy now"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14" /></svg>{backupAge === null ? <>Backup<span class="pill-extra"> now</span></> : `Backup · ${backupAge}d`}</button>
+          <button type="button" class="backup-pill" data-testid="backup-pill" onClick={doBackupNow} title="Download a backup copy now"><Ic n="download" fallback={<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14" /></svg>} />{backupAge === null ? <>Backup<span class="pill-extra"> now</span></> : `Backup · ${backupAge}d`}</button>
         ) : (sync && (authUser || trips.length + expenses.length > 0)) ? (
           <SyncChip view={statusView(sync, nowTick, { hasData: trips.length + expenses.length > 0 })} onTap={(action) => {
             if (action === "retry") void runSync();
@@ -675,12 +676,12 @@ export default function App() {
       {tab === "more" && <MoreScreen settings={settings} seedCount={seedCount} onChanged={refresh} setTab={setTab} authUser={authUser} syncStatus={syncStatus} onSyncNow={runSync} sync={sync} nowTick={nowTick} focusAccount={focusAccount} hasData={trips.length + expenses.length > 0} />}
       </div>
       <nav class="bottombar" aria-label="Sections">
-        <button class={tab === "quote" ? "active" : ""} aria-current={tab === "quote" ? "page" : undefined} onClick={() => setTab("quote")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z" /><path d="M9 8h6M9 12h6" /></svg></span><span class="nav-label">Quote</span></button>
-        <button class={tab === "trips" ? "active" : ""} aria-current={tab === "trips" ? "page" : undefined} onClick={() => setTab("trips")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5" /><circle cx="18" cy="5" r="2.5" /><path d="M8.5 19H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5" /></svg></span><span class="nav-label">Trips</span></button>
-        <button class={tab === "expenses" ? "active" : ""} aria-current={tab === "expenses" ? "page" : undefined} onClick={() => setTab("expenses")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2" /><path d="M3 10h18M16 15h2" /></svg></span><span class="nav-label">Expenses</span></button>
-        <button class={tab === "settlements" ? "active" : ""} aria-current={tab === "settlements" ? "page" : undefined} onClick={() => setTab("settlements")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3" /><path d="M3.5 19c.7-2.8 2.8-4.5 5.5-4.5s4.8 1.7 5.5 4.5" /><circle cx="17" cy="9" r="2.5" /><path d="M16 14.7c2.3.3 4 1.8 4.5 4.3" /></svg></span><span class="nav-label">Settlement</span></button>
-        <button class={tab === "summary" ? "active" : ""} aria-current={tab === "summary" ? "page" : undefined} onClick={() => setTab("summary")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18" /><path d="M7 20v-7" /><path d="M12 20V6" /><path d="M17 20v-4" /></svg></span><span class="nav-label">Summary</span></button>
-        <button class={tab === "more" ? "active" : ""} aria-current={tab === "more" ? "page" : undefined} onClick={() => setTab("more")}><span class="nav-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg></span><span class="nav-label">More</span></button>
+        <button class={tab === "quote" ? "active" : ""} aria-current={tab === "quote" ? "page" : undefined} onClick={() => setTab("quote")}><span class="nav-ic"><Ic n="nav-quote" active={tab === "quote"} fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-2-1.5L14 21l-2-1.5L10 21l-2-1.5L6 21z" /><path d="M9 8h6M9 12h6" /></svg>} /></span><span class="nav-label">Quote</span></button>
+        <button class={tab === "trips" ? "active" : ""} aria-current={tab === "trips" ? "page" : undefined} onClick={() => setTab("trips")}><span class="nav-ic"><Ic n="nav-trips" active={tab === "trips"} fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2.5" /><circle cx="18" cy="5" r="2.5" /><path d="M8.5 19H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5" /></svg>} /></span><span class="nav-label">Trips</span></button>
+        <button class={tab === "expenses" ? "active" : ""} aria-current={tab === "expenses" ? "page" : undefined} onClick={() => setTab("expenses")}><span class="nav-ic"><Ic n="nav-expenses" active={tab === "expenses"} fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2" /><path d="M3 10h18M16 15h2" /></svg>} /></span><span class="nav-label">Expenses</span></button>
+        <button class={tab === "settlements" ? "active" : ""} aria-current={tab === "settlements" ? "page" : undefined} onClick={() => setTab("settlements")}><span class="nav-ic"><Ic n="nav-settlement" active={tab === "settlements"} fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3" /><path d="M3.5 19c.7-2.8 2.8-4.5 5.5-4.5s4.8 1.7 5.5 4.5" /><circle cx="17" cy="9" r="2.5" /><path d="M16 14.7c2.3.3 4 1.8 4.5 4.3" /></svg>} /></span><span class="nav-label">Settlement</span></button>
+        <button class={tab === "summary" ? "active" : ""} aria-current={tab === "summary" ? "page" : undefined} onClick={() => setTab("summary")}><span class="nav-ic"><Ic n="nav-summary" active={tab === "summary"} fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18" /><path d="M7 20v-7" /><path d="M12 20V6" /><path d="M17 20v-4" /></svg>} /></span><span class="nav-label">Summary</span></button>
+        <button class={tab === "more" ? "active" : ""} aria-current={tab === "more" ? "page" : undefined} onClick={() => setTab("more")}><span class="nav-ic"><Ic n="nav-more" active={tab === "more"} fallback={<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg>} /></span><span class="nav-label">More</span></button>
       </nav>
       {updateReady && (
         <div class="update-banner" data-testid="update-banner" role="status">
@@ -1717,7 +1718,7 @@ function QuoteScreen(props: {
         </div>
         <div class={tollIncluded ? "tollrow" : "tollrow toll-excluded"} data-testid="toll-row">
           <button type="button" class="tollrow-main" onClick={() => setTollSheetOpen(true)}>
-            <span class="toll-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V10a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v11" /><path d="M2 21h20" /><path d="M16 8h4" /><path d="M9 12h2M9 16h2" /></svg></span>
+            <span class="toll-icon" aria-hidden="true"><Ic n="toll" fallback={<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V10a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v11" /><path d="M2 21h20" /><path d="M16 8h4" /><path d="M9 12h2M9 16h2" /></svg>} /></span>
             <span>Toll</span>
             <b>{tollPlazas.length === 0 ? "No toll plazas" : tollFaresKnown ? `${tollPlazas.length} plaza${tollPlazas.length > 1 ? "s" : ""} - ${fmtRs(tollOut)}${anyEstimated ? " (estimate)" : ""}` : `${tollPlazas.length} plaza${tollPlazas.length > 1 ? "s" : ""} · fare not verified`}</b>
             <span class="chev" aria-hidden="true"><Chevron dir="right" /></span>
@@ -2018,14 +2019,14 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
       </div>
       <div class="search-sticky">
         <div class="search-pill">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
+          <Ic n="search" fallback={<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>} />
           <input type="text" placeholder="Search trips…" value={q} onInput={(e) => setQ((e.target as HTMLInputElement).value)} aria-label="Search trips" />
           {q && <button type="button" class="search-clear" aria-label="Clear search" onClick={() => setQ("")}>×</button>}
         </div>
       </div>
       <div class="form-sheet" data-testid="manual-trip-form">
         <button type="button" class="route-toggle form-toggle" data-testid="manual-trip-toggle" aria-expanded={formOpen} onClick={toggleForm}>
-          <span class="form-toggle-ic" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg></span>
+          <span class="form-toggle-ic" aria-hidden="true"><Ic n="plus" fallback={<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>} /></span>
           <span>Add a trip manually</span>
           <span class="chev" aria-hidden="true"><Chevron open={formOpen} /></span>
         </button>
@@ -2134,14 +2135,14 @@ function TripsScreen(props: { trips: TripRow[]; settings: SettingsRow | null; on
  *  Order: vehicle costs first (petrol sits with oil, its neighbour),
  *  then food (the daily stand meal), then Other. */
 const CATEGORIES: { value: ExpenseRow["category"]; label: string; icon: preact.JSX.Element }[] = [
-  { value: "maintenance", label: "Maintenance", icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2" /><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19" /></svg> },
-  { value: "repair", label: "Repair", icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4l6 6M12.5 5.5L18 11" /><path d="M10.5 9.5L4 16l2 2 6.5-6.5" /></svg> },
-  { value: "oil", label: "Oil", icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z" /></svg> },
-  { value: "petrol", label: "Petrol", icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16" /><path d="M3 21h12" /><path d="M15 9h2.5a1.5 1.5 0 0 1 1.5 1.5V15" /><path d="M8 7.5h4M8 11h4" /></svg> },
-  { value: "tyre", label: "Tyre", icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8" /><circle cx="12" cy="12" r="3.5" /></svg> },
-  { value: "insurance", label: "Insurance", icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z" /></svg> },
-  { value: "food", label: "Food", icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16l-1.4 5.2a2 2 0 0 1-2 1.3H7.4a2 2 0 0 1-2-1.3L4 12z" /><path d="M9 8.5c.9-.9.9-1.8 0-2.7M13.5 8.5c.9-.9.9-1.8 0-2.7" /></svg> },
-  { value: "other", label: "Other", icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.4" fill="currentColor" stroke="none" /><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none" /><circle cx="19" cy="12" r="1.4" fill="currentColor" stroke="none" /></svg> },
+  { value: "maintenance", label: "Maintenance", icon: <Ic n="cat-maintenance" fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2" /><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5 5l2.1 2.1M16.9 16.9L19 19M19 5l-2.1 2.1M7.1 16.9L5 19" /></svg>} /> },
+  { value: "repair", label: "Repair", icon: <Ic n="cat-repair" fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4l6 6M12.5 5.5L18 11" /><path d="M10.5 9.5L4 16l2 2 6.5-6.5" /></svg>} /> },
+  { value: "oil", label: "Oil", icon: <Ic n="cat-oil" fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z" /></svg>} /> },
+  { value: "petrol", label: "Petrol", icon: <Ic n="cat-petrol" fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16" /><path d="M3 21h12" /><path d="M15 9h2.5a1.5 1.5 0 0 1 1.5 1.5V15" /><path d="M8 7.5h4M8 11h4" /></svg>} /> },
+  { value: "tyre", label: "Tyre", icon: <Ic n="cat-tyre" fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8" /><circle cx="12" cy="12" r="3.5" /></svg>} /> },
+  { value: "insurance", label: "Insurance", icon: <Ic n="cat-insurance" fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6z" /></svg>} /> },
+  { value: "food", label: "Food", icon: <Ic n="cat-food" fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16l-1.4 5.2a2 2 0 0 1-2 1.3H7.4a2 2 0 0 1-2-1.3L4 12z" /><path d="M9 8.5c.9-.9.9-1.8 0-2.7M13.5 8.5c.9-.9.9-1.8 0-2.7" /></svg>} /> },
+  { value: "other", label: "Other", icon: <Ic n="cat-other" fallback={<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="1.4" fill="currentColor" stroke="none" /><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none" /><circle cx="19" cy="12" r="1.4" fill="currentColor" stroke="none" /></svg>} /> },
 ];
 function categoryIcon(cat: ExpenseRow["category"]) {
   const found = CATEGORIES.find((c) => c.value === cat);
