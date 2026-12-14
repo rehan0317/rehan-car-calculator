@@ -1,0 +1,40 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:57:39Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 13357282521,
+  "lat": 30.3550157,
+  "lon": 73.3951195,
+  "tags": {
+    "name": "پاکپتن",
+    "name:en": "Pakpattan",
+    "name:ur": "پاکپتن",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "PPX",
+    "train": "yes",
+    "wikidata": "Q18516169",
+    "wikipedia": "en:Pakpattan railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 14134499301,
+  "lat": 30.3664747,
+  "lon": 73.3783377,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Siddiue Business Complex",
+    "opening_hours": "Sa-Th 09:00-22:00"
+  }
+}
+
+  ]
+}

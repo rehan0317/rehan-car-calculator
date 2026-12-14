@@ -1,0 +1,310 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:40:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 281128757,
+  "lat": 30.2944504,
+  "lon": 73.0589418,
+  "tags": {
+    "alt_name:pnb": "عارفوالا",
+    "alt_name:ur": "عارفوالہ",
+    "capital": "6",
+    "is_in": "Punjab, Pakistan",
+    "name": "عارف والہ",
+    "name:ar": "عارف والا",
+    "name:de": "Arifwala",
+    "name:en": "Arifwala",
+    "name:es": "Arifwala",
+    "name:fa": "عارف والا",
+    "name:fr": "Arifwala",
+    "name:hi": "आरिफवाला",
+    "name:ja": "アーリフワラー",
+    "name:kn": "ಆರಿಫ್ವಾಲ",
+    "name:ml": "ആരിഫ്വാല",
+    "name:pnb": "عارف والا",
+    "name:ru": "Арифвала",
+    "name:ur": "عارف والہ",
+    "place": "city",
+    "population": "111403",
+    "source:population": "French Wikipedia",
+    "wikidata": "Q2984767",
+    "wikipedia": "en:Arifwala"
+  }
+},
+{
+  "type": "node",
+  "id": 2499585183,
+  "lat": 30.1830328,
+  "lon": 73.0650570,
+  "tags": {
+    "name": "قبولہ",
+    "name:en": "Qaboola",
+    "name:hi": "कबूला",
+    "name:ml": "ഖബൂല",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2499588206,
+  "lat": 30.1354285,
+  "lon": 73.0816048,
+  "tags": {
+    "name": "چوک مرلے",
+    "name:en": "Chowk Marlay",
+    "name:hi": "चौक मर्ले",
+    "name:ml": "ചൗക്ക് മർലെ",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357982,
+  "lat": 30.2532396,
+  "lon": 73.0826685,
+  "tags": {
+    "name": "Chak 73EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357984,
+  "lat": 30.2696234,
+  "lon": 73.0730555,
+  "tags": {
+    "name": "Chak 71EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357985,
+  "lat": 30.2474564,
+  "lon": 73.0708239,
+  "tags": {
+    "name": "Chak 75EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841066,
+  "lat": 30.2031358,
+  "lon": 72.8689100,
+  "tags": {
+    "name": "Chak 227EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841067,
+  "lat": 30.1970159,
+  "lon": 72.8504993,
+  "tags": {
+    "name": "Chak 245 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841068,
+  "lat": 30.1779859,
+  "lon": 72.8507500,
+  "tags": {
+    "name": "چک 243 ای بی",
+    "name:en": "Chak 243 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965569,
+  "lat": 30.1649634,
+  "lon": 72.8676225,
+  "tags": {
+    "name": "چک 241 ای بی",
+    "name:en": "Chak 241 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965571,
+  "lat": 30.1481539,
+  "lon": 72.8675152,
+  "tags": {
+    "name": "3",
+    "name:en": "Chak 273 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965572,
+  "lat": 30.1289661,
+  "lon": 72.8575589,
+  "tags": {
+    "name": "Chak 283 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965573,
+  "lat": 30.1318797,
+  "lon": 72.8817417,
+  "tags": {
+    "name": "چک 275 ای بی",
+    "name:en": "Chak 275 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965608,
+  "lat": 30.0991165,
+  "lon": 72.8668222,
+  "tags": {
+    "name": "چک 281 ای بی",
+    "name:en": "Chak 281 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965645,
+  "lat": 30.0939328,
+  "lon": 72.8815277,
+  "tags": {
+    "name": "چک 279 ای بی",
+    "name:en": "Chak 279 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965646,
+  "lat": 30.1131314,
+  "lon": 72.8925675,
+  "tags": {
+    "name": "چک 277 ای بی",
+    "name:en": "Chak 277 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965684,
+  "lat": 30.1879443,
+  "lon": 72.8909829,
+  "tags": {
+    "name": "چک 229 ای بی",
+    "name:en": "Chak 229 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965691,
+  "lat": 30.1867776,
+  "lon": 72.9139284,
+  "tags": {
+    "name": "چک 235 ای بی",
+    "name:en": "Chak 235 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965704,
+  "lat": 30.2071619,
+  "lon": 72.9008960,
+  "tags": {
+    "name": "چک 231 ای بی",
+    "name:en": "Chak 231 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965711,
+  "lat": 30.2246923,
+  "lon": 72.8888203,
+  "tags": {
+    "name": "چک 223 ای بی",
+    "name:en": "Chak 223 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12062357135,
+  "lat": 30.1131610,
+  "lon": 73.0801823,
+  "tags": {
+    "name": "ٹبی لعل بیگ",
+    "name:en": "Tibbi Lal Baig",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12062357136,
+  "lat": 30.1038900,
+  "lon": 73.0965932,
+  "tags": {
+    "name": "Chak Sabookay",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1302400540,
+  "center": {
+    "lat": 30.2768518,
+    "lon": 73.0466747
+  },
+  "tags": {
+    "name": "چک 65 ای بی",
+    "name:en": "Chak 65 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1434304094,
+  "center": {
+    "lat": 30.2673252,
+    "lon": 73.0211071
+  },
+  "tags": {
+    "alt_name": "67 tambakuan wala",
+    "name": "چک 67 ای بی",
+    "name:en": "Chak 67 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1482968320,
+  "center": {
+    "lat": 30.2519843,
+    "lon": 72.9659810
+  },
+  "tags": {
+    "name": "Chak No. 207 E.B.",
+    "place": "village"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:02:47Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 12921121785,
+  "lat": 30.7313945,
+  "lon": 72.6490271,
+  "tags": {
+    "name": "Ayaan Mall Kamalia",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 943128037,
+  "center": {
+    "lat": 30.7306943,
+    "lon": 72.6285908
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Kamalia Station",
+    "network": "Ravi Express",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "1907",
+    "train": "yes",
+    "wikidata": "Q18517032",
+    "wikipedia": "en:Kamalia railway station"
+  }
+},
+{
+  "type": "way",
+  "id": 1395925908,
+  "center": {
+    "lat": 30.7277308,
+    "lon": 72.6542388
+  },
+  "tags": {
+    "amenity": "university",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=61569466462522",
+    "name": "University of Kamalia",
+    "operator": "Higher Education Commission",
+    "operator:type": "government",
+    "website": "https://www.ukm.edu.pk/"
+  }
+},
+{
+  "type": "way",
+  "id": 1413140869,
+  "center": {
+    "lat": 30.7312238,
+    "lon": 72.6354218
+  },
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Ghallla Mandi"
+  }
+},
+{
+  "type": "way",
+  "id": 1419100976,
+  "center": {
+    "lat": 30.7115884,
+    "lon": 72.6543274
+  },
+  "tags": {
+    "amenity": "hospital",
+    "email": "thqkamalia@yahoo.com",
+    "healthcare": "hospital",
+    "mobile": "046-3704470",
+    "name": "THQ Hospital Kamalia",
+    "name:en": "Tehsil Headquarter Hospital Kamalia",
+    "operator": "Government of Punjab",
+    "operator:type": "government"
+  }
+}
+
+  ]
+}

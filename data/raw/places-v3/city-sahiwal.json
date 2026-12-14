@@ -1,0 +1,184 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:55:35Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2433522641,
+  "lat": 30.6542672,
+  "lon": 73.1011256,
+  "tags": {
+    "name": "Sahiwal",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 3718795710,
+  "lat": 30.6644528,
+  "lon": 73.1052221,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Maternity Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 3724066551,
+  "lat": 30.6766121,
+  "lon": 73.0823296,
+  "tags": {
+    "name": "Farid Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 4367629689,
+  "lat": 30.6736381,
+  "lon": 73.0918575,
+  "tags": {
+    "addr:street": "Farid Town Road",
+    "amenity": "hospital",
+    "name": "Mid City Hospital",
+    "name:en": "Mid City Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4469610091,
+  "lat": 30.6291685,
+  "lon": 73.0944254,
+  "tags": {
+    "addr:street": "Arifwala sahiwal road",
+    "amenity": "bus_station",
+    "name": "Daewoo Bus Stop",
+    "name:en": "Daewoo Bus Stop",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 4483773194,
+  "lat": 30.6293479,
+  "lon": 73.0942322,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Daewoo Terminal Sahiwal",
+    "name:en": "Daewoo Terminal Sahiwal"
+  }
+},
+{
+  "type": "node",
+  "id": 4577501696,
+  "lat": 30.6485208,
+  "lon": 73.1005630,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "ali express",
+    "name:en": "ali express"
+  }
+},
+{
+  "type": "node",
+  "id": 4599819498,
+  "lat": 30.6489357,
+  "lon": 73.0997462,
+  "tags": {
+    "amenity": "bus_station",
+    "internet_access": "wlan",
+    "name": "Faisal movers",
+    "name:en": "Faisal movers"
+  }
+},
+{
+  "type": "node",
+  "id": 4689374714,
+  "lat": 30.6563533,
+  "lon": 73.1168096,
+  "tags": {
+    "name": "Green Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4835614022,
+  "lat": 30.6777475,
+  "lon": 73.1042060,
+  "tags": {
+    "addr:street": "Sahiwal Norshah Road",
+    "amenity": "hospital",
+    "name": "Hospital",
+    "name:en": "Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5394921821,
+  "lat": 30.6485382,
+  "lon": 73.1002571,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Rajput Travling agancy"
+  }
+},
+{
+  "type": "node",
+  "id": 5949698089,
+  "lat": 30.6479154,
+  "lon": 73.0958611,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Daewoo Bus Terminal"
+  }
+},
+{
+  "type": "way",
+  "id": 367859931,
+  "center": {
+    "lat": 30.6621836,
+    "lon": 73.1067942
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Qayyum Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 447130043,
+  "center": {
+    "lat": 30.6483262,
+    "lon": 73.0984353
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Sahiwal",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1508012292,
+  "center": {
+    "lat": 30.6975011,
+    "lon": 73.1097573
+  },
+  "tags": {
+    "addr:city": "Sahiwal",
+    "addr:country": "PK",
+    "addr:postcode": "57000",
+    "name": "Kaleem Town",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

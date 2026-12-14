@@ -1,0 +1,497 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:07:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 866705599,
+  "lat": 31.0995045,
+  "lon": 73.5194550,
+  "tags": {
+    "name": "Lakhan",
+    "place": "village",
+    "source": "http://osm.arkemie.org/cgi-bin/tiles/1.0.0/pakistan_250k_mosaic/!/!/!"
+  }
+},
+{
+  "type": "node",
+  "id": 866705668,
+  "lat": 31.0874507,
+  "lon": 73.5097561,
+  "tags": {
+    "name": "Daula",
+    "place": "village",
+    "source": "http://osm.arkemie.org/cgi-bin/tiles/1.0.0/pakistan_250k_mosaic/!/!/!"
+  }
+},
+{
+  "type": "node",
+  "id": 866706828,
+  "lat": 31.0621620,
+  "lon": 73.4722481,
+  "tags": {
+    "name": "Kalason",
+    "place": "village",
+    "source": "http://osm.arkemie.org/cgi-bin/tiles/1.0.0/pakistan_250k_mosaic/!/!/!"
+  }
+},
+{
+  "type": "node",
+  "id": 866706977,
+  "lat": 31.0631591,
+  "lon": 73.5002578,
+  "tags": {
+    "name": "موضع منگن",
+    "name:en": "Mangan",
+    "place": "village",
+    "source": "http://osm.arkemie.org/cgi-bin/tiles/1.0.0/pakistan_250k_mosaic/!/!/!"
+  }
+},
+{
+  "type": "node",
+  "id": 866711263,
+  "lat": 31.2636948,
+  "lon": 73.5159579,
+  "tags": {
+    "alt_name:en": "Chak 631 GB",
+    "alt_name:ur": "چک 631 گ ب",
+    "name": "ڈنگالی",
+    "name:en": "Dangali",
+    "name:ur": "چک 631 گ ب ڈنگالی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2676950247,
+  "lat": 31.1425617,
+  "lon": 73.4971614,
+  "tags": {
+    "alt_name": "Sayedwala",
+    "name": "سید والا",
+    "name:en": "Syedwala",
+    "name:hi": "सैयदवाला",
+    "name:ml": "സെയ്ദ്വാല",
+    "name:ru": "Сайидвала",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2676950259,
+  "lat": 31.1249697,
+  "lon": 73.5028779,
+  "tags": {
+    "name": "sayedwala purana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2848221611,
+  "lat": 31.1538640,
+  "lon": 73.4993662,
+  "tags": {
+    "name": "Chak 17/70",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2848307714,
+  "lat": 31.1331438,
+  "lon": 73.4823434,
+  "tags": {
+    "name": "Muddo Rehmaneki",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4448901934,
+  "lat": 31.1329996,
+  "lon": 73.4606952,
+  "tags": {
+    "name": "Sheikh Balawal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058893,
+  "lat": 31.0502982,
+  "lon": 73.3943694,
+  "tags": {
+    "name": "مو‌ضع پیر علی",
+    "name:en": "Mouza Pir Ali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058894,
+  "lat": 31.0501908,
+  "lon": 73.4223479,
+  "tags": {
+    "name": "مو‌ضع فیروز",
+    "name:en": "Mouza Feroze",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058896,
+  "lat": 31.0722102,
+  "lon": 73.4479637,
+  "tags": {
+    "name": "جندراکہ",
+    "name:en": "Jandraka",
+    "name:hi": "जंद्राका",
+    "name:ml": "ജന്ദ്രാക്ക",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058902,
+  "lat": 31.0579339,
+  "lon": 73.5239250,
+  "tags": {
+    "name": "لشاری",
+    "name:en": "Lashari",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9921615502,
+  "lat": 31.1311749,
+  "lon": 73.5202229,
+  "tags": {
+    "name": "Khairka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9921615503,
+  "lat": 31.1386511,
+  "lon": 73.5235837,
+  "tags": {
+    "name": "Kot Ghulam Ali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9921615504,
+  "lat": 31.1427631,
+  "lon": 73.5186625,
+  "tags": {
+    "name": "ملکہ حاجی",
+    "name:en": "Malka Haji",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9921615505,
+  "lat": 31.1446628,
+  "lon": 73.5260620,
+  "tags": {
+    "name": "Malka Mouj",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936397468,
+  "lat": 31.2540501,
+  "lon": 73.4468002,
+  "tags": {
+    "name": "چک 378 گ ب",
+    "name:en": "Chak 378 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936397469,
+  "lat": 31.2468036,
+  "lon": 73.4312854,
+  "tags": {
+    "name": "چک 379 گ ب",
+    "name:en": "Chak 379 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936397475,
+  "lat": 31.2392405,
+  "lon": 73.4204675,
+  "tags": {
+    "name": "Chak 380 GB",
+    "name:en": "چک 380 گ ب",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936397484,
+  "lat": 31.2432446,
+  "lon": 73.4082255,
+  "tags": {
+    "name": "چک ٣٨١ گ ب شمالی",
+    "name:en": "Chak 381 GB Shamali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936397485,
+  "lat": 31.2213366,
+  "lon": 73.4085666,
+  "tags": {
+    "name": "چک 381 گ ب جنوبی",
+    "name:en": "Chak 381 GB Janubi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936397507,
+  "lat": 31.2277324,
+  "lon": 73.3949413,
+  "tags": {
+    "alt_name:en": "Chak 383 GB",
+    "alt_name:ur": "چک 383 گ ب",
+    "name": "کلیانہ",
+    "name:en": "Kaliana",
+    "name:ur": "کلیانہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936421253,
+  "lat": 31.2647162,
+  "lon": 73.4681165,
+  "tags": {
+    "alt_name:en": "Chak 147 GB",
+    "alt_name:ur": "چک 147 گ ب",
+    "name": "جھوک بلاقی",
+    "name:en": "Jhok Balaqi",
+    "name:ur": "جھوک بلاقی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936421260,
+  "lat": 31.2699362,
+  "lon": 73.4895954,
+  "tags": {
+    "alt_name:en": "Chak 653 GB",
+    "alt_name:ur": "چک 653 گ ب",
+    "name": "کوٹ شہادت خان",
+    "name:en": "Kot Shahadat Khan",
+    "name:ur": "کوٹ شہادت خان",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442220,
+  "lat": 31.2343097,
+  "lon": 73.3729576,
+  "tags": {
+    "alt_name:en": "Chak 382 GB",
+    "alt_name:ur": "چک 382 گ ب",
+    "name": "سروروالی",
+    "name:en": "Sarwarwali",
+    "name:ur": "سروروالی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442226,
+  "lat": 31.2140688,
+  "lon": 73.3769307,
+  "tags": {
+    "alt_name:en": "Chak 384 GB",
+    "alt_name:ur": "چک 384 گ ب",
+    "name": "چکّو",
+    "name:en": "Chakku",
+    "name:ur": "چکّو",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442233,
+  "lat": 31.2146839,
+  "lon": 73.3902201,
+  "tags": {
+    "name": "چک 384 گ ب",
+    "name:en": "Chak 384 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442254,
+  "lat": 31.2139850,
+  "lon": 73.3512186,
+  "tags": {
+    "alt_name:en": "Chak 374 GB",
+    "alt_name:ur": "چک 374 گ ب",
+    "name": "ارکانہ",
+    "name:en": "Arkana",
+    "name:ur": "ارکانہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442257,
+  "lat": 31.1967055,
+  "lon": 73.3723341,
+  "tags": {
+    "alt_name:en": "Chak 375 GB",
+    "alt_name:ur": "چک 375 گ ب",
+    "name": "جنڈوالی",
+    "name:en": "Jandwali",
+    "name:ur": "جنڈوالی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442258,
+  "lat": 31.1811479,
+  "lon": 73.3696575,
+  "tags": {
+    "alt_name:en": "Chak 376 GB",
+    "alt_name:ur": "چک 376 گ ب",
+    "name": "چک 376 گ ب",
+    "name:en": "Chaungh",
+    "name:ur": "چک 376 گ ب",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442288,
+  "lat": 31.2026656,
+  "lon": 73.3935935,
+  "tags": {
+    "name": "بیگھا کی ٹھٹھی",
+    "name:en": "Begha ki Thathi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442293,
+  "lat": 31.2046210,
+  "lon": 73.4095901,
+  "tags": {
+    "alt_name:en": "Chak 584 GB",
+    "alt_name:ur": "چک 584 گ ب",
+    "name": "اوٹھوال",
+    "name:en": "Othwal",
+    "name:ur": "اوٹھوال",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442307,
+  "lat": 31.2125710,
+  "lon": 73.4370091,
+  "tags": {
+    "name": "چک 580 گ ب",
+    "name:en": "Chak 580 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442322,
+  "lat": 31.2147754,
+  "lon": 73.4525286,
+  "tags": {
+    "name": "دانآباد",
+    "name:en": "Danabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442323,
+  "lat": 31.2149655,
+  "lon": 73.4685094,
+  "tags": {
+    "alt_name:en": "Pind Essa",
+    "name": "پنڈ عیسی",
+    "name:en": "Pind Isa",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442369,
+  "lat": 31.2385054,
+  "lon": 73.4675661,
+  "tags": {
+    "name": "چک 582 گ ب",
+    "name:en": "Chak 582 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442370,
+  "lat": 31.2294531,
+  "lon": 73.4836087,
+  "tags": {
+    "name": "چک 583 گ ب",
+    "name:en": "Chak 583 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9936442384,
+  "lat": 31.2437960,
+  "lon": 73.5023433,
+  "tags": {
+    "name": "مہدی شاہ",
+    "name:en": "Mehdi Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13996616093,
+  "lat": 31.1404654,
+  "lon": 73.5001238,
+  "tags": {
+    "alt_name": "Rana's Houses mohalla Rajputan Syedwala Tehsil or district Nankana Sahab",
+    "name": "Rana's Houses",
+    "place": "neighbourhood",
+    "population": "1000",
+    "population:date": "1976/06/16",
+    "source:population": "wikipedia"
+  }
+}
+
+  ]
+}

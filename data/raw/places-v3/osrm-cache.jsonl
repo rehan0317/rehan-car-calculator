@@ -1,0 +1,1555 @@
+{"id": "osm-n2420118480", "km": 58.26, "min": 60.5, "crossed": []}
+{"id": "osm-n5130968258", "km": 60.02, "min": 63.0, "crossed": []}
+{"id": "osm-w446950178", "km": 60.11, "min": 62.8, "crossed": []}
+{"id": "osm-n2912530954", "km": 141.74, "min": 122.0, "crossed": ["toll-12"]}
+{"id": "osm-n2913717138", "km": 144.17, "min": 124.8, "crossed": ["toll-12"]}
+{"id": "osm-n2913762181", "km": 142.6, "min": 122.9, "crossed": ["toll-12"]}
+{"id": "osm-n2913762441", "km": 142.74, "min": 123.2, "crossed": ["toll-12"]}
+{"id": "osm-n2913763715", "km": 141.31, "min": 121.3, "crossed": ["toll-12"]}
+{"id": "osm-n2913842704", "km": 143.8, "min": 124.7, "crossed": ["toll-12"]}
+{"id": "osm-n4130580999", "km": 138.04, "min": 117.5, "crossed": ["toll-12"]}
+{"id": "osm-n4218549289", "km": 140.02, "min": 125.7, "crossed": ["toll-12", "toll-31"]}
+{"id": "osm-n4501928635", "km": 147.87, "min": 130.3, "crossed": ["toll-12"]}
+{"id": "osm-n4547898290", "km": 145.56, "min": 127.1, "crossed": ["toll-12"]}
+{"id": "osm-n4739080643", "km": 142.66, "min": 123.9, "crossed": ["toll-12"]}
+{"id": "osm-n4793485622", "km": 145.24, "min": 126.0, "crossed": ["toll-12"]}
+{"id": "osm-n5137257337", "km": 142.31, "min": 122.4, "crossed": ["toll-12"]}
+{"id": "osm-n5169625525", "km": 145.77, "min": 127.4, "crossed": ["toll-12"]}
+{"id": "osm-n5193820226", "km": 144.65, "min": 125.4, "crossed": ["toll-12"]}
+{"id": "osm-n5208202328", "km": 144.39, "min": 125.3, "crossed": ["toll-12"]}
+{"id": "osm-n5254139609", "km": 142.01, "min": 122.7, "crossed": ["toll-12"]}
+{"id": "osm-n5254139611", "km": 142.0, "min": 122.5, "crossed": ["toll-12"]}
+{"id": "osm-n5254139732", "km": 140.24, "min": 119.6, "crossed": ["toll-12"]}
+{"id": "osm-n5254213552", "km": 139.69, "min": 119.6, "crossed": ["toll-12"]}
+{"id": "osm-n5254213574", "km": 138.07, "min": 120.5, "crossed": ["toll-12"]}
+{"id": "osm-n5254213582", "km": 139.08, "min": 118.6, "crossed": ["toll-12"]}
+{"id": "osm-n5254213592", "km": 130.6, "min": 119.7, "crossed": ["toll-12"]}
+{"id": "osm-n5255258610", "km": 141.69, "min": 122.1, "crossed": ["toll-12"]}
+{"id": "osm-n5255258615", "km": 145.66, "min": 126.6, "crossed": ["toll-12"]}
+{"id": "osm-n5255259228", "km": 142.46, "min": 123.6, "crossed": ["toll-12"]}
+{"id": "osm-n5255259244", "km": 141.98, "min": 123.0, "crossed": ["toll-12"]}
+{"id": "osm-n5255320033", "km": 142.22, "min": 123.1, "crossed": ["toll-12"]}
+{"id": "osm-n5255390613", "km": 143.22, "min": 123.9, "crossed": ["toll-12"]}
+{"id": "osm-n5255390617", "km": 143.35, "min": 123.9, "crossed": ["toll-12"]}
+{"id": "osm-n5255391832", "km": 140.69, "min": 120.7, "crossed": ["toll-12"]}
+{"id": "osm-n5255617521", "km": 141.65, "min": 122.8, "crossed": ["toll-12"]}
+{"id": "osm-n5255617524", "km": 141.33, "min": 121.9, "crossed": ["toll-12"]}
+{"id": "osm-n5255617529", "km": 144.99, "min": 126.6, "crossed": ["toll-12"]}
+{"id": "osm-n5255617544", "km": 143.45, "min": 124.2, "crossed": ["toll-12"]}
+{"id": "osm-n5255617547", "km": 142.86, "min": 124.0, "crossed": ["toll-12"]}
+{"id": "osm-n5255617555", "km": 143.17, "min": 124.6, "crossed": ["toll-12"]}
+{"id": "osm-n5259239733", "km": 142.88, "min": 123.8, "crossed": ["toll-12"]}
+{"id": "osm-n5259239742", "km": 143.4, "min": 123.7, "crossed": ["toll-12"]}
+{"id": "osm-n5259239765", "km": 142.65, "min": 123.4, "crossed": ["toll-12"]}
+{"id": "osm-n5259239774", "km": 141.68, "min": 122.0, "crossed": ["toll-12"]}
+{"id": "osm-n5259596722", "km": 143.51, "min": 124.3, "crossed": ["toll-12"]}
+{"id": "osm-n5259596729", "km": 142.92, "min": 123.5, "crossed": ["toll-12"]}
+{"id": "osm-n5259596733", "km": 146.03, "min": 128.1, "crossed": ["toll-12"]}
+{"id": "osm-n5259596744", "km": 145.88, "min": 127.3, "crossed": ["toll-12"]}
+{"id": "osm-n5259931206", "km": 143.9, "min": 124.7, "crossed": ["toll-12"]}
+{"id": "osm-n5259932325", "km": 143.05, "min": 124.2, "crossed": ["toll-12"]}
+{"id": "osm-n5259932326", "km": 142.7, "min": 123.8, "crossed": ["toll-12"]}
+{"id": "osm-n5259932329", "km": 143.02, "min": 124.8, "crossed": ["toll-12"]}
+{"id": "osm-n5260083598", "km": 144.43, "min": 125.3, "crossed": ["toll-12"]}
+{"id": "osm-n5263409100", "km": 141.19, "min": 122.1, "crossed": ["toll-12"]}
+{"id": "osm-n5263409106", "km": 140.33, "min": 120.2, "crossed": ["toll-12"]}
+{"id": "osm-n5263913084", "km": 146.01, "min": 127.5, "crossed": ["toll-12"]}
+{"id": "osm-n5263913086", "km": 144.96, "min": 126.3, "crossed": ["toll-12"]}
+{"id": "osm-n5263913089", "km": 142.43, "min": 122.6, "crossed": ["toll-12"]}
+{"id": "osm-n5263913096", "km": 145.93, "min": 127.0, "crossed": ["toll-12"]}
+{"id": "osm-n5263913097", "km": 150.68, "min": 131.6, "crossed": ["toll-12", "toll-31", "toll-35"]}
+{"id": "osm-n5263913101", "km": 145.79, "min": 128.7, "crossed": ["toll-12"]}
+{"id": "osm-n5263913110", "km": 143.56, "min": 124.1, "crossed": ["toll-12"]}
+{"id": "osm-n5263913113", "km": 146.28, "min": 129.2, "crossed": ["toll-12"]}
+{"id": "osm-n5263913115", "km": 143.39, "min": 127.1, "crossed": ["toll-12"]}
+{"id": "osm-n5263913116", "km": 138.45, "min": 118.8, "crossed": ["toll-12"]}
+{"id": "osm-n5263913117", "km": 145.32, "min": 126.3, "crossed": ["toll-12"]}
+{"id": "osm-n5263913119", "km": 142.27, "min": 123.7, "crossed": ["toll-12"]}
+{"id": "osm-n5263913120", "km": 146.16, "min": 128.9, "crossed": ["toll-12"]}
+{"id": "osm-n5263913727", "km": 146.06, "min": 127.2, "crossed": ["toll-12"]}
+{"id": "osm-n5263913733", "km": 145.96, "min": 128.2, "crossed": ["toll-12"]}
+{"id": "osm-n5263913735", "km": 141.5, "min": 126.7, "crossed": ["toll-12", "toll-31"]}
+{"id": "osm-n5263913738", "km": 143.56, "min": 123.5, "crossed": ["toll-12"]}
+{"id": "osm-n5265379121", "km": 148.03, "min": 130.5, "crossed": ["toll-12"]}
+{"id": "osm-n5265379128", "km": 148.2, "min": 130.8, "crossed": ["toll-12"]}
+{"id": "osm-n5265379137", "km": 144.3, "min": 126.0, "crossed": ["toll-12"]}
+{"id": "osm-n5265379171", "km": 140.77, "min": 121.6, "crossed": ["toll-12"]}
+{"id": "osm-n5265764830", "km": 145.29, "min": 125.9, "crossed": ["toll-12"]}
+{"id": "osm-n5265764833", "km": 145.52, "min": 126.3, "crossed": ["toll-12"]}
+{"id": "osm-n5265764839", "km": 142.35, "min": 124.1, "crossed": ["toll-12"]}
+{"id": "osm-n5265764840", "km": 142.02, "min": 122.6, "crossed": ["toll-12"]}
+{"id": "osm-n5267806222", "km": 146.97, "min": 128.2, "crossed": ["toll-12"]}
+{"id": "osm-n5267806224", "km": 147.77, "min": 129.2, "crossed": ["toll-12"]}
+{"id": "osm-n5267806228", "km": 146.59, "min": 127.6, "crossed": ["toll-12"]}
+{"id": "osm-n5267806231", "km": 144.65, "min": 124.9, "crossed": ["toll-12"]}
+{"id": "osm-n5267806262", "km": 146.15, "min": 129.3, "crossed": ["toll-12"]}
+{"id": "osm-n5267806266", "km": 140.69, "min": 121.1, "crossed": ["toll-12"]}
+{"id": "osm-n5267806277", "km": 142.3, "min": 123.1, "crossed": ["toll-12"]}
+{"id": "osm-n5267889385", "km": 139.72, "min": 121.0, "crossed": ["toll-12"]}
+{"id": "osm-n5267889389", "km": 143.97, "min": 125.2, "crossed": ["toll-12"]}
+{"id": "osm-n5267889390", "km": 146.82, "min": 127.9, "crossed": ["toll-12"]}
+{"id": "osm-n5271733862", "km": 137.31, "min": 119.2, "crossed": ["toll-12"]}
+{"id": "osm-n5271733886", "km": 141.03, "min": 123.4, "crossed": ["toll-12"]}
+{"id": "osm-n5271946661", "km": 141.12, "min": 120.8, "crossed": ["toll-12"]}
+{"id": "osm-n5271956153", "km": 150.95, "min": 133.5, "crossed": ["toll-12"]}
+{"id": "osm-n5271956158", "km": 142.3, "min": 123.1, "crossed": ["toll-12"]}
+{"id": "osm-n5271956169", "km": 147.41, "min": 131.2, "crossed": ["toll-12"]}
+{"id": "osm-n5271956178", "km": 140.92, "min": 123.2, "crossed": ["toll-12"]}
+{"id": "osm-n5273202173", "km": 137.74, "min": 120.4, "crossed": ["toll-12"]}
+{"id": "osm-n5273603416", "km": 143.6, "min": 124.4, "crossed": ["toll-12"]}
+{"id": "osm-n5273603621", "km": 142.51, "min": 122.9, "crossed": ["toll-12"]}
+{"id": "osm-n5277671506", "km": 146.53, "min": 129.6, "crossed": ["toll-12"]}
+{"id": "osm-n5277671512", "km": 145.34, "min": 127.4, "crossed": ["toll-12"]}
+{"id": "osm-n5277671514", "km": 145.06, "min": 127.2, "crossed": ["toll-12"]}
+{"id": "osm-n5277800118", "km": 144.95, "min": 126.4, "crossed": ["toll-12"]}
+{"id": "osm-n5279568798", "km": 152.85, "min": 135.7, "crossed": ["toll-12"]}
+{"id": "osm-n5279569527", "km": 150.79, "min": 131.2, "crossed": ["toll-12"]}
+{"id": "osm-n9913564243", "km": 156.05, "min": 137.4, "crossed": ["toll-12"]}
+{"id": "osm-n10740163148", "km": 133.8, "min": 117.5, "crossed": ["toll-12", "toll-31"]}
+{"id": "osm-n10747761252", "km": 146.4, "min": 127.6, "crossed": ["toll-12"]}
+{"id": "osm-n11090339406", "km": 151.83, "min": 133.9, "crossed": ["toll-12"]}
+{"id": "osm-n11090339407", "km": 150.75, "min": 131.5, "crossed": ["toll-12"]}
+{"id": "osm-n11090339411", "km": 143.27, "min": 128.0, "crossed": ["toll-12"]}
+{"id": "osm-n11496582269", "km": 142.04, "min": 122.0, "crossed": ["toll-12"]}
+{"id": "osm-n13993317840", "km": 145.85, "min": 126.8, "crossed": ["toll-12"]}
+{"id": "osm-w72617195", "km": 144.07, "min": 125.4, "crossed": ["toll-12"]}
+{"id": "osm-w287517090", "km": 140.53, "min": 120.7, "crossed": ["toll-12"]}
+{"id": "osm-w287517996", "km": 136.47, "min": 117.4, "crossed": ["toll-12"]}
+{"id": "osm-w287518065", "km": 139.68, "min": 121.2, "crossed": ["toll-12"]}
+{"id": "osm-w287518522", "km": 139.28, "min": 120.4, "crossed": ["toll-12"]}
+{"id": "osm-w287519102", "km": 140.19, "min": 122.1, "crossed": ["toll-12"]}
+{"id": "osm-w287519314", "km": 140.46, "min": 122.3, "crossed": ["toll-12"]}
+{"id": "osm-w287519392", "km": 141.79, "min": 125.2, "crossed": ["toll-12"]}
+{"id": "osm-w287519507", "km": 142.57, "min": 125.1, "crossed": ["toll-12"]}
+{"id": "osm-w287519571", "km": 142.6, "min": 125.1, "crossed": ["toll-12"]}
+{"id": "osm-w287519579", "km": 143.5, "min": 125.9, "crossed": ["toll-12"]}
+{"id": "osm-w287519634", "km": 143.16, "min": 124.0, "crossed": ["toll-12"]}
+{"id": "osm-w287519893", "km": 145.34, "min": 126.6, "crossed": ["toll-12"]}
+{"id": "osm-w287520136", "km": 145.37, "min": 126.4, "crossed": ["toll-12"]}
+{"id": "osm-w287520233", "km": 145.01, "min": 126.1, "crossed": ["toll-12"]}
+{"id": "osm-w287520706", "km": 145.37, "min": 126.4, "crossed": ["toll-12"]}
+{"id": "osm-w287520781", "km": 144.31, "min": 124.8, "crossed": ["toll-12"]}
+{"id": "osm-w287520865", "km": 145.56, "min": 126.1, "crossed": ["toll-12"]}
+{"id": "osm-w287520899", "km": 146.2, "min": 127.2, "crossed": ["toll-12"]}
+{"id": "osm-w287520962", "km": 146.34, "min": 127.0, "crossed": ["toll-12"]}
+{"id": "osm-w287520976", "km": 146.64, "min": 127.7, "crossed": ["toll-12"]}
+{"id": "osm-w287521161", "km": 147.99, "min": 130.0, "crossed": ["toll-12"]}
+{"id": "osm-w287521792", "km": 151.83, "min": 133.6, "crossed": ["toll-12"]}
+{"id": "osm-w287541516", "km": 147.5, "min": 129.5, "crossed": ["toll-12", "toll-31", "toll-35"]}
+{"id": "osm-w287541676", "km": 150.74, "min": 133.4, "crossed": ["toll-12", "toll-31", "toll-35"]}
+{"id": "osm-w287541903", "km": 148.99, "min": 130.6, "crossed": ["toll-12", "toll-31", "toll-35"]}
+{"id": "osm-w287542063", "km": 148.68, "min": 130.1, "crossed": ["toll-12", "toll-31", "toll-35"]}
+{"id": "osm-w287542143", "km": 149.06, "min": 130.1, "crossed": ["toll-12", "toll-31", "toll-35"]}
+{"id": "osm-w287542190", "km": 149.56, "min": 131.4, "crossed": ["toll-12", "toll-31", "toll-35"]}
+{"id": "osm-w287542367", "km": 149.98, "min": 133.4, "crossed": ["toll-12"]}
+{"id": "osm-w287542444", "km": 149.66, "min": 131.6, "crossed": ["toll-12", "toll-31", "toll-35"]}
+{"id": "osm-w287542488", "km": 149.62, "min": 132.4, "crossed": ["toll-12"]}
+{"id": "osm-w287543069", "km": 147.07, "min": 128.7, "crossed": ["toll-12"]}
+{"id": "osm-w287544816", "km": 147.42, "min": 129.4, "crossed": ["toll-12"]}
+{"id": "osm-w287546023", "km": 148.46, "min": 131.3, "crossed": ["toll-12"]}
+{"id": "osm-w287546069", "km": 147.43, "min": 130.1, "crossed": ["toll-12"]}
+{"id": "osm-w287546241", "km": 147.2, "min": 129.8, "crossed": ["toll-12"]}
+{"id": "osm-w287546794", "km": 146.38, "min": 128.5, "crossed": ["toll-12"]}
+{"id": "osm-w287549649", "km": 139.83, "min": 125.7, "crossed": ["toll-12", "toll-31"]}
+{"id": "osm-w287550202", "km": 143.97, "min": 125.5, "crossed": ["toll-12"]}
+{"id": "osm-w287550293", "km": 144.16, "min": 125.1, "crossed": ["toll-12"]}
+{"id": "osm-w287550579", "km": 143.76, "min": 124.3, "crossed": ["toll-12"]}
+{"id": "osm-w287552120", "km": 141.41, "min": 121.8, "crossed": ["toll-12"]}
+{"id": "osm-w287552615", "km": 141.43, "min": 121.5, "crossed": ["toll-12"]}
+{"id": "osm-w287656447", "km": 144.15, "min": 127.3, "crossed": ["toll-12"]}
+{"id": "osm-w287656554", "km": 145.77, "min": 128.0, "crossed": ["toll-12"]}
+{"id": "osm-w287656598", "km": 141.12, "min": 121.7, "crossed": ["toll-12"]}
+{"id": "osm-w287656724", "km": 141.65, "min": 122.6, "crossed": ["toll-12"]}
+{"id": "osm-w287656933", "km": 140.42, "min": 120.4, "crossed": ["toll-12"]}
+{"id": "osm-w287657053", "km": 140.52, "min": 120.6, "crossed": ["toll-12"]}
+{"id": "osm-w287657321", "km": 144.05, "min": 124.7, "crossed": ["toll-12"]}
+{"id": "osm-w287657763", "km": 145.41, "min": 126.7, "crossed": ["toll-12"]}
+{"id": "osm-w287657823", "km": 144.28, "min": 125.7, "crossed": ["toll-12"]}
+{"id": "osm-w287657857", "km": 142.82, "min": 123.4, "crossed": ["toll-12"]}
+{"id": "osm-w287658228", "km": 136.85, "min": 118.9, "crossed": ["toll-12"]}
+{"id": "osm-w287658298", "km": 136.78, "min": 117.0, "crossed": ["toll-12"]}
+{"id": "osm-w287658860", "km": 145.19, "min": 128.5, "crossed": ["toll-12"]}
+{"id": "osm-w287658862", "km": 144.26, "min": 127.1, "crossed": ["toll-12"]}
+{"id": "osm-w287658902", "km": 141.91, "min": 125.9, "crossed": ["toll-12"]}
+{"id": "osm-w287658967", "km": 144.43, "min": 125.9, "crossed": ["toll-12"]}
+{"id": "osm-w287658971", "km": 143.96, "min": 126.3, "crossed": ["toll-12"]}
+{"id": "osm-w287658981", "km": 144.18, "min": 126.6, "crossed": ["toll-12"]}
+{"id": "osm-w287659006", "km": 144.65, "min": 127.4, "crossed": ["toll-12"]}
+{"id": "osm-w287659067", "km": 145.0, "min": 127.3, "crossed": ["toll-12"]}
+{"id": "osm-w287659094", "km": 145.78, "min": 128.7, "crossed": ["toll-12"]}
+{"id": "osm-w287662978", "km": 146.59, "min": 129.9, "crossed": ["toll-12"]}
+{"id": "osm-w287663061", "km": 146.48, "min": 129.9, "crossed": ["toll-12"]}
+{"id": "osm-w287663096", "km": 146.18, "min": 129.3, "crossed": ["toll-12"]}
+{"id": "osm-w287663338", "km": 145.61, "min": 128.2, "crossed": ["toll-12"]}
+{"id": "osm-w287663526", "km": 145.96, "min": 129.1, "crossed": ["toll-12"]}
+{"id": "osm-w287663672", "km": 146.31, "min": 129.5, "crossed": ["toll-12"]}
+{"id": "osm-w287663729", "km": 151.66, "min": 131.8, "crossed": ["toll-12"]}
+{"id": "osm-w287666676", "km": 146.59, "min": 129.8, "crossed": ["toll-12"]}
+{"id": "osm-w287666793", "km": 147.65, "min": 131.2, "crossed": ["toll-12"]}
+{"id": "osm-w287666978", "km": 146.05, "min": 127.8, "crossed": ["toll-12"]}
+{"id": "osm-w287667034", "km": 147.99, "min": 131.1, "crossed": ["toll-12"]}
+{"id": "osm-w287667114", "km": 149.87, "min": 132.0, "crossed": ["toll-12"]}
+{"id": "osm-w287667228", "km": 149.43, "min": 130.6, "crossed": ["toll-12"]}
+{"id": "osm-w287667297", "km": 150.02, "min": 132.3, "crossed": ["toll-12"]}
+{"id": "osm-w287668074", "km": 153.8, "min": 136.1, "crossed": ["toll-12"]}
+{"id": "osm-w287668306", "km": 150.94, "min": 133.6, "crossed": ["toll-12"]}
+{"id": "osm-w287668481", "km": 150.15, "min": 132.3, "crossed": ["toll-12"]}
+{"id": "osm-w287668489", "km": 150.25, "min": 132.8, "crossed": ["toll-12"]}
+{"id": "osm-w287669048", "km": 148.29, "min": 130.0, "crossed": ["toll-12"]}
+{"id": "osm-w829381878", "km": 144.68, "min": 125.6, "crossed": ["toll-12"]}
+{"id": "osm-w995197866", "km": 141.84, "min": 122.4, "crossed": ["toll-12"]}
+{"id": "osm-w1024714099", "km": 143.2, "min": 123.9, "crossed": ["toll-12"]}
+{"id": "osm-w1370682521", "km": 146.25, "min": 126.8, "crossed": ["toll-12"]}
+{"id": "osm-w1370688641", "km": 151.39, "min": 132.0, "crossed": ["toll-12"]}
+{"id": "osm-w1482588770", "km": 138.59, "min": 119.2, "crossed": ["toll-12"]}
+{"id": "osm-w1482595853", "km": 140.25, "min": 123.8, "crossed": ["toll-12"]}
+{"id": "osm-w1500718240", "km": 142.87, "min": 122.7, "crossed": ["toll-12"]}
+{"id": "osm-r13420773", "km": 149.28, "min": 130.6, "crossed": ["toll-12"]}
+{"id": "osm-n104638370", "km": 453.61, "min": 343.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n297647258", "km": 455.04, "min": 341.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n312719028", "km": 457.92, "min": 345.7, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n458337738", "km": 468.47, "min": 351.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-n1362714223", "km": 449.79, "min": 346.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-n1389216425", "km": 466.28, "min": 350.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n1395775047", "km": 449.14, "min": 345.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n1414238127", "km": 443.93, "min": 340.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n1414238170", "km": 443.57, "min": 339.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n1414264849", "km": 443.53, "min": 340.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n1668718996", "km": 470.95, "min": 355.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-39", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-n1674214383", "km": 464.85, "min": 348.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n1707162830", "km": 457.51, "min": 342.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n1714798901", "km": 458.27, "min": 342.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n1792909675", "km": 457.79, "min": 345.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n1922654180", "km": 461.91, "min": 347.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n1943977048", "km": 458.38, "min": 346.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n2147103755", "km": 453.66, "min": 340.2, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n2160198093", "km": 449.98, "min": 342.6, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n2308457813", "km": 451.82, "min": 342.6, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n2392428904", "km": 443.72, "min": 341.3, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n2396083146", "km": 444.35, "min": 334.2, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n2432186144", "km": 455.1, "min": 345.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78", "toll-80"]}
+{"id": "osm-n2433164392", "km": 447.46, "min": 340.8, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78", "toll-80"]}
+{"id": "osm-n2433164394", "km": 449.26, "min": 338.6, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n2433164395", "km": 471.21, "min": 352.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-n2446525132", "km": 454.76, "min": 346.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78", "toll-80"]}
+{"id": "osm-n2452453305", "km": 450.05, "min": 339.9, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n2606410068", "km": 449.17, "min": 345.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n2642083734", "km": 469.01, "min": 352.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-n2642087225", "km": 451.54, "min": 352.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n2642087226", "km": 452.36, "min": 350.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-n2642087230", "km": 453.52, "min": 352.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-n2656259979", "km": 452.47, "min": 341.5, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n2657498337", "km": 465.16, "min": 349.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-n2668896365", "km": 468.18, "min": 351.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-n2944484963", "km": 445.85, "min": 343.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n3240509974", "km": 473.2, "min": 356.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-n3517200569", "km": 461.82, "min": 347.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n3517203500", "km": 454.03, "min": 342.9, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n3776245141", "km": 453.12, "min": 344.8, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n3776248045", "km": 452.93, "min": 344.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4082300074", "km": 442.88, "min": 338.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n4254344581", "km": 448.73, "min": 345.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n4273565394", "km": 461.22, "min": 345.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4339648090", "km": 459.01, "min": 346.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4347885394", "km": 455.12, "min": 340.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4360459789", "km": 458.23, "min": 345.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4396286993", "km": 446.93, "min": 336.7, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4533827300", "km": 454.47, "min": 352.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n4581586890", "km": 457.03, "min": 344.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4603298715", "km": 447.4, "min": 337.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4666195507", "km": 459.55, "min": 347.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4672190664", "km": 454.0, "min": 342.8, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4710765694", "km": 450.96, "min": 347.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-n4715980289", "km": 452.13, "min": 340.8, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4839911323", "km": 465.95, "min": 349.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4887841059", "km": 450.78, "min": 338.0, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4889677808", "km": 452.08, "min": 339.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4889677811", "km": 451.21, "min": 338.2, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4889767117", "km": 452.92, "min": 339.3, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4898951688", "km": 453.55, "min": 340.1, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4899052824", "km": 454.45, "min": 342.2, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4899417047", "km": 448.9, "min": 345.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n4901403896", "km": 448.82, "min": 345.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n4954380777", "km": 460.72, "min": 345.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4954380798", "km": 460.07, "min": 344.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4954642416", "km": 459.68, "min": 344.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4954690483", "km": 459.0, "min": 343.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4954775546", "km": 459.02, "min": 343.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4954775564", "km": 459.32, "min": 344.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4954797285", "km": 458.9, "min": 343.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4956663333", "km": 459.83, "min": 343.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4956663336", "km": 459.14, "min": 343.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4956687771", "km": 457.8, "min": 341.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4956758374", "km": 457.3, "min": 341.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4958092878", "km": 452.6, "min": 340.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4958569728", "km": 451.21, "min": 338.2, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4961414259", "km": 452.93, "min": 340.9, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4961843228", "km": 451.76, "min": 339.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4963837782", "km": 456.66, "min": 344.1, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4963936807", "km": 457.04, "min": 344.9, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4963977785", "km": 457.15, "min": 343.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4964054203", "km": 458.7, "min": 345.7, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4964168702", "km": 457.81, "min": 346.0, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4965273745", "km": 457.88, "min": 344.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4965289178", "km": 456.75, "min": 345.8, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4966256881", "km": 457.06, "min": 343.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4967695198", "km": 453.28, "min": 339.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4975593367", "km": 461.02, "min": 346.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n4975607029", "km": 461.11, "min": 346.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n5091739723", "km": 459.66, "min": 344.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n5165252847", "km": 454.28, "min": 351.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n5259747058", "km": 451.84, "min": 342.5, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n5390532135", "km": 441.83, "min": 338.5, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73"]}
+{"id": "osm-n5403441616", "km": 453.57, "min": 340.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n5615889573", "km": 458.66, "min": 346.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n5615898208", "km": 454.72, "min": 345.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n5616292179", "km": 462.68, "min": 348.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n6131288585", "km": 458.35, "min": 345.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n6199004686", "km": 452.24, "min": 338.6, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n6219159985", "km": 450.37, "min": 337.7, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n6265094288", "km": 457.67, "min": 345.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n6422526503", "km": 448.27, "min": 339.2, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n6432414579", "km": 444.34, "min": 333.7, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7417878942", "km": 470.81, "min": 355.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-39", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-n7783576659", "km": 447.58, "min": 344.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7783580041", "km": 446.83, "min": 343.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7787996120", "km": 445.66, "min": 343.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7788125617", "km": 454.6, "min": 346.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7805631177", "km": 440.62, "min": 336.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805631178", "km": 440.09, "min": 335.6, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805631179", "km": 439.71, "min": 335.3, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805631180", "km": 439.39, "min": 335.0, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805631184", "km": 440.74, "min": 336.3, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805632390", "km": 441.6, "min": 339.4, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805632400", "km": 441.39, "min": 338.5, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805632405", "km": 449.08, "min": 346.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754760", "km": 447.64, "min": 345.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754761", "km": 447.92, "min": 346.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754762", "km": 450.08, "min": 347.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754763", "km": 449.32, "min": 345.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754765", "km": 458.53, "min": 346.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7805754766", "km": 447.94, "min": 344.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754767", "km": 448.95, "min": 345.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754768", "km": 447.52, "min": 345.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754769", "km": 447.29, "min": 345.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754770", "km": 447.14, "min": 344.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754771", "km": 447.56, "min": 345.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754773", "km": 447.4, "min": 344.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805754774", "km": 447.64, "min": 344.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805778829", "km": 445.03, "min": 342.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805778840", "km": 446.42, "min": 344.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805778843", "km": 447.12, "min": 343.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805778844", "km": 447.62, "min": 345.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805778851", "km": 448.31, "min": 345.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805778852", "km": 447.87, "min": 345.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805778857", "km": 454.37, "min": 345.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7805778858", "km": 454.97, "min": 345.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7805778859", "km": 454.52, "min": 345.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7805778860", "km": 454.6, "min": 345.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7805778861", "km": 449.17, "min": 346.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n7805778862", "km": 454.03, "min": 346.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7805778864", "km": 453.88, "min": 345.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7806080357", "km": 450.82, "min": 341.1, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7806080554", "km": 452.64, "min": 343.7, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7806080557", "km": 458.85, "min": 346.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n7806080558", "km": 460.6, "min": 345.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n8266905517", "km": 448.62, "min": 345.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n8559730417", "km": 453.38, "min": 344.4, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n8841662156", "km": 454.93, "min": 342.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n9603693547", "km": 454.53, "min": 343.3, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n11033441452", "km": 450.3, "min": 339.5, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n11068308487", "km": 455.86, "min": 341.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n11215003141", "km": 439.87, "min": 336.5, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73"]}
+{"id": "osm-n11229168323", "km": 469.41, "min": 354.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-n11229520331", "km": 469.41, "min": 354.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-n11268713199", "km": 455.29, "min": 343.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n11527254256", "km": 453.42, "min": 343.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n11623655773", "km": 441.96, "min": 330.2, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78"]}
+{"id": "osm-n12056081581", "km": 443.49, "min": 339.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n12143774524", "km": 465.42, "min": 349.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n12384969502", "km": 445.36, "min": 337.0, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78", "toll-80"]}
+{"id": "osm-n12461232349", "km": 466.46, "min": 351.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n12752323901", "km": 458.32, "min": 346.2, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n12754325901", "km": 465.23, "min": 349.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n12754336401", "km": 465.56, "min": 349.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n12754394001", "km": 467.58, "min": 352.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-n12768000918", "km": 449.51, "min": 346.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n12772052473", "km": 457.05, "min": 344.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n12844548570", "km": 448.95, "min": 337.6, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n13050945734", "km": 444.72, "min": 342.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-n13124408501", "km": 447.26, "min": 335.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n13130495601", "km": 448.55, "min": 338.0, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n13142988701", "km": 448.23, "min": 337.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n13155069201", "km": 448.45, "min": 337.8, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n13383251565", "km": 441.77, "min": 331.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n13709848601", "km": 456.25, "min": 343.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n13768037729", "km": 474.81, "min": 360.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-39", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n14067836133", "km": 466.85, "min": 351.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-n14460048592", "km": 446.92, "min": 343.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w23040333", "km": 456.21, "min": 344.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w23526696", "km": 444.63, "min": 341.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w23615365", "km": 445.91, "min": 343.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w23615388", "km": 443.09, "min": 340.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w23627073", "km": 459.8, "min": 343.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w23628171", "km": 443.8, "min": 340.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w23635809", "km": 459.17, "min": 343.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w26270386", "km": 443.44, "min": 339.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w118915171", "km": 452.65, "min": 339.6, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w118915883", "km": 452.06, "min": 338.1, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w128511705", "km": 445.26, "min": 342.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w154459249", "km": 466.37, "min": 350.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-w154535083", "km": 449.07, "min": 345.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w154535328", "km": 455.59, "min": 343.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w154971379", "km": 469.38, "min": 353.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-w154971381", "km": 467.39, "min": 352.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-w154974163", "km": 459.85, "min": 346.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w154974171", "km": 449.36, "min": 345.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w158532159", "km": 457.49, "min": 342.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w158535063", "km": 458.36, "min": 343.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w158535596", "km": 457.57, "min": 343.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w158536217", "km": 457.51, "min": 343.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w159101058", "km": 461.23, "min": 346.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w177802459", "km": 461.06, "min": 345.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w192219111", "km": 460.35, "min": 347.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w208827279", "km": 447.97, "min": 336.8, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w209189592", "km": 448.44, "min": 338.0, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w209972583", "km": 449.1, "min": 339.7, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w210059239", "km": 457.51, "min": 344.9, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w212033242", "km": 452.19, "min": 340.7, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w229815093", "km": 449.98, "min": 346.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w230405318", "km": 445.82, "min": 336.5, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w230405376", "km": 447.24, "min": 346.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w230792242", "km": 442.99, "min": 338.9, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w230792289", "km": 444.04, "min": 340.1, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w231288593", "km": 448.83, "min": 345.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w231429556", "km": 442.33, "min": 338.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w235084098", "km": 444.95, "min": 335.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w235485422", "km": 434.62, "min": 335.6, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73"]}
+{"id": "osm-w238271176", "km": 441.73, "min": 339.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73"]}
+{"id": "osm-w244848174", "km": 459.28, "min": 343.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w254988015", "km": 455.96, "min": 343.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w258756685", "km": 444.7, "min": 341.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w260973312", "km": 468.45, "min": 351.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-w260976766", "km": 469.85, "min": 353.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-w263829331", "km": 465.87, "min": 350.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w263922691", "km": 470.98, "min": 355.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-w263938546", "km": 455.02, "min": 346.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w268117265", "km": 455.16, "min": 345.0, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78", "toll-80"]}
+{"id": "osm-w268121695", "km": 455.68, "min": 348.5, "crossed": ["toll-12", "toll-31", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78", "toll-80"]}
+{"id": "osm-w297244261", "km": 455.26, "min": 342.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w361766392", "km": 465.41, "min": 349.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-w364612380", "km": 459.07, "min": 355.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-39", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w365469332", "km": 449.13, "min": 346.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w374254985", "km": 452.77, "min": 343.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w377882378", "km": 447.4, "min": 344.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w386960869", "km": 453.82, "min": 345.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w391947342", "km": 448.09, "min": 336.0, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w407719491", "km": 448.72, "min": 338.6, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w432916133", "km": 448.25, "min": 339.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w436944674", "km": 449.9, "min": 342.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w455310160", "km": 456.95, "min": 344.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w460564167", "km": 456.71, "min": 344.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w460572406", "km": 456.0, "min": 343.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w476484646", "km": 445.77, "min": 342.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w498512155", "km": 445.53, "min": 343.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w498798721", "km": 448.38, "min": 345.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w498929197", "km": 466.75, "min": 352.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-w550213541", "km": 450.81, "min": 340.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w557958356", "km": 451.08, "min": 340.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w558024269", "km": 451.12, "min": 340.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w560495163", "km": 451.32, "min": 340.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w562144509", "km": 479.38, "min": 360.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-39", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w672221326", "km": 472.66, "min": 357.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-39", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-w687947027", "km": 445.63, "min": 344.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w707559472", "km": 462.44, "min": 348.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w707559475", "km": 460.06, "min": 344.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w707559477", "km": 460.01, "min": 344.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w707559479", "km": 456.98, "min": 343.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w707559480", "km": 455.87, "min": 342.8, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w707559481", "km": 454.17, "min": 340.8, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w707559482", "km": 453.38, "min": 339.8, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w707559483", "km": 452.78, "min": 338.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w707559484", "km": 454.28, "min": 340.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w707559485", "km": 455.13, "min": 341.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w707559487", "km": 457.1, "min": 344.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w722409632", "km": 446.12, "min": 343.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w722409635", "km": 446.59, "min": 344.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w722409640", "km": 445.98, "min": 343.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w780155232", "km": 445.63, "min": 342.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w780155233", "km": 450.2, "min": 340.3, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w810454622", "km": 444.01, "min": 340.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w833358961", "km": 447.62, "min": 345.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w871674793", "km": 451.5, "min": 339.2, "crossed": ["toll-12", "toll-31", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w960731710", "km": 453.14, "min": 344.6, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78", "toll-80"]}
+{"id": "osm-w974914718", "km": 446.76, "min": 337.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w974914719", "km": 441.42, "min": 338.2, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73"]}
+{"id": "osm-w974939238", "km": 446.82, "min": 337.2, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w974954166", "km": 445.69, "min": 335.6, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w980560052", "km": 435.06, "min": 333.6, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73"]}
+{"id": "osm-w980560053", "km": 436.24, "min": 335.0, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73"]}
+{"id": "osm-w980560054", "km": 435.06, "min": 333.5, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73"]}
+{"id": "osm-w980560055", "km": 435.99, "min": 334.8, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73"]}
+{"id": "osm-w985794665", "km": 465.91, "min": 348.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w993878019", "km": 446.25, "min": 342.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w993889288", "km": 449.53, "min": 345.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w995895934", "km": 448.86, "min": 345.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w996254508", "km": 453.36, "min": 350.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w998136388", "km": 450.37, "min": 347.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w1072196600", "km": 438.42, "min": 338.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73"]}
+{"id": "osm-w1072196601", "km": 438.45, "min": 338.0, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73"]}
+{"id": "osm-w1072196603", "km": 437.36, "min": 336.2, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73"]}
+{"id": "osm-w1072196604", "km": 438.45, "min": 338.4, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73"]}
+{"id": "osm-w1084937959", "km": 447.23, "min": 339.2, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w1085905913", "km": 449.25, "min": 338.4, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w1134215786", "km": 447.46, "min": 338.7, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78", "toll-80"]}
+{"id": "osm-w1134216136", "km": 446.63, "min": 339.2, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78", "toll-80"]}
+{"id": "osm-w1147076468", "km": 473.63, "min": 354.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-39", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-w1147076469", "km": 455.8, "min": 353.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w1157424465", "km": 443.6, "min": 335.5, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78"]}
+{"id": "osm-w1159464259", "km": 469.59, "min": 354.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-w1279575386", "km": 448.69, "min": 338.9, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w1298545883", "km": 437.33, "min": 328.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76", "toll-78"]}
+{"id": "osm-w1341278990", "km": 455.72, "min": 342.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w1341278991", "km": 455.66, "min": 341.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w1341278992", "km": 453.96, "min": 341.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w1341278993", "km": 454.5, "min": 342.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w1422594284", "km": 466.8, "min": 351.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w1570311188", "km": 469.89, "min": 354.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-w1585546346", "km": 469.82, "min": 355.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75"]}
+{"id": "osm-w1593441650", "km": 453.92, "min": 351.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-r3094969", "km": 442.92, "min": 339.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-r3760704", "km": 445.09, "min": 336.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-r13354288", "km": 462.01, "min": 347.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-r13972160", "km": 467.02, "min": 348.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-75", "toll-76"]}
+{"id": "osm-n4723841689", "km": 84.85, "min": 69.0, "crossed": ["toll-07"]}
+{"id": "osm-w1373822932", "km": 85.06, "min": 68.9, "crossed": ["toll-07"]}
+{"id": "osm-n99021896", "km": 211.48, "min": 169.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n300856816", "km": 211.82, "min": 169.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n303062728", "km": 208.57, "min": 166.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n304580278", "km": 216.27, "min": 170.7, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n304949502", "km": 206.41, "min": 164.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n304952172", "km": 234.37, "min": 167.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n304953709", "km": 220.33, "min": 176.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n304953837", "km": 219.97, "min": 176.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n304956046", "km": 217.92, "min": 173.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n304956246", "km": 223.36, "min": 176.9, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n304956263", "km": 221.95, "min": 175.7, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n304961768", "km": 213.34, "min": 170.4, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-n304962556", "km": 205.27, "min": 163.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n304963881", "km": 207.06, "min": 164.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n304964736", "km": 219.07, "min": 173.5, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n364132863", "km": 218.64, "min": 173.1, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n526681860", "km": 207.6, "min": 167.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n540766753", "km": 206.38, "min": 163.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n563684371", "km": 211.25, "min": 169.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n674141730", "km": 203.02, "min": 160.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n1269536216", "km": 198.37, "min": 157.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n1269536223", "km": 199.41, "min": 158.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n1357553198", "km": 207.15, "min": 164.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n1357561220", "km": 208.32, "min": 165.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n1366525560", "km": 216.56, "min": 173.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n1715927615", "km": 209.08, "min": 166.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2296900504", "km": 214.83, "min": 172.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2405855921", "km": 222.96, "min": 178.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2406886912", "km": 228.34, "min": 181.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2419021225", "km": 229.05, "min": 161.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n2433331705", "km": 236.22, "min": 168.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n2433364438", "km": 236.84, "min": 170.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-45"]}
+{"id": "osm-n2433364441", "km": 215.84, "min": 172.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2433376123", "km": 212.04, "min": 169.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2433376132", "km": 203.11, "min": 163.4, "crossed": ["toll-13", "toll-16", "toll-18", "toll-27"]}
+{"id": "osm-n2433398693", "km": 200.1, "min": 161.3, "crossed": ["toll-13", "toll-16", "toll-18"]}
+{"id": "osm-n2517085465", "km": 225.26, "min": 158.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n1925508131", "km": 192.4, "min": 148.3, "crossed": []}
+{"id": "osm-n1925508155", "km": 193.86, "min": 151.5, "crossed": []}
+{"id": "osm-n4641103892", "km": 193.88, "min": 150.0, "crossed": []}
+{"id": "osm-n4900635334", "km": 193.1, "min": 149.2, "crossed": []}
+{"id": "osm-n4923821623", "km": 191.57, "min": 146.9, "crossed": []}
+{"id": "osm-n4923821627", "km": 191.8, "min": 147.4, "crossed": []}
+{"id": "osm-n12816460399", "km": 197.4, "min": 154.6, "crossed": []}
+{"id": "osm-n12816485183", "km": 196.58, "min": 153.3, "crossed": []}
+{"id": "osm-w182208407", "km": 193.69, "min": 150.3, "crossed": []}
+{"id": "osm-w182208408", "km": 193.91, "min": 150.6, "crossed": []}
+{"id": "osm-w182208411", "km": 196.7, "min": 153.8, "crossed": []}
+{"id": "osm-w182208445", "km": 194.0, "min": 151.7, "crossed": []}
+{"id": "osm-w182208450", "km": 194.52, "min": 151.1, "crossed": []}
+{"id": "osm-w182208478", "km": 194.8, "min": 152.4, "crossed": []}
+{"id": "osm-w182208480", "km": 196.34, "min": 153.0, "crossed": []}
+{"id": "osm-w182208486", "km": 196.49, "min": 153.2, "crossed": []}
+{"id": "osm-w182208490", "km": 193.58, "min": 149.6, "crossed": []}
+{"id": "osm-w182208492", "km": 193.47, "min": 149.1, "crossed": []}
+{"id": "osm-w182208573", "km": 194.15, "min": 151.5, "crossed": []}
+{"id": "osm-w182208578", "km": 194.21, "min": 150.5, "crossed": []}
+{"id": "osm-w182209660", "km": 191.57, "min": 147.3, "crossed": []}
+{"id": "osm-w501641347", "km": 193.86, "min": 149.9, "crossed": []}
+{"id": "osm-w545092993", "km": 193.91, "min": 149.3, "crossed": []}
+{"id": "osm-w658934487", "km": 195.6, "min": 152.4, "crossed": []}
+{"id": "osm-w863319272", "km": 201.72, "min": 174.2, "crossed": []}
+{"id": "osm-w1347571779", "km": 193.05, "min": 149.2, "crossed": []}
+{"id": "osm-w1347573254", "km": 196.02, "min": 152.8, "crossed": []}
+{"id": "osm-w1421241786", "km": 193.59, "min": 150.4, "crossed": []}
+{"id": "osm-r14191734", "km": 201.94, "min": 163.7, "crossed": []}
+{"id": "osm-n2433331671", "km": 303.92, "min": 221.7, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n2433331678", "km": 298.95, "min": 216.8, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n2433331698", "km": 289.17, "min": 209.0, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n2963708804", "km": 295.07, "min": 213.8, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n3096048894", "km": 295.25, "min": 212.9, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n3451390936", "km": 304.71, "min": 221.5, "crossed": ["toll-12", "toll-17"]}
+{"id": "osm-n3611282725", "km": 299.38, "min": 216.0, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4469610190", "km": 300.59, "min": 218.0, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4469614489", "km": 294.94, "min": 212.8, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4541113491", "km": 295.57, "min": 212.7, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4648133189", "km": 292.48, "min": 211.3, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4903512222", "km": 295.14, "min": 213.0, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4903545837", "km": 296.02, "min": 214.0, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4903600015", "km": 294.72, "min": 212.5, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4905273544", "km": 295.27, "min": 213.2, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4905276791", "km": 294.85, "min": 213.3, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4905664785", "km": 296.03, "min": 214.1, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4905664809", "km": 298.79, "min": 217.5, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4905664921", "km": 297.61, "min": 216.2, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4905664933", "km": 296.27, "min": 214.5, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4905788807", "km": 295.38, "min": 214.0, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n4905831285", "km": 289.75, "min": 208.4, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n5078247524", "km": 294.64, "min": 211.7, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n6585744585", "km": 299.62, "min": 215.9, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n7423838161", "km": 293.13, "min": 211.3, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n7423838162", "km": 293.01, "min": 211.4, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n7507288467", "km": 293.51, "min": 211.4, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n7507288478", "km": 293.3, "min": 211.3, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n8476713311", "km": 296.31, "min": 213.6, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n9593097110", "km": 293.81, "min": 212.2, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n11059834000", "km": 296.35, "min": 214.5, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n14081957633", "km": 295.99, "min": 214.5, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n14092541810", "km": 287.31, "min": 206.4, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-w209004697", "km": 291.49, "min": 211.1, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-w285829306", "km": 295.39, "min": 213.5, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-w287298961", "km": 292.53, "min": 211.2, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-w287517980", "km": 300.47, "min": 218.0, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-w499024175", "km": 294.15, "min": 211.8, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-w499024182", "km": 295.66, "min": 213.2, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-w499033304", "km": 298.04, "min": 215.2, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-w499223301", "km": 295.43, "min": 213.4, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-w1051904258", "km": 291.34, "min": 210.0, "crossed": ["toll-12", "toll-17", "toll-28"]}
+{"id": "osm-n2642087227", "km": 452.72, "min": 351.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-n11217189672", "km": 454.74, "min": 342.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n14098941001", "km": 448.82, "min": 336.9, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n14298965297", "km": 440.93, "min": 330.1, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w978731853", "km": 446.77, "min": 337.0, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-w990857006", "km": 442.69, "min": 334.0, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-70", "toll-73", "toll-75", "toll-76"]}
+{"id": "osm-n1975084311", "km": 90.49, "min": 88.2, "crossed": ["toll-12"]}
+{"id": "osm-n4940914837", "km": 91.55, "min": 88.6, "crossed": ["toll-12"]}
+{"id": "osm-n6155086487", "km": 91.58, "min": 89.8, "crossed": ["toll-12"]}
+{"id": "osm-n6155160387", "km": 94.17, "min": 91.5, "crossed": ["toll-12"]}
+{"id": "osm-n6182717601", "km": 92.68, "min": 89.9, "crossed": ["toll-12"]}
+{"id": "osm-n12921121785", "km": 23.52, "min": 24.6, "crossed": ["toll-12"]}
+{"id": "osm-w943128037", "km": 25.89, "min": 27.9, "crossed": ["toll-12"]}
+{"id": "osm-w1395925908", "km": 23.13, "min": 24.6, "crossed": ["toll-12"]}
+{"id": "osm-w1413140869", "km": 25.16, "min": 27.1, "crossed": ["toll-12"]}
+{"id": "osm-w1419100976", "km": 21.14, "min": 22.5, "crossed": ["toll-12"]}
+{"id": "osm-n2576274725", "km": 204.08, "min": 161.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2874275583", "km": 208.45, "min": 165.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2874283216", "km": 211.01, "min": 168.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2942839104", "km": 215.11, "min": 171.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2944220310", "km": 216.51, "min": 173.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2952851631", "km": 236.6, "min": 169.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-45"]}
+{"id": "osm-n2953190108", "km": 237.17, "min": 169.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n2953398997", "km": 212.29, "min": 169.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2953399014", "km": 210.29, "min": 168.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2955181283", "km": 232.47, "min": 164.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n3199397501", "km": 198.65, "min": 157.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3228646369", "km": 216.59, "min": 176.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3230608353", "km": 234.28, "min": 166.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n3237520616", "km": 199.09, "min": 157.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3237660889", "km": 211.59, "min": 170.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3237664504", "km": 209.75, "min": 168.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3254549271", "km": 210.99, "min": 169.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3260928500", "km": 235.92, "min": 168.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n3279593625", "km": 186.9, "min": 147.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3279593626", "km": 188.04, "min": 150.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3283269424", "km": 195.54, "min": 154.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3356330684", "km": 207.79, "min": 165.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3356365681", "km": 209.03, "min": 166.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3509028479", "km": 211.05, "min": 168.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3536372093", "km": 211.62, "min": 169.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3582187609", "km": 207.49, "min": 166.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n3643350141", "km": 193.05, "min": 157.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4075869889", "km": 194.13, "min": 154.4, "crossed": ["toll-13", "toll-16", "toll-18"]}
+{"id": "osm-n4238889189", "km": 236.24, "min": 168.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n4295683022", "km": 209.87, "min": 167.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4381296603", "km": 209.84, "min": 167.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4387273191", "km": 200.69, "min": 158.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4399541791", "km": 208.34, "min": 166.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4402012889", "km": 234.56, "min": 167.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n4406333889", "km": 208.14, "min": 166.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4407652589", "km": 233.8, "min": 166.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n4421288390", "km": 232.95, "min": 165.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n4427527459", "km": 193.69, "min": 153.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4427527461", "km": 192.38, "min": 155.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4472915042", "km": 198.28, "min": 160.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4503795389", "km": 207.08, "min": 164.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4506559191", "km": 209.96, "min": 168.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4552343394", "km": 217.97, "min": 172.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4588859389", "km": 217.6, "min": 172.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4632114489", "km": 202.38, "min": 160.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4666716091", "km": 231.51, "min": 164.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n4710624022", "km": 216.34, "min": 170.8, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n4724582491", "km": 224.85, "min": 181.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4758832666", "km": 237.61, "min": 170.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n4763503521", "km": 222.48, "min": 178.0, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29"]}
+{"id": "osm-n4910219491", "km": 233.79, "min": 165.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n4910219496", "km": 233.56, "min": 165.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n4910219500", "km": 233.33, "min": 165.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n4910219502", "km": 233.16, "min": 165.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n4910219639", "km": 234.0, "min": 167.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n4910585745", "km": 235.03, "min": 168.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n4910585783", "km": 229.68, "min": 162.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n4912291845", "km": 237.14, "min": 168.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n4912291870", "km": 236.08, "min": 168.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n4912291877", "km": 236.68, "min": 168.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n4912439084", "km": 235.09, "min": 167.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n4912575644", "km": 236.0, "min": 168.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-45"]}
+{"id": "osm-n4914581274", "km": 238.73, "min": 171.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n4916640094", "km": 209.46, "min": 166.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4916785714", "km": 206.96, "min": 164.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4916900826", "km": 210.11, "min": 167.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4920146640", "km": 210.79, "min": 168.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4920146650", "km": 213.68, "min": 172.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4963317421", "km": 235.04, "min": 168.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n4974663321", "km": 206.8, "min": 164.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n4978288794", "km": 203.53, "min": 161.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5003111434", "km": 192.4, "min": 155.7, "crossed": ["toll-13", "toll-16", "toll-18"]}
+{"id": "osm-n5016859022", "km": 202.05, "min": 159.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5096092621", "km": 215.67, "min": 175.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5163148223", "km": 203.6, "min": 161.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5213730433", "km": 211.36, "min": 168.0, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-n5251520114", "km": 213.78, "min": 171.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5251896805", "km": 221.0, "min": 175.5, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n5251896809", "km": 221.19, "min": 175.8, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n5252199613", "km": 212.59, "min": 170.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5252199924", "km": 213.25, "min": 170.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5252199937", "km": 212.75, "min": 171.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5252209237", "km": 212.73, "min": 170.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5252273286", "km": 220.87, "min": 175.6, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n5253925861", "km": 207.05, "min": 164.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5253925862", "km": 212.91, "min": 170.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5253925863", "km": 212.34, "min": 172.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5253925865", "km": 211.86, "min": 169.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5254181752", "km": 208.03, "min": 166.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5254181760", "km": 211.84, "min": 168.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5254181763", "km": 211.78, "min": 170.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5254181765", "km": 211.93, "min": 169.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255279603", "km": 209.35, "min": 167.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255279607", "km": 213.81, "min": 170.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255279609", "km": 212.7, "min": 169.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255279611", "km": 213.51, "min": 170.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255279615", "km": 218.58, "min": 173.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255424738", "km": 215.79, "min": 174.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255424739", "km": 229.09, "min": 181.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255424743", "km": 207.4, "min": 165.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255424745", "km": 214.84, "min": 173.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255461642", "km": 235.62, "min": 168.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5255461644", "km": 235.66, "min": 168.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5255461648", "km": 234.85, "min": 167.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5255461649", "km": 235.23, "min": 168.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5255461650", "km": 207.92, "min": 166.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255465170", "km": 221.97, "min": 177.6, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29"]}
+{"id": "osm-n5255562361", "km": 216.9, "min": 172.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255562363", "km": 239.55, "min": 172.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5255562364", "km": 239.35, "min": 171.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5255578920", "km": 206.42, "min": 164.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255643554", "km": 204.68, "min": 161.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255673574", "km": 211.64, "min": 168.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255673578", "km": 219.9, "min": 174.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255745909", "km": 221.41, "min": 176.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5255745910", "km": 232.96, "min": 166.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5259593880", "km": 238.51, "min": 171.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5259654960", "km": 219.3, "min": 174.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259654961", "km": 199.69, "min": 161.1, "crossed": ["toll-13", "toll-16", "toll-18"]}
+{"id": "osm-n5259654969", "km": 221.39, "min": 174.2, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n5259747059", "km": 211.45, "min": 169.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259747062", "km": 211.57, "min": 168.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259747063", "km": 216.07, "min": 175.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259747066", "km": 208.97, "min": 167.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259747067", "km": 234.98, "min": 167.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5259747068", "km": 204.29, "min": 161.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259747070", "km": 203.93, "min": 161.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259837117", "km": 233.87, "min": 166.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5259837118", "km": 204.66, "min": 161.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259837119", "km": 214.23, "min": 169.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259838821", "km": 231.74, "min": 165.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n5259838822", "km": 234.63, "min": 167.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5259838823", "km": 234.83, "min": 167.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5259958801", "km": 217.97, "min": 173.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259958802", "km": 207.37, "min": 164.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259958804", "km": 238.45, "min": 170.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5259958805", "km": 216.83, "min": 170.7, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n5259958806", "km": 208.62, "min": 166.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259958810", "km": 204.99, "min": 163.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5259958811", "km": 217.54, "min": 175.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5260103785", "km": 214.65, "min": 170.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5260103787", "km": 200.7, "min": 158.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5260103789", "km": 207.58, "min": 169.2, "crossed": ["toll-13", "toll-16", "toll-18", "toll-27"]}
+{"id": "osm-n5260103790", "km": 210.06, "min": 166.7, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-n5260103793", "km": 235.0, "min": 167.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5260103794", "km": 240.39, "min": 172.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5260103795", "km": 234.89, "min": 167.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5260182540", "km": 237.93, "min": 170.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-45"]}
+{"id": "osm-n5263679934", "km": 210.1, "min": 169.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5263715883", "km": 236.05, "min": 168.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5263722490", "km": 215.34, "min": 172.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5265275301", "km": 209.27, "min": 166.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5265517204", "km": 237.1, "min": 169.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5265654897", "km": 220.95, "min": 175.7, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n5265654898", "km": 210.51, "min": 167.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5265669091", "km": 216.99, "min": 173.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5265759530", "km": 199.61, "min": 156.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5265759531", "km": 236.35, "min": 169.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5265971843", "km": 238.08, "min": 170.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n5267413985", "km": 214.69, "min": 171.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5267608740", "km": 237.27, "min": 169.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5267719068", "km": 236.14, "min": 169.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5268014616", "km": 214.82, "min": 170.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5270157815", "km": 237.28, "min": 169.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5271726911", "km": 204.54, "min": 163.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5271802173", "km": 218.28, "min": 174.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5271802175", "km": 212.29, "min": 170.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5273347270", "km": 208.37, "min": 165.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5273384343", "km": 206.12, "min": 164.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5273387893", "km": 234.9, "min": 167.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n5273391814", "km": 237.39, "min": 169.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n5276934827", "km": 211.46, "min": 168.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5276934831", "km": 237.26, "min": 170.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5510293626", "km": 186.95, "min": 149.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5510293822", "km": 187.06, "min": 149.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n5737704522", "km": 221.54, "min": 176.8, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n5766858313", "km": 230.09, "min": 163.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n5782807948", "km": 237.43, "min": 172.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n6698898929", "km": 217.79, "min": 177.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7113813503", "km": 237.91, "min": 170.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n7113868252", "km": 236.29, "min": 169.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-44"]}
+{"id": "osm-n7118224061", "km": 238.47, "min": 171.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n7118815828", "km": 239.59, "min": 172.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n7118860988", "km": 216.83, "min": 173.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118860993", "km": 216.37, "min": 173.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118861136", "km": 215.98, "min": 172.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118861137", "km": 216.07, "min": 172.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118861138", "km": 216.17, "min": 172.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118861139", "km": 217.17, "min": 173.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118861140", "km": 216.41, "min": 172.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118861141", "km": 216.62, "min": 172.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118861142", "km": 216.76, "min": 173.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118861143", "km": 216.56, "min": 172.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118877839", "km": 215.55, "min": 172.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118877840", "km": 214.8, "min": 173.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7118877854", "km": 217.6, "min": 174.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7121753844", "km": 237.6, "min": 170.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n7121826776", "km": 211.6, "min": 169.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7121843244", "km": 218.86, "min": 175.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7121843245", "km": 220.4, "min": 176.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n7121851912", "km": 235.07, "min": 167.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n7244238288", "km": 236.65, "min": 170.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n7297733033", "km": 223.21, "min": 176.4, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n7979807419", "km": 244.03, "min": 175.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-48", "toll-53"]}
+{"id": "osm-n7979890303", "km": 243.59, "min": 174.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-48", "toll-53"]}
+{"id": "osm-n7979890307", "km": 243.91, "min": 175.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-48", "toll-53"]}
+{"id": "osm-n7979890308", "km": 243.72, "min": 174.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-48", "toll-53"]}
+{"id": "osm-n8389693172", "km": 236.4, "min": 168.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8389730144", "km": 236.39, "min": 168.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8389781580", "km": 236.22, "min": 168.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8389868103", "km": 236.23, "min": 168.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8389964097", "km": 237.78, "min": 171.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8389964098", "km": 237.98, "min": 171.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8391186370", "km": 238.2, "min": 171.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8396145036", "km": 236.94, "min": 169.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8396299346", "km": 241.18, "min": 174.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8398430232", "km": 236.47, "min": 168.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8398453339", "km": 238.13, "min": 172.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8399022560", "km": 238.27, "min": 170.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8400212939", "km": 238.31, "min": 171.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8406781923", "km": 213.76, "min": 171.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n8406781933", "km": 214.25, "min": 171.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n8406781955", "km": 211.84, "min": 170.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n8406781961", "km": 214.91, "min": 172.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n8406856793", "km": 233.99, "min": 168.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n8406860239", "km": 239.24, "min": 172.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8407704772", "km": 232.73, "min": 165.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n8411271873", "km": 236.61, "min": 169.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8597534130", "km": 196.95, "min": 157.2, "crossed": ["toll-13", "toll-16", "toll-18"]}
+{"id": "osm-n8851294416", "km": 225.9, "min": 178.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n8852335196", "km": 208.68, "min": 167.5, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-n8852335198", "km": 209.27, "min": 167.1, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-n8927949517", "km": 203.61, "min": 162.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n8952395642", "km": 238.33, "min": 172.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-45"]}
+{"id": "osm-n8952413870", "km": 238.16, "min": 170.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8952413871", "km": 238.52, "min": 171.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8952413923", "km": 237.88, "min": 170.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8952413943", "km": 237.37, "min": 170.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8952416382", "km": 237.69, "min": 171.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-45"]}
+{"id": "osm-n8952636170", "km": 236.06, "min": 168.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8952640737", "km": 236.24, "min": 169.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8952640751", "km": 237.27, "min": 170.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8952699743", "km": 236.16, "min": 169.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8952699779", "km": 236.44, "min": 170.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8952745606", "km": 236.61, "min": 169.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8952783547", "km": 237.58, "min": 171.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8952895533", "km": 238.56, "min": 171.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8953105361", "km": 237.88, "min": 171.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8953105405", "km": 237.86, "min": 170.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8954759571", "km": 236.92, "min": 169.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8955329809", "km": 236.92, "min": 171.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8955333226", "km": 236.99, "min": 170.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8955503820", "km": 237.43, "min": 171.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8955503821", "km": 237.16, "min": 170.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8955514535", "km": 236.69, "min": 171.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8955551628", "km": 236.27, "min": 169.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8955601818", "km": 236.45, "min": 169.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8955601865", "km": 237.39, "min": 170.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8955601889", "km": 237.66, "min": 170.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n8961046822", "km": 237.96, "min": 172.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8961121891", "km": 238.26, "min": 172.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8961518750", "km": 237.73, "min": 171.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8961588463", "km": 237.71, "min": 171.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n8961808291", "km": 238.08, "min": 171.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n9291514157", "km": 237.18, "min": 170.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n9313211940", "km": 223.09, "min": 176.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n9313233695", "km": 224.75, "min": 177.9, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30", "toll-33"]}
+{"id": "osm-n9313233698", "km": 221.94, "min": 175.2, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n9325952208", "km": 237.17, "min": 169.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n9325952209", "km": 238.65, "min": 169.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-n9395371810", "km": 212.32, "min": 172.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n9566564881", "km": 208.47, "min": 166.6, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-n9884420613", "km": 237.96, "min": 171.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n9886000826", "km": 215.84, "min": 172.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n9886372515", "km": 237.1, "min": 169.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n9886467889", "km": 238.53, "min": 171.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n9886467893", "km": 238.25, "min": 171.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n9886467896", "km": 238.88, "min": 172.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n9887922792", "km": 239.43, "min": 172.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n9890918744", "km": 237.02, "min": 169.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n9890928616", "km": 235.52, "min": 168.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n9890962218", "km": 235.38, "min": 168.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n10712430871", "km": 192.42, "min": 155.9, "crossed": ["toll-13", "toll-16", "toll-18"]}
+{"id": "osm-n10816641505", "km": 233.01, "min": 166.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n11054441182", "km": 217.79, "min": 172.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n11620239367", "km": 218.55, "min": 175.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n11692932853", "km": 237.36, "min": 171.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-45"]}
+{"id": "osm-n11747127380", "km": 231.49, "min": 186.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n11747136390", "km": 223.2, "min": 177.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n11927909701", "km": 239.01, "min": 171.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n12219898610", "km": 238.47, "min": 171.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n12223017123", "km": 238.14, "min": 170.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n12223034782", "km": 238.22, "min": 170.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n12245167746", "km": 234.88, "min": 168.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n12251235987", "km": 241.77, "min": 174.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n12748334790", "km": 196.91, "min": 157.0, "crossed": ["toll-13", "toll-16", "toll-18"]}
+{"id": "osm-n12748364182", "km": 227.34, "min": 179.7, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-n13184937340", "km": 204.67, "min": 163.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n13184937344", "km": 204.91, "min": 162.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n13417617884", "km": 220.33, "min": 175.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n13417622920", "km": 224.55, "min": 180.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n13969989195", "km": 210.62, "min": 168.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n13970057717", "km": 208.04, "min": 166.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n13970057718", "km": 211.23, "min": 169.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n13970057721", "km": 211.06, "min": 171.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n13994414290", "km": 200.67, "min": 158.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n13994414291", "km": 199.89, "min": 157.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14000936501", "km": 205.83, "min": 163.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14003822851", "km": 211.57, "min": 168.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14026695947", "km": 201.11, "min": 159.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14026711299", "km": 203.71, "min": 162.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14026845980", "km": 204.88, "min": 164.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14026850164", "km": 205.8, "min": 164.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14026850165", "km": 206.6, "min": 164.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14026850167", "km": 204.58, "min": 164.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14026907375", "km": 205.98, "min": 165.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14026907376", "km": 207.86, "min": 165.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14026910190", "km": 203.77, "min": 161.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14048193939", "km": 209.63, "min": 167.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14048193940", "km": 208.66, "min": 166.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n14048215805", "km": 232.39, "min": 166.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n14048216229", "km": 231.77, "min": 165.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n14048216231", "km": 231.46, "min": 164.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n14277235568", "km": 229.94, "min": 163.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-n14379139201", "km": 238.58, "min": 170.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-n14379182507", "km": 239.28, "min": 172.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w70017485", "km": 220.38, "min": 175.9, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w151735321", "km": 213.95, "min": 171.1, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-w151736920", "km": 237.19, "min": 170.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w151737437", "km": 236.25, "min": 168.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w152214521", "km": 203.48, "min": 161.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w152215400", "km": 218.19, "min": 173.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w164230651", "km": 203.88, "min": 161.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w230676451", "km": 208.13, "min": 166.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w231838074", "km": 236.08, "min": 169.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w231838094", "km": 237.1, "min": 169.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w249997748", "km": 200.89, "min": 158.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w291409474", "km": 235.86, "min": 168.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w291545416", "km": 192.81, "min": 157.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w302283434", "km": 241.74, "min": 174.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w316465315", "km": 205.21, "min": 163.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w316872414", "km": 236.66, "min": 170.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w316917153", "km": 197.82, "min": 156.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w319648873", "km": 236.93, "min": 169.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w319651872", "km": 236.22, "min": 169.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w321228974", "km": 196.79, "min": 156.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w323166057", "km": 206.91, "min": 165.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w333790345", "km": 207.1, "min": 165.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w394361823", "km": 204.0, "min": 162.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w444999921", "km": 189.88, "min": 153.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w445224245", "km": 189.86, "min": 152.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w492090698", "km": 213.02, "min": 171.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w500119248", "km": 235.23, "min": 168.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-45"]}
+{"id": "osm-w515355372", "km": 212.56, "min": 170.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w542196696", "km": 223.29, "min": 177.0, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w542243531", "km": 222.42, "min": 176.9, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w544513085", "km": 208.99, "min": 166.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w544698892", "km": 221.92, "min": 174.8, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w546258861", "km": 216.68, "min": 174.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w606849269", "km": 234.79, "min": 167.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w606849277", "km": 234.86, "min": 168.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w607798437", "km": 237.02, "min": 169.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-w607859558", "km": 210.22, "min": 168.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w607871653", "km": 234.86, "min": 167.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w607872347", "km": 213.74, "min": 172.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w607875029", "km": 216.87, "min": 174.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w607875035", "km": 240.38, "min": 173.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w607875036", "km": 240.64, "min": 173.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w607875038", "km": 220.12, "min": 175.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w607875039", "km": 221.08, "min": 176.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w611900576", "km": 241.14, "min": 173.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w611906761", "km": 234.94, "min": 167.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w611907251", "km": 235.68, "min": 168.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w611907666", "km": 234.07, "min": 167.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w611910045", "km": 238.0, "min": 171.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-45"]}
+{"id": "osm-w611914187", "km": 237.7, "min": 170.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w611914799", "km": 237.03, "min": 168.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w611958990", "km": 238.65, "min": 171.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w611963745", "km": 237.38, "min": 169.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w612400136", "km": 219.89, "min": 175.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w612410758", "km": 221.1, "min": 176.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w612411177", "km": 218.5, "min": 175.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w612411179", "km": 217.72, "min": 174.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w612411180", "km": 218.27, "min": 174.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w612411181", "km": 217.78, "min": 173.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w612413023", "km": 217.91, "min": 174.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w617274671", "km": 235.8, "min": 169.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w617292769", "km": 211.54, "min": 171.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w618178549", "km": 208.25, "min": 167.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w618178550", "km": 208.51, "min": 167.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w618178551", "km": 209.55, "min": 167.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w618178555", "km": 210.3, "min": 168.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w618178556", "km": 211.42, "min": 170.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w618178561", "km": 207.89, "min": 166.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w618178562", "km": 208.22, "min": 167.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w618358792", "km": 235.77, "min": 169.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w618368049", "km": 215.55, "min": 172.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w619000089", "km": 213.95, "min": 171.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w619009713", "km": 233.7, "min": 166.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w619293738", "km": 237.25, "min": 169.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w619299999", "km": 205.02, "min": 162.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w619300180", "km": 204.8, "min": 162.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w619300181", "km": 203.65, "min": 162.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w619300182", "km": 203.41, "min": 162.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w619300183", "km": 203.34, "min": 162.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w619300184", "km": 204.01, "min": 162.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w619300185", "km": 204.26, "min": 161.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w619300186", "km": 204.29, "min": 162.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w620727721", "km": 235.08, "min": 167.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w620735481", "km": 237.79, "min": 170.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-w620976932", "km": 214.34, "min": 171.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w620976934", "km": 214.97, "min": 171.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w628502289", "km": 224.4, "min": 178.5, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w670305883", "km": 211.03, "min": 168.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w683331886", "km": 218.43, "min": 178.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w683332406", "km": 218.36, "min": 178.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w683333857", "km": 218.05, "min": 178.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w683342204", "km": 219.75, "min": 174.8, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w686779302", "km": 216.56, "min": 174.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w689593892", "km": 216.71, "min": 173.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w691646879", "km": 224.51, "min": 180.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w706888133", "km": 213.17, "min": 169.9, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-w726040761", "km": 201.43, "min": 158.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w761672831", "km": 240.2, "min": 174.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43"]}
+{"id": "osm-w761860753", "km": 238.33, "min": 171.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w761929327", "km": 215.95, "min": 172.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w762987125", "km": 234.03, "min": 167.1, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w772249714", "km": 223.59, "min": 177.0, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w781643992", "km": 211.55, "min": 171.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w795113933", "km": 213.33, "min": 171.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w800400766", "km": 219.16, "min": 174.2, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w903245235", "km": 235.42, "min": 167.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w904354205", "km": 236.55, "min": 169.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w904355745", "km": 235.71, "min": 169.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w905256571", "km": 213.66, "min": 174.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w905264801", "km": 209.74, "min": 167.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w905331005", "km": 212.18, "min": 169.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w905331007", "km": 214.76, "min": 172.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w905737723", "km": 238.19, "min": 170.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w967931895", "km": 236.67, "min": 169.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w974632044", "km": 218.18, "min": 178.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w974640577", "km": 210.59, "min": 169.0, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22"]}
+{"id": "osm-w996202526", "km": 205.73, "min": 163.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009392566", "km": 216.66, "min": 173.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009392568", "km": 208.35, "min": 166.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009392760", "km": 211.81, "min": 169.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506893", "km": 206.97, "min": 165.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506895", "km": 207.65, "min": 165.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506897", "km": 205.84, "min": 163.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506898", "km": 205.64, "min": 163.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506899", "km": 207.54, "min": 165.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506901", "km": 205.33, "min": 162.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506904", "km": 205.76, "min": 163.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506905", "km": 205.96, "min": 163.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506906", "km": 206.43, "min": 163.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506908", "km": 206.7, "min": 164.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506909", "km": 207.03, "min": 164.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009506910", "km": 207.12, "min": 164.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009521436", "km": 207.43, "min": 164.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009521437", "km": 207.44, "min": 165.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009521439", "km": 207.27, "min": 165.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1009521440", "km": 231.41, "min": 164.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1009823627", "km": 208.27, "min": 165.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1046023023", "km": 207.5, "min": 166.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1046028367", "km": 207.08, "min": 165.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1152482499", "km": 196.85, "min": 156.8, "crossed": ["toll-13", "toll-16", "toll-18"]}
+{"id": "osm-w1152482500", "km": 195.44, "min": 154.8, "crossed": ["toll-13", "toll-16", "toll-18"]}
+{"id": "osm-w1223364756", "km": 235.09, "min": 167.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w1263405234", "km": 190.68, "min": 154.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1263438044", "km": 188.42, "min": 153.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1263441628", "km": 188.57, "min": 153.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1263555396", "km": 192.95, "min": 152.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1273056067", "km": 222.04, "min": 176.3, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1361438542", "km": 222.74, "min": 176.4, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1414840350", "km": 186.39, "min": 148.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1532917337", "km": 206.21, "min": 164.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1532917444", "km": 206.59, "min": 164.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1532929630", "km": 208.86, "min": 167.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1539134293", "km": 213.92, "min": 173.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1548076757", "km": 234.39, "min": 171.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-48"]}
+{"id": "osm-w1548232120", "km": 240.67, "min": 170.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-43", "toll-48", "toll-52"]}
+{"id": "osm-w1550162526", "km": 214.14, "min": 174.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1550194774", "km": 213.95, "min": 174.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1550222519", "km": 217.14, "min": 175.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1550382271", "km": 212.77, "min": 172.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1550392763", "km": 212.37, "min": 171.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1550998707", "km": 215.14, "min": 174.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1551034478", "km": 215.64, "min": 175.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1551042755", "km": 215.4, "min": 174.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1551139722", "km": 215.91, "min": 176.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1551235748", "km": 215.69, "min": 175.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1551486029", "km": 216.01, "min": 176.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1552027989", "km": 213.7, "min": 172.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1552256094", "km": 213.68, "min": 174.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1552350090", "km": 213.38, "min": 173.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1552475789", "km": 212.82, "min": 171.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1552537961", "km": 213.64, "min": 171.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1552598534", "km": 213.84, "min": 171.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1552791680", "km": 214.94, "min": 173.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1552793811", "km": 214.46, "min": 172.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1552800824", "km": 215.1, "min": 174.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1552909362", "km": 213.41, "min": 170.3, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-w1552968952", "km": 213.92, "min": 171.0, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-w1553410288", "km": 213.86, "min": 171.0, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-w1555016655", "km": 214.16, "min": 171.9, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-w1555016662", "km": 214.11, "min": 171.5, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-w1555016663", "km": 212.68, "min": 170.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1555016673", "km": 212.92, "min": 171.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1555016734", "km": 213.19, "min": 171.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1555016744", "km": 214.57, "min": 171.9, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-w1555016752", "km": 212.73, "min": 170.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1555016753", "km": 212.91, "min": 171.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1555016790", "km": 212.43, "min": 170.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1555016802", "km": 213.18, "min": 171.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1555016817", "km": 212.43, "min": 171.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1555016823", "km": 214.41, "min": 171.8, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24"]}
+{"id": "osm-w1556380268", "km": 210.68, "min": 168.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1556380276", "km": 212.99, "min": 170.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1556380289", "km": 211.36, "min": 170.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1556380291", "km": 213.49, "min": 171.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1556380301", "km": 212.75, "min": 170.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1556380333", "km": 214.68, "min": 172.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1556380334", "km": 215.14, "min": 173.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1556380341", "km": 210.42, "min": 168.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1556380344", "km": 215.33, "min": 174.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1556380365", "km": 211.66, "min": 171.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841110", "km": 208.89, "min": 167.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841115", "km": 209.75, "min": 167.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841122", "km": 210.77, "min": 170.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841129", "km": 210.04, "min": 168.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841159", "km": 209.52, "min": 167.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841164", "km": 210.16, "min": 168.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841204", "km": 210.88, "min": 169.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841207", "km": 209.97, "min": 169.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841231", "km": 209.72, "min": 168.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841241", "km": 210.17, "min": 169.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1557841253", "km": 209.92, "min": 168.3, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1558272389", "km": 208.96, "min": 166.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1558272392", "km": 208.59, "min": 166.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1558272393", "km": 209.56, "min": 168.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1558272396", "km": 208.98, "min": 167.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1558272399", "km": 207.74, "min": 165.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1558272401", "km": 208.36, "min": 165.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1558272402", "km": 208.56, "min": 166.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1558272403", "km": 207.72, "min": 166.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1558272409", "km": 208.62, "min": 166.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1558272411", "km": 208.75, "min": 166.8, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1559900991", "km": 234.16, "min": 167.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901001", "km": 233.54, "min": 166.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901015", "km": 231.76, "min": 167.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901022", "km": 232.04, "min": 167.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901023", "km": 232.63, "min": 168.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901036", "km": 232.56, "min": 168.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901037", "km": 235.28, "min": 167.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34", "toll-41"]}
+{"id": "osm-w1559901040", "km": 234.02, "min": 167.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901062", "km": 233.78, "min": 167.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901063", "km": 232.05, "min": 167.3, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901068", "km": 232.19, "min": 168.0, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901079", "km": 231.45, "min": 167.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901081", "km": 234.27, "min": 167.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901160", "km": 232.8, "min": 168.8, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1559901184", "km": 232.26, "min": 168.2, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1560511688", "km": 218.52, "min": 179.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1560511694", "km": 217.74, "min": 177.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1560511703", "km": 223.66, "min": 177.3, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1565780026", "km": 234.41, "min": 167.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1567113313", "km": 222.8, "min": 176.6, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1567113314", "km": 224.05, "min": 176.9, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1567113316", "km": 218.42, "min": 178.6, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1567113319", "km": 223.49, "min": 177.7, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1567113352", "km": 223.09, "min": 177.2, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1567113355", "km": 224.24, "min": 177.5, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1567113358", "km": 224.22, "min": 177.1, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1567113360", "km": 223.98, "min": 176.9, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1567113365", "km": 222.65, "min": 176.2, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1567113378", "km": 218.55, "min": 178.5, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1569113339", "km": 234.76, "min": 167.6, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1569113386", "km": 234.16, "min": 166.9, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1569113457", "km": 234.74, "min": 167.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1569113472", "km": 234.69, "min": 168.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1569113478", "km": 235.16, "min": 168.7, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1569113512", "km": 235.35, "min": 169.5, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-w1570593022", "km": 217.33, "min": 173.4, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1570619427", "km": 217.3, "min": 171.4, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1570619438", "km": 221.38, "min": 174.4, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1570676647", "km": 221.98, "min": 175.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1571015917", "km": 220.07, "min": 175.0, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1573542620", "km": 212.06, "min": 170.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1576382929", "km": 215.35, "min": 175.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1578443984", "km": 200.22, "min": 158.1, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1590406787", "km": 213.52, "min": 172.2, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1590406856", "km": 231.3, "min": 164.4, "crossed": ["toll-12", "toll-17", "toll-28", "toll-34"]}
+{"id": "osm-r12285216", "km": 214.97, "min": 172.9, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-n2433633690", "km": 36.91, "min": 32.6, "crossed": []}
+{"id": "osm-n3933984435", "km": 37.94, "min": 33.1, "crossed": []}
+{"id": "osm-w399009281", "km": 36.77, "min": 31.9, "crossed": []}
+{"id": "osm-n443073142", "km": 131.89, "min": 104.1, "crossed": ["toll-07"]}
+{"id": "osm-n444356921", "km": 135.08, "min": 106.9, "crossed": ["toll-07"]}
+{"id": "osm-n667443114", "km": 137.94, "min": 110.7, "crossed": ["toll-07"]}
+{"id": "osm-n1921952412", "km": 133.58, "min": 106.1, "crossed": ["toll-07"]}
+{"id": "osm-n1921952448", "km": 135.01, "min": 106.7, "crossed": ["toll-07"]}
+{"id": "osm-n1921952562", "km": 132.48, "min": 105.3, "crossed": ["toll-07"]}
+{"id": "osm-n1921952871", "km": 134.44, "min": 107.6, "crossed": ["toll-07"]}
+{"id": "osm-n1921952872", "km": 130.6, "min": 102.2, "crossed": ["toll-07"]}
+{"id": "osm-n1921952874", "km": 128.83, "min": 100.4, "crossed": ["toll-07"]}
+{"id": "osm-n1921952877", "km": 134.61, "min": 108.0, "crossed": ["toll-07"]}
+{"id": "osm-n1921953011", "km": 132.49, "min": 106.1, "crossed": ["toll-07"]}
+{"id": "osm-n1921953326", "km": 131.69, "min": 105.3, "crossed": ["toll-07"]}
+{"id": "osm-n1921953434", "km": 135.22, "min": 107.0, "crossed": ["toll-07"]}
+{"id": "osm-n1921953559", "km": 132.02, "min": 104.4, "crossed": ["toll-07"]}
+{"id": "osm-n1921953746", "km": 133.79, "min": 107.4, "crossed": ["toll-07"]}
+{"id": "osm-n1921953760", "km": 136.15, "min": 108.1, "crossed": ["toll-07"]}
+{"id": "osm-n1921953884", "km": 132.3, "min": 106.2, "crossed": ["toll-07"]}
+{"id": "osm-n1921953929", "km": 135.62, "min": 107.7, "crossed": ["toll-07"]}
+{"id": "osm-n1921954003", "km": 136.1, "min": 107.9, "crossed": ["toll-07"]}
+{"id": "osm-n1921954145", "km": 136.95, "min": 110.2, "crossed": ["toll-07"]}
+{"id": "osm-n1921954382", "km": 135.97, "min": 110.1, "crossed": ["toll-07"]}
+{"id": "osm-n1921954446", "km": 129.73, "min": 106.3, "crossed": ["toll-07"]}
+{"id": "osm-n1921954447", "km": 130.5, "min": 107.0, "crossed": ["toll-07"]}
+{"id": "osm-n1921954520", "km": 128.88, "min": 100.6, "crossed": ["toll-07"]}
+{"id": "osm-n4319151468", "km": 139.91, "min": 108.7, "crossed": ["toll-07"]}
+{"id": "osm-n4319158597", "km": 146.42, "min": 121.0, "crossed": ["toll-07"]}
+{"id": "osm-n4319164612", "km": 137.9, "min": 112.4, "crossed": ["toll-07"]}
+{"id": "osm-n4482542260", "km": 132.99, "min": 106.3, "crossed": ["toll-07"]}
+{"id": "osm-n4615660989", "km": 128.19, "min": 99.8, "crossed": ["toll-07"]}
+{"id": "osm-n4648215090", "km": 128.86, "min": 100.7, "crossed": ["toll-07"]}
+{"id": "osm-n4648224589", "km": 128.73, "min": 100.4, "crossed": ["toll-07"]}
+{"id": "osm-n4936415683", "km": 134.72, "min": 108.5, "crossed": ["toll-07"]}
+{"id": "osm-n4936415685", "km": 135.08, "min": 109.0, "crossed": ["toll-07"]}
+{"id": "osm-n6463685585", "km": 124.63, "min": 96.5, "crossed": ["toll-07"]}
+{"id": "osm-n7140987386", "km": 132.39, "min": 105.6, "crossed": ["toll-07"]}
+{"id": "osm-n8363996430", "km": 133.08, "min": 106.9, "crossed": ["toll-07"]}
+{"id": "osm-n8363996432", "km": 131.83, "min": 105.3, "crossed": ["toll-07"]}
+{"id": "osm-n8363996433", "km": 132.4, "min": 105.5, "crossed": ["toll-07"]}
+{"id": "osm-n8364016419", "km": 134.83, "min": 108.2, "crossed": ["toll-07"]}
+{"id": "osm-n8365794869", "km": 132.81, "min": 105.3, "crossed": ["toll-07"]}
+{"id": "osm-n8365864118", "km": 136.25, "min": 108.6, "crossed": ["toll-07"]}
+{"id": "osm-n8369663698", "km": 132.65, "min": 108.0, "crossed": ["toll-07"]}
+{"id": "osm-n8369663702", "km": 133.32, "min": 106.6, "crossed": ["toll-07"]}
+{"id": "osm-n8369739347", "km": 131.06, "min": 103.6, "crossed": ["toll-07"]}
+{"id": "osm-n8369739349", "km": 130.49, "min": 102.6, "crossed": ["toll-07"]}
+{"id": "osm-n8369739352", "km": 128.39, "min": 100.0, "crossed": ["toll-07"]}
+{"id": "osm-n8370849285", "km": 136.07, "min": 108.7, "crossed": ["toll-07"]}
+{"id": "osm-n8371223060", "km": 135.01, "min": 107.1, "crossed": ["toll-07"]}
+{"id": "osm-n8371223069", "km": 136.11, "min": 108.7, "crossed": ["toll-07"]}
+{"id": "osm-n8377315059", "km": 133.23, "min": 107.4, "crossed": ["toll-07"]}
+{"id": "osm-n8385179472", "km": 134.84, "min": 107.1, "crossed": ["toll-07"]}
+{"id": "osm-n8385503097", "km": 133.56, "min": 106.5, "crossed": ["toll-07"]}
+{"id": "osm-n8515382853", "km": 125.31, "min": 98.1, "crossed": ["toll-07"]}
+{"id": "osm-n8515382855", "km": 127.52, "min": 108.7, "crossed": ["toll-07"]}
+{"id": "osm-n8842650817", "km": 132.09, "min": 104.7, "crossed": ["toll-07"]}
+{"id": "osm-n11643691971", "km": 128.56, "min": 100.5, "crossed": ["toll-07"]}
+{"id": "osm-n11643691975", "km": 136.9, "min": 106.0, "crossed": ["toll-07"]}
+{"id": "osm-n12229957300", "km": 130.99, "min": 104.1, "crossed": ["toll-07"]}
+{"id": "osm-n12345217787", "km": 127.19, "min": 98.3, "crossed": ["toll-07"]}
+{"id": "osm-n12723444285", "km": 136.78, "min": 109.9, "crossed": ["toll-07"]}
+{"id": "osm-n12723558376", "km": 130.56, "min": 103.9, "crossed": ["toll-07"]}
+{"id": "osm-n12723558390", "km": 134.69, "min": 108.8, "crossed": ["toll-07"]}
+{"id": "osm-n12723560202", "km": 127.07, "min": 100.6, "crossed": ["toll-07"]}
+{"id": "osm-n14306730844", "km": 137.63, "min": 110.3, "crossed": ["toll-07"]}
+{"id": "osm-w38089683", "km": 137.17, "min": 109.3, "crossed": ["toll-07"]}
+{"id": "osm-w53180786", "km": 130.8, "min": 107.5, "crossed": ["toll-07"]}
+{"id": "osm-w53180786", "km": 130.8, "min": 107.5, "crossed": ["toll-07"]}
+{"id": "osm-w182024656", "km": 132.79, "min": 106.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024656", "km": 132.79, "min": 106.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024657", "km": 131.58, "min": 104.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024657", "km": 131.58, "min": 104.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024661", "km": 133.65, "min": 106.8, "crossed": ["toll-07"]}
+{"id": "osm-w182024661", "km": 133.65, "min": 106.8, "crossed": ["toll-07"]}
+{"id": "osm-w182024663", "km": 129.92, "min": 102.6, "crossed": ["toll-07"]}
+{"id": "osm-w182024663", "km": 129.92, "min": 102.6, "crossed": ["toll-07"]}
+{"id": "osm-w182024670", "km": 128.31, "min": 101.1, "crossed": ["toll-07"]}
+{"id": "osm-w182024670", "km": 128.31, "min": 101.1, "crossed": ["toll-07"]}
+{"id": "osm-w182024674", "km": 137.02, "min": 109.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024674", "km": 137.02, "min": 109.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024675", "km": 136.22, "min": 108.1, "crossed": ["toll-07"]}
+{"id": "osm-w182024675", "km": 136.22, "min": 108.1, "crossed": ["toll-07"]}
+{"id": "osm-w182024681", "km": 135.77, "min": 107.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024681", "km": 135.77, "min": 107.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024683", "km": 132.73, "min": 105.3, "crossed": ["toll-07"]}
+{"id": "osm-w182024683", "km": 132.73, "min": 105.3, "crossed": ["toll-07"]}
+{"id": "osm-w182024684", "km": 137.85, "min": 110.3, "crossed": ["toll-07"]}
+{"id": "osm-w182024684", "km": 137.85, "min": 110.3, "crossed": ["toll-07"]}
+{"id": "osm-w182024697", "km": 136.21, "min": 108.0, "crossed": ["toll-07"]}
+{"id": "osm-w182024697", "km": 136.21, "min": 108.0, "crossed": ["toll-07"]}
+{"id": "osm-w182024699", "km": 137.49, "min": 109.7, "crossed": ["toll-07"]}
+{"id": "osm-w182024699", "km": 137.49, "min": 109.7, "crossed": ["toll-07"]}
+{"id": "osm-w182024700", "km": 137.35, "min": 109.7, "crossed": ["toll-07"]}
+{"id": "osm-w182024700", "km": 137.35, "min": 109.7, "crossed": ["toll-07"]}
+{"id": "osm-w182024701", "km": 137.31, "min": 109.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024701", "km": 137.31, "min": 109.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024705", "km": 132.71, "min": 105.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024705", "km": 132.71, "min": 105.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024706", "km": 129.08, "min": 101.1, "crossed": ["toll-07"]}
+{"id": "osm-w182024706", "km": 129.08, "min": 101.1, "crossed": ["toll-07"]}
+{"id": "osm-w182024707", "km": 128.01, "min": 101.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024707", "km": 128.01, "min": 101.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024710", "km": 133.04, "min": 106.0, "crossed": ["toll-07"]}
+{"id": "osm-w182024710", "km": 133.04, "min": 106.0, "crossed": ["toll-07"]}
+{"id": "osm-w182024711", "km": 132.98, "min": 106.0, "crossed": ["toll-07"]}
+{"id": "osm-w182024711", "km": 132.98, "min": 106.0, "crossed": ["toll-07"]}
+{"id": "osm-w182024712", "km": 128.54, "min": 100.3, "crossed": ["toll-07"]}
+{"id": "osm-w182024712", "km": 128.54, "min": 100.3, "crossed": ["toll-07"]}
+{"id": "osm-w182024713", "km": 129.62, "min": 101.8, "crossed": ["toll-07"]}
+{"id": "osm-w182024713", "km": 129.62, "min": 101.8, "crossed": ["toll-07"]}
+{"id": "osm-w182024715", "km": 134.42, "min": 106.0, "crossed": ["toll-07"]}
+{"id": "osm-w182024715", "km": 134.42, "min": 106.0, "crossed": ["toll-07"]}
+{"id": "osm-w182024717", "km": 135.06, "min": 108.6, "crossed": ["toll-07"]}
+{"id": "osm-w182024717", "km": 135.06, "min": 108.6, "crossed": ["toll-07"]}
+{"id": "osm-w182024743", "km": 133.75, "min": 107.7, "crossed": ["toll-07"]}
+{"id": "osm-w182024743", "km": 133.75, "min": 107.7, "crossed": ["toll-07"]}
+{"id": "osm-w182024750", "km": 128.98, "min": 100.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024750", "km": 128.98, "min": 100.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024751", "km": 132.73, "min": 105.1, "crossed": ["toll-07"]}
+{"id": "osm-w182024751", "km": 132.73, "min": 105.1, "crossed": ["toll-07"]}
+{"id": "osm-w182024752", "km": 133.2, "min": 107.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024752", "km": 133.2, "min": 107.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024755", "km": 135.26, "min": 109.1, "crossed": ["toll-07"]}
+{"id": "osm-w182024755", "km": 135.26, "min": 109.1, "crossed": ["toll-07"]}
+{"id": "osm-w182024756", "km": 135.25, "min": 107.7, "crossed": ["toll-07"]}
+{"id": "osm-w182024756", "km": 135.25, "min": 107.7, "crossed": ["toll-07"]}
+{"id": "osm-w182024758", "km": 133.9, "min": 107.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024758", "km": 133.9, "min": 107.4, "crossed": ["toll-07"]}
+{"id": "osm-w182024763", "km": 135.52, "min": 107.7, "crossed": ["toll-07"]}
+{"id": "osm-w182024763", "km": 135.52, "min": 107.7, "crossed": ["toll-07"]}
+{"id": "osm-w182024773", "km": 134.95, "min": 109.8, "crossed": ["toll-07"]}
+{"id": "osm-w182024773", "km": 134.95, "min": 109.8, "crossed": ["toll-07"]}
+{"id": "osm-w182024774", "km": 133.92, "min": 107.3, "crossed": ["toll-07"]}
+{"id": "osm-w182024774", "km": 133.92, "min": 107.3, "crossed": ["toll-07"]}
+{"id": "osm-w182024775", "km": 130.22, "min": 102.5, "crossed": ["toll-07"]}
+{"id": "osm-w182024775", "km": 130.22, "min": 102.5, "crossed": ["toll-07"]}
+{"id": "osm-w182024784", "km": 132.88, "min": 105.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024784", "km": 132.88, "min": 105.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024873", "km": 131.16, "min": 104.3, "crossed": ["toll-07"]}
+{"id": "osm-w182024873", "km": 131.16, "min": 104.3, "crossed": ["toll-07"]}
+{"id": "osm-w182024882", "km": 128.81, "min": 100.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024882", "km": 128.81, "min": 100.9, "crossed": ["toll-07"]}
+{"id": "osm-w182024888", "km": 133.98, "min": 106.8, "crossed": ["toll-07"]}
+{"id": "osm-w182024888", "km": 133.98, "min": 106.8, "crossed": ["toll-07"]}
+{"id": "osm-w182024889", "km": 131.77, "min": 105.0, "crossed": ["toll-07"]}
+{"id": "osm-w182024889", "km": 131.77, "min": 105.0, "crossed": ["toll-07"]}
+{"id": "osm-w182024891", "km": 132.93, "min": 106.6, "crossed": ["toll-07"]}
+{"id": "osm-w182024891", "km": 132.93, "min": 106.6, "crossed": ["toll-07"]}
+{"id": "osm-w405739133", "km": 130.6, "min": 103.0, "crossed": ["toll-07"]}
+{"id": "osm-w405739133", "km": 130.6, "min": 103.0, "crossed": ["toll-07"]}
+{"id": "osm-w631656161", "km": 133.6, "min": 107.1, "crossed": ["toll-07"]}
+{"id": "osm-w631656161", "km": 133.6, "min": 107.1, "crossed": ["toll-07"]}
+{"id": "osm-w667192018", "km": 128.45, "min": 100.3, "crossed": ["toll-07"]}
+{"id": "osm-w667192018", "km": 128.45, "min": 100.3, "crossed": ["toll-07"]}
+{"id": "osm-w804827858", "km": 131.43, "min": 105.1, "crossed": ["toll-07"]}
+{"id": "osm-w804827858", "km": 131.43, "min": 105.1, "crossed": ["toll-07"]}
+{"id": "osm-w1193228290", "km": 128.31, "min": 100.2, "crossed": ["toll-07"]}
+{"id": "osm-w1193228290", "km": 128.31, "min": 100.2, "crossed": ["toll-07"]}
+{"id": "osm-w1194057829", "km": 127.9, "min": 99.4, "crossed": ["toll-07"]}
+{"id": "osm-w1194057829", "km": 127.9, "min": 99.4, "crossed": ["toll-07"]}
+{"id": "osm-w1194062025", "km": 136.96, "min": 109.1, "crossed": ["toll-07"]}
+{"id": "osm-w1194062025", "km": 136.96, "min": 109.1, "crossed": ["toll-07"]}
+{"id": "osm-w1194062146", "km": 135.83, "min": 107.6, "crossed": ["toll-07"]}
+{"id": "osm-w1194062146", "km": 135.83, "min": 107.6, "crossed": ["toll-07"]}
+{"id": "osm-w1203091020", "km": 140.88, "min": 115.1, "crossed": ["toll-07"]}
+{"id": "osm-w1203091020", "km": 140.88, "min": 115.1, "crossed": ["toll-07"]}
+{"id": "osm-n7397674628", "km": 82.21, "min": 70.7, "crossed": ["toll-13"]}
+{"id": "osm-n7397674628", "km": 82.21, "min": 70.7, "crossed": ["toll-13"]}
+{"id": "osm-n9815436762", "km": 86.91, "min": 73.8, "crossed": ["toll-13"]}
+{"id": "osm-n9815436762", "km": 86.91, "min": 73.8, "crossed": ["toll-13"]}
+{"id": "osm-n12242561722", "km": 81.52, "min": 69.8, "crossed": ["toll-13"]}
+{"id": "osm-n12242561722", "km": 81.52, "min": 69.8, "crossed": ["toll-13"]}
+{"id": "osm-w1020429947", "km": 86.28, "min": 75.1, "crossed": ["toll-13"]}
+{"id": "osm-w1020429947", "km": 86.28, "min": 75.1, "crossed": ["toll-13"]}
+{"id": "osm-w1323034993", "km": 81.48, "min": 70.4, "crossed": ["toll-13"]}
+{"id": "osm-w1323034993", "km": 81.48, "min": 70.4, "crossed": ["toll-13"]}
+{"id": "osm-n13357282521", "km": 89.24, "min": 74.9, "crossed": []}
+{"id": "osm-n13357282521", "km": 89.24, "min": 74.9, "crossed": []}
+{"id": "osm-n14134499301", "km": 86.89, "min": 71.4, "crossed": []}
+{"id": "osm-n14134499301", "km": 86.89, "min": 71.4, "crossed": []}
+{"id": "osm-n2095788934", "km": 452.86, "min": 350.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-n2095788934", "km": 452.86, "min": 350.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-n3240487331", "km": 453.41, "min": 350.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n3240487331", "km": 453.41, "min": 350.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n4389460717", "km": 458.83, "min": 357.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-n4389460717", "km": 458.83, "min": 357.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-n5117530796", "km": 455.57, "min": 351.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n5117530796", "km": 455.57, "min": 351.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n5230429434", "km": 446.05, "min": 354.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68"]}
+{"id": "osm-n5230429434", "km": 446.05, "min": 354.8, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68"]}
+{"id": "osm-n5230429435", "km": 445.41, "min": 354.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68"]}
+{"id": "osm-n5230429435", "km": 445.41, "min": 354.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68"]}
+{"id": "osm-n5230429436", "km": 444.41, "min": 353.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68"]}
+{"id": "osm-n5230429436", "km": 444.41, "min": 353.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68"]}
+{"id": "osm-n5230474032", "km": 446.31, "min": 354.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n5230474032", "km": 446.31, "min": 354.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n5230478072", "km": 445.04, "min": 354.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n5230478072", "km": 445.04, "min": 354.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n6658591446", "km": 455.33, "min": 351.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n6658591446", "km": 455.33, "min": 351.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n14481656488", "km": 454.61, "min": 351.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-n14481656488", "km": 454.61, "min": 351.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w441173217", "km": 446.07, "min": 356.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w441173217", "km": 446.07, "min": 356.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w535299942", "km": 453.55, "min": 350.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w535299942", "km": 453.55, "min": 350.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w775459818", "km": 453.37, "min": 349.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w775459818", "km": 453.37, "min": 349.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w894217549", "km": 428.46, "min": 332.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69"]}
+{"id": "osm-w894217549", "km": 428.46, "min": 332.3, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69"]}
+{"id": "osm-w1146083379", "km": 452.26, "min": 348.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w1146083379", "km": 452.26, "min": 348.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w1435023142", "km": 451.89, "min": 349.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w1435023142", "km": 451.89, "min": 349.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-n2433522641", "km": 44.41, "min": 39.2, "crossed": []}
+{"id": "osm-n2433522641", "km": 44.41, "min": 39.2, "crossed": []}
+{"id": "osm-n3718795710", "km": 46.05, "min": 41.1, "crossed": []}
+{"id": "osm-n3718795710", "km": 46.05, "min": 41.1, "crossed": []}
+{"id": "osm-n4367629689", "km": 46.45, "min": 41.5, "crossed": []}
+{"id": "osm-n4367629689", "km": 46.45, "min": 41.5, "crossed": []}
+{"id": "osm-n4469610091", "km": 44.09, "min": 37.8, "crossed": []}
+{"id": "osm-n4469610091", "km": 44.09, "min": 37.8, "crossed": []}
+{"id": "osm-n4599819498", "km": 43.4, "min": 36.7, "crossed": []}
+{"id": "osm-n4599819498", "km": 43.4, "min": 36.7, "crossed": []}
+{"id": "osm-n4835614022", "km": 47.76, "min": 43.4, "crossed": []}
+{"id": "osm-n4835614022", "km": 47.76, "min": 43.4, "crossed": []}
+{"id": "osm-n5949698089", "km": 43.06, "min": 36.3, "crossed": []}
+{"id": "osm-n5949698089", "km": 43.06, "min": 36.3, "crossed": []}
+{"id": "osm-w367859931", "km": 45.85, "min": 40.7, "crossed": []}
+{"id": "osm-w367859931", "km": 45.85, "min": 40.7, "crossed": []}
+{"id": "osm-n4483999903", "km": 54.85, "min": 54.1, "crossed": ["toll-12"]}
+{"id": "osm-n4483999903", "km": 54.85, "min": 54.1, "crossed": ["toll-12"]}
+{"id": "osm-n8417931645", "km": 55.37, "min": 54.8, "crossed": ["toll-12"]}
+{"id": "osm-n8417931645", "km": 55.37, "min": 54.8, "crossed": ["toll-12"]}
+{"id": "osm-w1368649916", "km": 54.81, "min": 54.2, "crossed": ["toll-12"]}
+{"id": "osm-n4310082071", "km": 83.92, "min": 79.7, "crossed": []}
+{"id": "osm-n4310102359", "km": 84.89, "min": 81.0, "crossed": []}
+{"id": "osm-n13357467522", "km": 84.9, "min": 81.1, "crossed": []}
+{"id": "osm-w431786576", "km": 89.94, "min": 86.8, "crossed": []}
+{"id": "osm-w680395676", "km": 85.37, "min": 81.3, "crossed": []}
+{"id": "osm-w680398052", "km": 85.11, "min": 80.9, "crossed": []}
+{"id": "osm-w680398053", "km": 84.84, "min": 80.8, "crossed": []}
+{"id": "osm-w680398054", "km": 84.56, "min": 80.5, "crossed": []}
+{"id": "osm-w680398055", "km": 84.19, "min": 80.0, "crossed": []}
+{"id": "osm-w680399277", "km": 85.65, "min": 81.6, "crossed": []}
+{"id": "osm-w680399278", "km": 85.36, "min": 81.4, "crossed": []}
+{"id": "osm-w680399279", "km": 85.05, "min": 81.1, "crossed": []}
+{"id": "osm-w680399847", "km": 85.77, "min": 81.7, "crossed": []}
+{"id": "osm-w680399848", "km": 86.06, "min": 82.0, "crossed": []}
+{"id": "osm-w680399849", "km": 86.21, "min": 82.5, "crossed": []}
+{"id": "osm-w680399850", "km": 85.99, "min": 82.0, "crossed": []}
+{"id": "osm-w680401049", "km": 87.15, "min": 83.0, "crossed": []}
+{"id": "osm-w673938863", "km": 96.63, "min": 91.7, "crossed": []}
+{"id": "osm-w677260239", "km": 95.74, "min": 90.6, "crossed": []}
+{"id": "osm-n9370712757", "km": 73.79, "min": 83.4, "crossed": []}
+{"id": "osm-n2499580528", "km": 121.26, "min": 116.1, "crossed": []}
+{"id": "osm-w741166329", "km": 123.98, "min": 117.6, "crossed": []}
+{"id": "osm-w741200041", "km": 122.96, "min": 116.7, "crossed": []}
+{"id": "osm-w907651611", "km": 100.64, "min": 95.4, "crossed": []}
+{"id": "osm-w399011984", "km": 47.91, "min": 42.5, "crossed": []}
+{"id": "osm-w399011985", "km": 48.12, "min": 43.0, "crossed": []}
+{"id": "osm-w400266889", "km": 63.57, "min": 55.8, "crossed": []}
+{"id": "osm-n7677603386", "km": 71.39, "min": 68.5, "crossed": []}
+{"id": "osm-n13891362654", "km": 71.84, "min": 70.9, "crossed": []}
+{"id": "osm-n12277819660", "km": 86.06, "min": 93.2, "crossed": ["toll-12"]}
+{"id": "osm-n5200618044", "km": 108.48, "min": 94.6, "crossed": ["toll-12"]}
+{"id": "osm-n12265566060", "km": 76.1, "min": 82.4, "crossed": ["toll-12"]}
+{"id": "osm-n12265566062", "km": 102.73, "min": 85.6, "crossed": ["toll-12"]}
+{"id": "osm-n12265566063", "km": 79.12, "min": 85.3, "crossed": ["toll-12"]}
+{"id": "osm-n12265567758", "km": 80.98, "min": 86.9, "crossed": ["toll-12"]}
+{"id": "osm-n12265573538", "km": 83.8, "min": 91.3, "crossed": ["toll-12"]}
+{"id": "osm-n12265573540", "km": 107.19, "min": 89.1, "crossed": ["toll-12"]}
+{"id": "osm-n12265573545", "km": 125.37, "min": 105.5, "crossed": ["toll-12"]}
+{"id": "osm-n12265573546", "km": 108.5, "min": 92.3, "crossed": ["toll-12"]}
+{"id": "osm-n12265573558", "km": 109.12, "min": 94.7, "crossed": ["toll-12"]}
+{"id": "osm-n12265573559", "km": 109.95, "min": 96.1, "crossed": ["toll-12"]}
+{"id": "osm-n12265573560", "km": 111.19, "min": 93.7, "crossed": ["toll-12"]}
+{"id": "osm-n12265573561", "km": 109.5, "min": 91.0, "crossed": ["toll-12"]}
+{"id": "osm-n12265589912", "km": 123.58, "min": 105.8, "crossed": ["toll-12"]}
+{"id": "osm-n12265589913", "km": 124.38, "min": 106.6, "crossed": ["toll-12"]}
+{"id": "osm-w230562257", "km": 444.21, "min": 340.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w899513495", "km": 454.65, "min": 352.5, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w899515464", "km": 451.41, "min": 348.9, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w899518356", "km": 452.72, "min": 351.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w899717420", "km": 454.76, "min": 351.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w899749971", "km": 455.67, "min": 353.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w899750866", "km": 454.9, "min": 352.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w1025430438", "km": 436.56, "min": 332.8, "crossed": ["toll-12", "toll-31", "toll-65", "toll-66", "toll-67", "toll-68", "toll-69", "toll-73"]}
+{"id": "osm-w1293397194", "km": 455.44, "min": 352.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-59", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-r17405125", "km": 220.36, "min": 175.0, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w628077008", "km": 219.57, "min": 174.2, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1267596208", "km": 219.3, "min": 173.7, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w628500912", "km": 225.39, "min": 181.5, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29"]}
+{"id": "osm-r17414530", "km": 218.84, "min": 173.0, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29"]}
+{"id": "osm-w628492172", "km": 216.53, "min": 172.4, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1047318616", "km": 229.96, "min": 185.9, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1085728429", "km": 223.19, "min": 177.1, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29", "toll-30"]}
+{"id": "osm-w1570571936", "km": 216.8, "min": 173.4, "crossed": ["toll-13", "toll-16", "toll-18", "toll-21", "toll-22", "toll-23", "toll-24", "toll-25", "toll-29"]}
+{"id": "osm-w1243375793", "km": 226.18, "min": 179.4, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1243397611", "km": 225.61, "min": 178.7, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w1245233165", "km": 228.26, "min": 181.0, "crossed": ["toll-13", "toll-16"]}
+{"id": "osm-w567157925", "km": 442.18, "min": 350.3, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68"]}
+{"id": "osm-w567159496", "km": 444.93, "min": 353.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w717832505", "km": 446.86, "min": 346.2, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w775453402", "km": 456.85, "min": 354.7, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w899472691", "km": 458.12, "min": 356.0, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w899474767", "km": 456.11, "min": 354.4, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-73"]}
+{"id": "osm-w1169170388", "km": 447.38, "min": 347.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67", "toll-68", "toll-73"]}
+{"id": "osm-w1494694203", "km": 452.68, "min": 357.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w1495772397", "km": 446.89, "min": 355.6, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}
+{"id": "osm-w1577431534", "km": 457.06, "min": 357.1, "crossed": ["toll-12", "toll-31", "toll-35", "toll-60", "toll-65", "toll-66", "toll-67"]}

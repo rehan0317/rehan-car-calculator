@@ -1,0 +1,197 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:46:30Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 866810159,
+  "lat": 30.8334871,
+  "lon": 71.9037356,
+  "tags": {
+    "name": "Garh Maharaja",
+    "name:ur": "گڑھ مہاراجہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500907322,
+  "lat": 30.8349067,
+  "lon": 72.0764093,
+  "tags": {
+    "name": "شورکوٹ‎",
+    "name:ar": "شوركوت",
+    "name:bn": "শরকোট",
+    "name:en": "Shorkot",
+    "name:fa": "شور کوت",
+    "name:hi": "शोरकोट",
+    "name:ml": "ഷോർകോട്ട്",
+    "name:pnb": "شورکوٹ",
+    "name:ru": "Шоркот",
+    "name:ur": "شورکوٹ",
+    "place": "city",
+    "population": "42962",
+    "wikidata": "Q7501510",
+    "wikipedia": "en:Shorkot"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543288,
+  "lat": 30.8786966,
+  "lon": 72.0490915,
+  "tags": {
+    "name": "ہسوالی",
+    "name:en": "Hasuwali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543308,
+  "lat": 30.8704356,
+  "lon": 72.0694009,
+  "tags": {
+    "name": "منگن",
+    "name:en": "Mangan",
+    "name:ur": "منگن",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543324,
+  "lat": 30.8661884,
+  "lon": 72.0692042,
+  "tags": {
+    "name": "حویلی منگن",
+    "name:en": "Haveli Mangan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543333,
+  "lat": 30.8594795,
+  "lon": 72.0717611,
+  "tags": {
+    "name": "بستی منگن",
+    "name:en": "Basti Mangan",
+    "name:ur": "بستی منگن",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543343,
+  "lat": 30.8553207,
+  "lon": 72.0715851,
+  "tags": {
+    "name": "بستی نوہانی",
+    "name:en": "Basti Nohani",
+    "name:ur": "بستی نوہانی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543363,
+  "lat": 30.8757310,
+  "lon": 72.0698978,
+  "tags": {
+    "name": "ڈیرا مہر صدیق",
+    "name:en": "Dera Mahar Sadique",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543380,
+  "lat": 30.8869291,
+  "lon": 72.0833906,
+  "tags": {
+    "name": "Mahay",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543385,
+  "lat": 30.8870557,
+  "lon": 72.0800092,
+  "tags": {
+    "name": "چاہ شیر والا",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543386,
+  "lat": 30.8949960,
+  "lon": 72.0799345,
+  "tags": {
+    "name": "Tibba Gehli",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543389,
+  "lat": 30.8992063,
+  "lon": 72.0636829,
+  "tags": {
+    "name": "یارےوالا",
+    "name:en": "Yaray Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265543394,
+  "lat": 30.8863076,
+  "lon": 72.0518024,
+  "tags": {
+    "name": "Pabanwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571008,
+  "lat": 30.8966357,
+  "lon": 72.0911806,
+  "tags": {
+    "name": "گلبرگ",
+    "name:en": "Gulberg",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571046,
+  "lat": 30.9111754,
+  "lon": 72.0948207,
+  "tags": {
+    "name": "ﷲ یار جوتہ",
+    "name:en": "Allah Yar Jutta",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265571078,
+  "lat": 30.9226306,
+  "lon": 72.0865363,
+  "tags": {
+    "name": "Kho Ratiwala",
+    "place": "village"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:17:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 628075065,
+  "center": {
+    "lat": 31.4803378,
+    "lon": 74.3942571
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA"
+  }
+},
+{
+  "type": "way",
+  "id": 628077008,
+  "center": {
+    "lat": 31.4767229,
+    "lon": 74.4012041
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA Phase 2",
+    "residential": "society"
+  }
+},
+{
+  "type": "way",
+  "id": 628492172,
+  "center": {
+    "lat": 31.4612250,
+    "lon": 74.3800147
+  },
+  "tags": {
+    "description": "neighborhood",
+    "landuse": "residential",
+    "name": "DHA Phase 4",
+    "residential": "society"
+  }
+},
+{
+  "type": "way",
+  "id": 628499010,
+  "center": {
+    "lat": 31.4746950,
+    "lon": 74.4565034
+  },
+  "tags": {
+    "description": "neighborhood",
+    "landuse": "residential",
+    "name": "DHA Phase VI",
+    "residential": "suburban"
+  }
+},
+{
+  "type": "way",
+  "id": 628499918,
+  "center": {
+    "lat": 31.4972478,
+    "lon": 74.4759971
+  },
+  "tags": {
+    "description": "neighbourhood",
+    "landuse": "residential",
+    "name": "DHA Phase 7"
+  }
+},
+{
+  "type": "way",
+  "id": 628500912,
+  "center": {
+    "lat": 31.4641772,
+    "lon": 74.4851556
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA Phase 7",
+    "residential": "house"
+  }
+},
+{
+  "type": "way",
+  "id": 1047318616,
+  "center": {
+    "lat": 31.5245046,
+    "lon": 74.4942913
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA Ph 8 Sec Z",
+    "name:ur": "ڈی ایچ اے فیز 8 سیکٹر زیڈ"
+  }
+},
+{
+  "type": "way",
+  "id": 1085728429,
+  "center": {
+    "lat": 31.4721306,
+    "lon": 74.4550106
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA Phase 6 - Sector G"
+  }
+},
+{
+  "type": "way",
+  "id": 1266940195,
+  "center": {
+    "lat": 31.4799518,
+    "lon": 74.4556846
+  },
+  "tags": {
+    "colour": "green",
+    "landuse": "residential",
+    "name": "DHA phase 6, Lahore",
+    "residential": "boundary"
+  }
+},
+{
+  "type": "way",
+  "id": 1267594352,
+  "center": {
+    "lat": 31.4635370,
+    "lon": 74.4122851
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA Phase 5",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1267596208,
+  "center": {
+    "lat": 31.4739989,
+    "lon": 74.3722646
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA Phase 3",
+    "residential": "society"
+  }
+},
+{
+  "type": "way",
+  "id": 1268210219,
+  "center": {
+    "lat": 31.4429192,
+    "lon": 74.4427979
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA Phase 9 Town",
+    "residential": "single_family"
+  }
+},
+{
+  "type": "way",
+  "id": 1570571936,
+  "center": {
+    "lat": 31.4488669,
+    "lon": 74.4102793
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA Phase 5 Extention"
+  }
+}
+
+  ]
+}

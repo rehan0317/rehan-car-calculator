@@ -1,0 +1,75 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:02:47Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2433633690,
+  "lat": 30.4374885,
+  "lon": 72.3575394,
+  "tags": {
+    "addr:city": "Mian Channu",
+    "addr:postcode": "58000",
+    "addr:street": "Bura Road",
+    "internet_access:fee": "no",
+    "name": "مياں چنوں ریلوے سٹیشن",
+    "name:ar": "ميان تشانو",
+    "name:en": "Mian Channu Railway Station",
+    "network": "Pakistan Railway",
+    "operator": "Pakistan Railway",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 3933984435,
+  "lat": 30.4379791,
+  "lon": 72.3508568,
+  "tags": {
+    "addr:city": "mian channu",
+    "addr:street": "G.T. Road",
+    "amenity": "bus_station",
+    "name": "Laari Adda (Bus Stand)"
+  }
+},
+{
+  "type": "node",
+  "id": 8090029263,
+  "lat": 30.4424673,
+  "lon": 72.3638695,
+  "tags": {
+    "name": "Husnain Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8090029264,
+  "lat": 30.4436605,
+  "lon": 72.3666108,
+  "tags": {
+    "name": "Yaseen Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 399009281,
+  "center": {
+    "lat": 30.4412150,
+    "lon": 72.3601868
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Tehsile headquarts hospital",
+    "oneway": "no"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:57:39Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2433508567,
+  "lat": 30.8052800,
+  "lon": 73.4442836,
+  "tags": {
+    "name": "Okara",
+    "railway": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 6127579685,
+  "lat": 30.8101915,
+  "lon": 73.4588328,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Ishaq transport"
+  }
+},
+{
+  "type": "node",
+  "id": 7397674628,
+  "lat": 30.8131065,
+  "lon": 73.4430535,
+  "tags": {
+    "amenity": "hospital",
+    "name": "DHQ Hospital Okara"
+  }
+},
+{
+  "type": "node",
+  "id": 9815436762,
+  "lat": 30.7862863,
+  "lon": 73.4726188,
+  "tags": {
+    "addr:street": "Main bypass road near 52/2L",
+    "name": "Azan Garden",
+    "phone": "03016709908",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 12242550011,
+  "lat": 30.8126702,
+  "lon": 73.4423736,
+  "tags": {
+    "amenity": "hospital",
+    "name": "DHQ Hospital Okara"
+  }
+},
+{
+  "type": "node",
+  "id": 12242550012,
+  "lat": 30.8120378,
+  "lon": 73.4427187,
+  "tags": {
+    "amenity": "hospital",
+    "name": "DHQ Hospital Okara"
+  }
+},
+{
+  "type": "node",
+  "id": 12242561722,
+  "lat": 30.8099227,
+  "lon": 73.4389793,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Sabzi Mandi (Farmer's Market)"
+  }
+},
+{
+  "type": "node",
+  "id": 12242561723,
+  "lat": 30.8107931,
+  "lon": 73.4241031,
+  "tags": {
+    "name": "Model Cooperative Housing Society",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 12244425621,
+  "lat": 30.8301868,
+  "lon": 73.4654126,
+  "tags": {
+    "name": "Safari Villas Okara",
+    "place": "suburb"
+  }
+},
+{
+  "type": "way",
+  "id": 1020429947,
+  "center": {
+    "lat": 30.8172503,
+    "lon": 73.4731197
+  },
+  "tags": {
+    "name": "Karmanwala Town",
+    "name:ur": "کرمانوالہ ٹائون",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 1323034993,
+  "center": {
+    "lat": 30.8050472,
+    "lon": 73.4446854
+  },
+  "tags": {
+    "name": "Railway Station Okara",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes"
+  }
+}
+
+  ]
+}

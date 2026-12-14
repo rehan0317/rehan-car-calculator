@@ -1,0 +1,1009 @@
+{
+ "stats": {
+  "raw": 4013,
+  "added_city": 1435,
+  "dup_same_type_150m": 395,
+  "dup_within_new": 744,
+  "skip_no_latin_name": 97,
+  "dup_same_name_2km": 1514,
+  "dup_vs_existing": 1348,
+  "dup_same_chak_number_3km": 34,
+  "dup_one_letter_variant_1km": 149,
+  "skip_beyond_80km": 361,
+  "added_near": 28
+ },
+ "by_type": {
+  "landmark": 865,
+  "suburb": 145,
+  "airport": 4,
+  "neighbourhood": 424,
+  "village": 22,
+  "town": 2,
+  "hamlet": 1
+ },
+ "by_kind": {
+  "railway station": 46,
+  "hospital": 324,
+  "mall": 117,
+  "market": 140,
+  "university": 186,
+  "bus station": 52,
+  "airport": 4
+ },
+ "by_parent": {
+  "arifwala": 3,
+  "bahawalpur": 29,
+  "faisalabad": 200,
+  "gujranwala": 42,
+  "islamabad": 154,
+  "rawalpindi": 202,
+  "jhang": 5,
+  "kamalia": 5,
+  "khanewal": 2,
+  "lahore": 640,
+  "mian-channu": 3,
+  "multan": 115,
+  "okara": 5,
+  "pakpattan": 2,
+  "sahiwal": 8,
+  "toba-tek-singh": 3,
+  "vehari": 17
+ },
+ "near_by_district": {
+  "Vehari": 3,
+  "Bahawalnagar": 4,
+  "Khanewal": 5,
+  "Faisalabad": 16
+ },
+ "dup_examples": {
+  "same_type_150m": [
+   [
+    "Cargo Station Arifwala",
+    "osm-n2420118480",
+    0.07
+   ],
+   [
+    "Tahira Jamshed Medical Complex",
+    "osm-n4900635334",
+    0.12
+   ],
+   [
+    "Govt High School",
+    "osm-n4923821627",
+    0.1
+   ],
+   [
+    "Rehman Heights",
+    "osm-n2912530954",
+    0.11
+   ],
+   [
+    "Ripple Plaza",
+    "osm-n2913842704",
+    0.04
+   ],
+   [
+    "Kardar Specialist Hospital",
+    "osm-n2913717138",
+    0.13
+   ],
+   [
+    "Dogar Hospital",
+    "osm-n5254213582",
+    0.05
+   ],
+   [
+    "Gulkari by NCA",
+    "osm-n5255259228",
+    0.05
+   ],
+   [
+    "Rasool Plaza",
+    "osm-n5254139609",
+    0.06
+   ],
+   [
+    "Sadeeq Plaza",
+    "osm-n5255320033",
+    0.1
+   ],
+   [
+    "Nazria Pakistan Square",
+    "osm-n5255258610",
+    0.05
+   ],
+   [
+    "Mian Muhammad Trust Hospital",
+    "osm-n5255390617",
+    0.08
+   ],
+   [
+    "Punjab Social Security Hospital",
+    "osm-n5208202328",
+    0.13
+   ],
+   [
+    "Galaxy Mall",
+    "osm-n5255617547",
+    0.06
+   ],
+   [
+    "Maqsooda Zia Hospital",
+    "osm-n2912530954",
+    0.15
+   ],
+   [
+    "Ismail Plaza",
+    "osm-n2912530954",
+    0.15
+   ],
+   [
+    "Al Rehman Hospital",
+    "osm-n5259239765",
+    0.07
+   ],
+   [
+    "Regent Mall & Hotel",
+    "osm-n5259596729",
+    0.04
+   ],
+   [
+    "Mujtaba Center",
+    "osm-n4547898290",
+    0.03
+   ],
+   [
+    "D Ground Market",
+    "osm-n5259596722",
+    0.13
+   ],
+   [
+    "Hameed Center",
+    "osm-n5254139609",
+    0.14
+   ],
+   [
+    "Medicare Hospital",
+    "osm-n5263913089",
+    0.12
+   ],
+   [
+    "Bareeze",
+    "osm-n5259239733",
+    0.09
+   ],
+   [
+    "Adam Hospital",
+    "osm-n5263913120",
+    0.05
+   ],
+   [
+    "Rathore Hospital",
+    "osm-n5265379128",
+    0.1
+   ],
+   [
+    "Goraya Shopping Center",
+    "osm-n5265764833",
+    0.09
+   ],
+   [
+    "Fauji Foundation Hospital Faisalabad",
+    "osm-n5265764840",
+    0.08
+   ],
+   [
+    "Star Plaza",
+    "osm-n5259596729",
+    0.07
+   ],
+   [
+    "Mobile World",
+    "osm-n5267889385",
+    0.05
+   ],
+   [
+    "United Hospital",
+    "osm-n5267889390",
+    0.1
+   ],
+   [
+    "Sunday Market",
+    "osm-n5271733862",
+    0.09
+   ],
+   [
+    "Landa Bazar Faisalabad",
+    "osm-n5271946661",
+    0.06
+   ],
+   [
+    "Mian Muhammad Trust Hospital",
+    "osm-n5255390617",
+    0.11
+   ],
+   [
+    "The Millennium Universal College TMUC",
+    "osm-n5267806231",
+    0.14
+   ],
+   [
+    "Punjab Social Security Hospital",
+    "osm-n5255617529",
+    0.14
+   ],
+   [
+    "Government Maternity Hospital",
+    "osm-n2963708804",
+    0.05
+   ],
+   [
+    "Dr. Rashida Ch. Memorial Hospital & Maternity",
+    "osm-n4905273544",
+    0.13
+   ],
+   [
+    "Niaz Memorial Hospital",
+    "osm-n4905664933",
+    0.11
+   ],
+   [
+    "Irshad Super store",
+    "osm-w209004697",
+    0.08
+   ],
+   [
+    "Shoe Stores",
+    "osm-n1414264849",
+    0.08
+   ]
+  ],
+  "no_latin_name": [
+   null,
+   null,
+   "ایچ-12",
+   "ایچ-13",
+   null,
+   null,
+   "پنجاب یونیورسٹی شعبہ قانون",
+   "محلہ شیعاں کشمیریاں",
+   "International College for Legal Studies | ICLS",
+   "اسلام خان",
+   "تاج پُورہ",
+   "نرگس بلاک",
+   "رچنا بلاک",
+   "کشمیر بلاک",
+   "زینت بلاک",
+   "ہما بلاک",
+   "ہُنزہ بلاک",
+   "نجف کالونی",
+   "کالج بلاک",
+   "عُمر بلاک",
+   "رضا بلاک",
+   "راوی بلاک",
+   "بدر بلاک",
+   "سعید پُور",
+   "کوچہ ماشکیاں",
+   "احاطہ کشن کشور",
+   "تارگڑھ",
+   null,
+   "یونیورسٹی آف ایجوکیشن - بینک روڈ کیمپس",
+   "کٹرہ رحمان شاہ",
+   "ایچ-12",
+   "ایچ-13",
+   null,
+   null,
+   "بھوجے والی",
+   "قاسمکی",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "جھلاں آرائیاں",
+   null,
+   null,
+   "کلر والہ کھوہ",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "شالیمار ٹاؤن ساہیوال",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "چاہ شیر والا",
+   null,
+   null,
+   null,
+   null,
+   "چوک پیر علی",
+   null,
+   null,
+   "چک 456",
+   "چک 445",
+   "سرجا",
+   "ہادو رواح",
+   "Chand Chowk, Gurussar  گروسر",
+   null,
+   null,
+   null,
+   null,
+   "ٹوانہ"
+  ],
+  "same_name_2km": [
+   [
+    "Mandi Burewala Railway Station",
+    "burewala",
+    0.0
+   ],
+   [
+    "Allama Iqbal Colony",
+    "place-418",
+    0.0
+   ],
+   [
+    "D Type Colony",
+    "d-type-colony-2",
+    0.93
+   ],
+   [
+    "Samanabad",
+    "samanabad-2",
+    0.32
+   ],
+   [
+    "Nisar Colony",
+    "place-413",
+    0.0
+   ],
+   [
+    "Faisal Hospital",
+    "osm-n4739080643",
+    0.02
+   ],
+   [
+    "Independent University Hospital",
+    "osm-n4218549289",
+    0.55
+   ],
+   [
+    "Sehgal City",
+    "sehgal-city",
+    0.0
+   ],
+   [
+    "Four Seasons Housing",
+    "four-seasons-housing",
+    0.0
+   ],
+   [
+    "Chenab Gardens",
+    "chenab-gardens",
+    0.0
+   ],
+   [
+    "Judicial Colony",
+    "judicial-colony",
+    0.13
+   ],
+   [
+    "Punjab Social Security Housing Colony",
+    "punjab-social-security-housing-colony",
+    0.0
+   ],
+   [
+    "Waris Pura",
+    "warispura",
+    2.14
+   ],
+   [
+    "Karim Town",
+    "osm-w287518065",
+    1.42
+   ],
+   [
+    "Madina Town",
+    "madina-town",
+    0.05
+   ],
+   [
+    "Abdullah Pur",
+    "abdullahpur",
+    0.01
+   ],
+   [
+    "Amin Town",
+    "amin-town",
+    0.23
+   ],
+   [
+    "Tariq Abad",
+    "tariqabad-8",
+    0.69
+   ],
+   [
+    "Bhaiwala",
+    "chak-two-hundred-two-rakh-branch-2",
+    0.23
+   ],
+   [
+    "Dhanola",
+    "chak-one-hundred-seventeen",
+    0.16
+   ],
+   [
+    "Muslim Town",
+    "muslim-town-6",
+    0.86
+   ],
+   [
+    "Noor Pur",
+    "nurpur-11",
+    0.92
+   ],
+   [
+    "Greenview Colony",
+    "green-view-colony",
+    0.16
+   ],
+   [
+    "Ghulam Muhammad Abad",
+    "ghulam-muhammadabad-2",
+    1.07
+   ],
+   [
+    "Chak No.100 JB",
+    "chak-one-hundred-jhang-branch",
+    1.84
+   ],
+   [
+    "Jinnah Colony",
+    "jannah-town",
+    0.86
+   ],
+   [
+    "Shadab Colony",
+    "shadab-colony-2",
+    1.97
+   ],
+   [
+    "Sheikh Colony",
+    "sheikh-colony",
+    0.46
+   ],
+   [
+    "Faisalabad",
+    "faisalabad",
+    3.67
+   ],
+   [
+    "Samman Abad",
+    "samanabad-2",
+    0.18
+   ],
+   [
+    "Nisar Colony",
+    "place-413",
+    0.58
+   ],
+   [
+    "Awan Wala",
+    "chak-two-hundred-thirty-eight-rakh-branch",
+    0.79
+   ],
+   [
+    "Zia Colony",
+    "osm-w287667034",
+    2.74
+   ],
+   [
+    "Malik Pur",
+    "chak-two-hundred-two-rakh-branch",
+    0.32
+   ],
+   [
+    "Govt. General Hospital",
+    "osm-n5271733886",
+    0.15
+   ],
+   [
+    "Afghanabad",
+    "afghanabad",
+    2.05
+   ],
+   [
+    "Dia Scient Medical Complex",
+    "osm-n10747761252",
+    0.01
+   ],
+   [
+    "Bahaar Colony",
+    "place-1082",
+    0.0
+   ],
+   [
+    "Muzamil Colony",
+    "place-1123",
+    0.0
+   ],
+   [
+    "DC Colony",
+    "dc-colony",
+    0.0
+   ]
+  ],
+  "same_chak_number_3km": [
+   [
+    "Government Veterinary Hospital Chak No 220 RB Faisalabad",
+    "chak-two-hundred-twenty-rakh-branch",
+    2.62
+   ],
+   [
+    "Bajwa Chak 120 JB",
+    "chak-one-hundred-twenty-jhang-branch",
+    0.11
+   ],
+   [
+    "Chak 66 Dhandran",
+    "chak-sixty-six",
+    0.11
+   ],
+   [
+    "Chaklala Scheme 1",
+    "1-4",
+    1.92
+   ],
+   [
+    "G-9/1",
+    "ramna-nine-one",
+    0.33
+   ],
+   [
+    "G-9/2",
+    "ramna-nine-two",
+    0.24
+   ],
+   [
+    "G-9/3",
+    "ramna-nine-three",
+    0.36
+   ],
+   [
+    "G-8/3",
+    "shalimar-eight-three",
+    2.54
+   ],
+   [
+    "E-11/3",
+    "shalimar-eleven-three",
+    1.83
+   ],
+   [
+    "E-11/2",
+    "shalimar-eleven-two",
+    2.12
+   ],
+   [
+    "F-7/2",
+    "shalimar-seven-two",
+    0.49
+   ],
+   [
+    "F-7/3",
+    "ramna-seven-three",
+    1.28
+   ],
+   [
+    "F-7/4",
+    "ramna-seven-four",
+    2.04
+   ],
+   [
+    "F15/1",
+    "khayaban-e-kashmir-f-15-1",
+    0.36
+   ],
+   [
+    "Chaklala Scheme 1",
+    "1-4",
+    1.92
+   ],
+   [
+    "Chak Number 65/WB",
+    "chak-sixty-five-western-bar",
+    0.03
+   ],
+   [
+    "Chak 69 W/B",
+    "chak-sixty-nine-western-bar",
+    0.03
+   ],
+   [
+    "Chak 2/A.H",
+    "chak-two-a-h",
+    2.38
+   ],
+   [
+    "Chak 4/A.H",
+    "chak-four-junubi",
+    2.96
+   ],
+   [
+    "135/16L stuntzabad",
+    "135-16l-bilalabad",
+    1.61
+   ],
+   [
+    "Chak 11A/8.R",
+    "chak-11b-8-r",
+    2.44
+   ],
+   [
+    "Chak 14/8.R Sharki",
+    "chak-14-8-r-gull-abad",
+    2.99
+   ],
+   [
+    "Chak 15 9/R Sahuan Wala",
+    "chak-fifteen-nine-right",
+    0.07
+   ],
+   [
+    "Chak 8/9 R Qasba",
+    "chak-eight-nine-right",
+    0.02
+   ],
+   [
+    "Chak 19/9 R",
+    "chak-nineteen-nine-right-2",
+    2.49
+   ],
+   [
+    "Chak 128/9L",
+    "chak-one-hundred-twenty-eight-nine-left",
+    2.12
+   ],
+   [
+    "Chak 77 D",
+    "chak-seventy-seven-distributary",
+    0.02
+   ],
+   [
+    "Odh Basti Chak 326 GB",
+    "chak-three-hundred-twenty-six-gugera-branch",
+    2.55
+   ],
+   [
+    "Chak 302 GB Bhatti Chak",
+    "chak-three-hundred-two-gugera-branch",
+    0.06
+   ],
+   [
+    "Chak No 291 JB, Gumtala",
+    "chak-two-hundred-ninety-one-jhang-branch",
+    0.05
+   ],
+   [
+    "Chak 192 Augala",
+    "chak-one-hundred-ninety-two-gugera-branch",
+    2.92
+   ],
+   [
+    "Chak 247 GB Maurusipur",
+    "chak-247-gb",
+    0.18
+   ],
+   [
+    "Chak 38/2-R",
+    "chak-thirty-eight-two-right",
+    2.73
+   ],
+   [
+    "Chak No 155 GB",
+    "chak-one-hundred-fifty-five-gugera-branch",
+    2.42
+   ]
+  ],
+  "one_letter_variant_1km": [
+   [
+    "Sarfraz Colony",
+    "sartraz-colony",
+    0.85
+   ],
+   [
+    "Mansoora Abad",
+    "mansurabad",
+    0.13
+   ],
+   [
+    "Gulistan Colony No.02",
+    "osm-w287520136",
+    0.61
+   ],
+   [
+    "Chibban",
+    "chabban",
+    0.12
+   ],
+   [
+    "Gokhowal",
+    "chak-one-hundred-twenty-one-jhang-branch",
+    0.11
+   ],
+   [
+    "Raza Abad",
+    "razaabad-2",
+    0.41
+   ],
+   [
+    "Nowaban Wala",
+    "chak-two-hundred-twenty-two-rakh-branch",
+    0.34
+   ],
+   [
+    "Samnabad",
+    "samanabad-5",
+    0.45
+   ],
+   [
+    "Mohafiz Town",
+    "muhafiz-town",
+    0.57
+   ],
+   [
+    "Gulberg Town",
+    "gulbarg-town",
+    0.43
+   ],
+   [
+    "Korang Town",
+    "kurang-town",
+    0.46
+   ],
+   [
+    "Dhoke Hassu",
+    "dhok-hassu",
+    0.15
+   ],
+   [
+    "Meharabad",
+    "mehrabad-5",
+    0.48
+   ],
+   [
+    "Dhoke Ratta",
+    "dhok-ratta-2",
+    0.16
+   ],
+   [
+    "Dhoke Mangtal",
+    "dhok-mangtal",
+    0.66
+   ],
+   [
+    "Askari 3",
+    "1-4",
+    0.86
+   ],
+   [
+    "Askari 4",
+    "1-4",
+    0.74
+   ],
+   [
+    "Bahria Town Phase 3",
+    "behria-town",
+    0.99
+   ],
+   [
+    "Fazal Town Phase 2",
+    "osm-n2642087227",
+    0.83
+   ],
+   [
+    "Ghauri Town Phase 4-B",
+    "ghauri-town-phase-4-a",
+    0.78
+   ],
+   [
+    "Ghauri Town Phase 5-B",
+    "ghauri-town-phase-4-b",
+    0.25
+   ],
+   [
+    "Ghauri Town Phase 5-A",
+    "ghauri-town-phase-4-a",
+    0.43
+   ],
+   [
+    "Ghauri Town Phase 3",
+    "ghauri-town-phase-1",
+    0.87
+   ],
+   [
+    "Ghauri Town Phase 5",
+    "ghauri-town-phase-2",
+    0.87
+   ],
+   [
+    "Ghauri Town Phase 2",
+    "ghauri-town-phase-1",
+    0.52
+   ],
+   [
+    "Fouji Colony",
+    "fauji-colony-2",
+    0.2
+   ],
+   [
+    "Dhoke Babu Irfan",
+    "dhok-babu-arfan",
+    0.5
+   ],
+   [
+    "Dhoke Ali Akbar",
+    "dhok-ali-akbar",
+    0.5
+   ],
+   [
+    "Dhoke Kashmirian",
+    "dhok-kashmirian-4",
+    0.78
+   ],
+   [
+    "Dhoke Jalaluddin",
+    "chak-jalal-uddin",
+    0.67
+   ],
+   [
+    "Dhoke Khillu Khan",
+    "dhok-khilu-khan",
+    0.26
+   ],
+   [
+    "Saidpur",
+    "saidpuri",
+    0.62
+   ],
+   [
+    "Dhoke Nur",
+    "dhok-nur",
+    0.05
+   ],
+   [
+    "Dhoke Najju",
+    "dhok-najju",
+    0.58
+   ],
+   [
+    "NUST Gate",
+    "osm-n13155069201",
+    0.19
+   ],
+   [
+    "Dhoke Gangal",
+    "dhok-gangal-2",
+    0.6
+   ],
+   [
+    "Askari 2",
+    "1-4",
+    0.54
+   ],
+   [
+    "Dhoke Hassu North",
+    "dhok-hassu",
+    0.96
+   ],
+   [
+    "Sing Pura",
+    "singhpura-2",
+    0.91
+   ],
+   [
+    "Gawalmandi",
+    "gwalmandi",
+    0.82
+   ]
+  ]
+ },
+ "files": [
+  "city-arifwala.json",
+  "city-bahawalpur.json",
+  "city-burewala.json",
+  "city-faisalabad.json",
+  "city-gujranwala.json",
+  "city-islamabad.json",
+  "city-jhang.json",
+  "city-kamalia.json",
+  "city-khanewal.json",
+  "city-lahore.json",
+  "city-mian-channu.json",
+  "city-multan.json",
+  "city-okara.json",
+  "city-pakpattan.json",
+  "city-rawalpindi.json",
+  "city-sahiwal.json",
+  "city-toba-tek-singh.json",
+  "city-vehari.json",
+  "near-29.8-71.85.json",
+  "near-29.8-72.1.json",
+  "near-29.8-72.35.json",
+  "near-29.8-72.6.json",
+  "near-29.8-72.85.json",
+  "near-29.8-73.1.json",
+  "near-29.8-73.35.json",
+  "near-30.05-71.85.json",
+  "near-30.05-72.1.json",
+  "near-30.05-72.35.json",
+  "near-30.05-72.6.json",
+  "near-30.05-72.85.json",
+  "near-30.05-73.1.json",
+  "near-30.05-73.35.json",
+  "near-30.3-71.85.json",
+  "near-30.3-72.1.json",
+  "near-30.3-72.35.json",
+  "near-30.3-72.6.json",
+  "near-30.3-72.85.json",
+  "near-30.3-73.1.json",
+  "near-30.3-73.35.json",
+  "near-30.55-71.85.json",
+  "near-30.55-72.1.json",
+  "near-30.55-72.35.json",
+  "near-30.55-72.6.json",
+  "near-30.55-72.85.json",
+  "near-30.55-73.1-q0.json",
+  "near-30.55-73.1-q1.json",
+  "near-30.55-73.1-q2.json",
+  "near-30.55-73.1-q3.json",
+  "near-30.55-73.35.json",
+  "near-30.8-71.85.json",
+  "near-30.8-72.1.json",
+  "near-30.8-72.35.json",
+  "near-30.8-72.6.json",
+  "near-30.8-72.85.json",
+  "near-30.8-73.1.json",
+  "near-30.8-73.35.json",
+  "near-31.05-71.85.json",
+  "near-31.05-72.1.json",
+  "near-31.05-72.35.json",
+  "near-31.05-72.6.json",
+  "near-31.05-72.85.json",
+  "near-31.05-73.1.json",
+  "near-31.05-73.35.json",
+  "soc-faisalabad.json",
+  "soc-islamabad.json",
+  "soc-lahore-nominatim.json",
+  "soc-lahore-q1.json",
+  "soc-lahore-q2.json",
+  "soc-lahore-q3.json",
+  "soc-rawalpindi.json"
+ ]
+}

@@ -1,0 +1,160 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:09:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 230562257,
+  "center": {
+    "lat": 33.5763210,
+    "lon": 73.0568597
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Askari Apparments"
+  }
+},
+{
+  "type": "way",
+  "id": 899513495,
+  "center": {
+    "lat": 33.5532500,
+    "lon": 73.1143391
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 3"
+  }
+},
+{
+  "type": "way",
+  "id": 899515464,
+  "center": {
+    "lat": 33.5684326,
+    "lon": 73.1164913
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 1"
+  }
+},
+{
+  "type": "way",
+  "id": 899518356,
+  "center": {
+    "lat": 33.5581162,
+    "lon": 73.1190831
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 2"
+  }
+},
+{
+  "type": "way",
+  "id": 899717420,
+  "center": {
+    "lat": 33.5489418,
+    "lon": 73.1304192
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 4"
+  }
+},
+{
+  "type": "way",
+  "id": 899749971,
+  "center": {
+    "lat": 33.5558217,
+    "lon": 73.1374068
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 6"
+  }
+},
+{
+  "type": "way",
+  "id": 899750866,
+  "center": {
+    "lat": 33.5553368,
+    "lon": 73.1307755
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 5"
+  }
+},
+{
+  "type": "way",
+  "id": 1025430438,
+  "center": {
+    "lat": 33.5805186,
+    "lon": 72.9746905
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Defense Housing Scheme Chakra",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1293397194,
+  "center": {
+    "lat": 33.5522503,
+    "lon": 73.1392292
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:street": "Central Avenue",
+    "building": "apartments",
+    "building:levels": "2",
+    "landuse": "residential",
+    "name": "Bahria Heights 2",
+    "nohousenumber": "yes",
+    "operator": "Bahria Town",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1293397196,
+  "center": {
+    "lat": 33.5514937,
+    "lon": 73.1390495
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "6",
+    "landuse": "residential",
+    "name": "Bahria Heights 2 Extension",
+    "nohousenumber": "yes",
+    "operator": "Bahria Town",
+    "residential": "apartments",
+    "roof:levels": "1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1298545883,
+  "center": {
+    "lat": 33.6081656,
+    "lon": 72.8736662
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Faisal Town Phase 1 - F18",
+    "place": "suburb"
+  }
+}
+
+  ]
+}

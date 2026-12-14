@@ -1,0 +1,505 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:49:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2510742844,
+  "lat": 30.9430927,
+  "lon": 73.0020006,
+  "tags": {
+    "name": "رحمے شاہ",
+    "name:en": "Rahme Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2511771750,
+  "lat": 30.9240871,
+  "lon": 73.0324219,
+  "tags": {
+    "name": "Chak 398 GB Keralianwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2511771756,
+  "lat": 30.9563462,
+  "lon": 72.9024592,
+  "tags": {
+    "name": "Chak 481 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2543013743,
+  "lat": 31.0478512,
+  "lon": 72.8512353,
+  "tags": {
+    "alt_name:en": "Chak 221 GB",
+    "alt_name:ur": "چک 221 گ ب",
+    "name": "ننگلی",
+    "name:en": "Nangli",
+    "name:ur": "ننگلی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4464854334,
+  "lat": 30.8751426,
+  "lon": 73.0501590,
+  "tags": {
+    "name": "Chak 617 GB Kakkeke Wattu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4464854344,
+  "lat": 30.8827484,
+  "lon": 73.0439148,
+  "tags": {
+    "name": "Chak 614 GB Baig",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4464854354,
+  "lat": 30.8525608,
+  "lon": 73.0299244,
+  "tags": {
+    "name": "Chak 619 GB Junian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4464854355,
+  "lat": 30.8774764,
+  "lon": 73.0245354,
+  "tags": {
+    "name": "Nur Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4464854357,
+  "lat": 30.8577186,
+  "lon": 73.0312548,
+  "tags": {
+    "name": "Tayyaba",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4464854363,
+  "lat": 30.8832456,
+  "lon": 73.0637739,
+  "tags": {
+    "name": "Chak 613 GB Kot Saman",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4464854424,
+  "lat": 30.8889818,
+  "lon": 73.0854033,
+  "tags": {
+    "name": "Chak 612 GB Muhabbat",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4464854441,
+  "lat": 30.8614394,
+  "lon": 73.0300317,
+  "tags": {
+    "name": "Garh Fateh Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7899137045,
+  "lat": 30.8233326,
+  "lon": 72.9225376,
+  "tags": {
+    "name": "Killianwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11090339444,
+  "lat": 30.9272788,
+  "lon": 72.9589142,
+  "tags": {
+    "alt_name:en": "Chak 541 GB",
+    "alt_name:ur": "چک 540 گ ب",
+    "name": "کنجوانی",
+    "name:en": "Kanjwani",
+    "name:hi": "कंजवानी",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566027,
+  "lat": 31.0434861,
+  "lon": 72.9741274,
+  "tags": {
+    "alt_name:en": "Chak 471 GB",
+    "alt_name:ur": "چک 471 گ ب",
+    "name": "رام سنگھ والہ",
+    "name:en": "Ram Singh Wala",
+    "name:ur": "رام سنگھ والہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566028,
+  "lat": 31.0353353,
+  "lon": 72.9544579,
+  "tags": {
+    "alt_name:en": "Chak 470 GB",
+    "alt_name:ur": "چک 470 گ ب",
+    "name": "توتیانوالہ",
+    "name:en": "Tutianwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566029,
+  "lat": 31.0313026,
+  "lon": 72.9232155,
+  "tags": {
+    "alt_name:en": "Chak 469 GB",
+    "alt_name:ur": "چک 469 گ ب",
+    "name": "گِنوال",
+    "name:en": "Ginwal",
+    "name:ur": "گِنوال",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566030,
+  "lat": 31.0147185,
+  "lon": 72.9327577,
+  "tags": {
+    "alt_name:en": "Chak 473 GB",
+    "alt_name:ur": "چک 473 گ ب",
+    "name": "باجوپور",
+    "name:en": "Bajupur",
+    "name:ur": "باجوپور",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566031,
+  "lat": 31.0066064,
+  "lon": 72.9437187,
+  "tags": {
+    "name": "چک 472 گ ب",
+    "name:en": "Chak 472 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566040,
+  "lat": 31.0163897,
+  "lon": 72.8988029,
+  "tags": {
+    "alt_name:en": "Chak 474 GB",
+    "alt_name:ur": "چک 474 گ ب",
+    "name": "پٹیالہ",
+    "name:en": "Patiala",
+    "name:ur": "پٹیالہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566053,
+  "lat": 30.9977044,
+  "lon": 72.8858578,
+  "tags": {
+    "name": "چک 475 گ ب",
+    "name:en": "Chak 475 GB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566054,
+  "lat": 31.0169524,
+  "lon": 72.8623915,
+  "tags": {
+    "alt_name:en": "Chak 217 GB",
+    "alt_name:ur": "چک 217 گ ب",
+    "name": "گجر پنڈ",
+    "name:en": "Gujjar Pind",
+    "name:ur": "گجر پنڈ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566055,
+  "lat": 31.0321966,
+  "lon": 72.8694927,
+  "tags": {
+    "alt_name:en": "Chak 218 GB",
+    "alt_name:ur": "چک 218 گ ب",
+    "name": "وینس",
+    "name:en": "Wains",
+    "name:ur": "وینس",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12265566057,
+  "lat": 31.0460332,
+  "lon": 72.8860741,
+  "tags": {
+    "alt_name:en": "Chak 219 GB",
+    "alt_name:ur": "چک 219 گ ب",
+    "name": "بھلپور",
+    "name:en": "Bhulpur",
+    "name:ur": "بھلپور",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13173816163,
+  "lat": 31.0212368,
+  "lon": 73.0173022,
+  "tags": {
+    "alt_name:en": "Chak 443 GB",
+    "alt_name:ur": "چک 443گ ب",
+    "name": "واڑآئچاں",
+    "name:en": "Warraichan",
+    "name:ur": "واڑآئچاں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766130,
+  "lat": 30.9443323,
+  "lon": 72.9467017,
+  "tags": {
+    "alt_name:en": "Chak 540 GB",
+    "alt_name:ur": "چک 540 گ ب",
+    "name": "سراواں",
+    "name:en": "Sarawan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766132,
+  "lat": 30.9603637,
+  "lon": 72.9514063,
+  "tags": {
+    "alt_name:en": "Chak 453 GB",
+    "alt_name:ur": "چک 453 گ ب",
+    "name": "اکّانوالی",
+    "name:en": "Akanwali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766133,
+  "lat": 30.9701378,
+  "lon": 72.9690638,
+  "tags": {
+    "alt_name:en": "Chak 448 GB",
+    "alt_name:ur": "چک 448 گ ب",
+    "name": "لشاراں",
+    "name:en": "Lisharan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766134,
+  "lat": 30.9865820,
+  "lon": 72.9602110,
+  "tags": {
+    "alt_name:en": "Chak 447 GB",
+    "alt_name:ur": "چک 447 گ ب",
+    "name": "کمبانوانوالہ",
+    "name:en": "Kambanwanwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766135,
+  "lat": 30.9950700,
+  "lon": 72.9777134,
+  "tags": {
+    "alt_name:en": "Chak 446 GB",
+    "alt_name:ur": "چک 446 گ ب",
+    "name": "ککے والا",
+    "name:en": "Kakewala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766136,
+  "lat": 31.0041373,
+  "lon": 73.0010348,
+  "tags": {
+    "alt_name:en": "Chak 449 GB",
+    "alt_name:ur": "چک 449 گ ب",
+    "name": "گجر بستی",
+    "name:en": "Gujjar Basti",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766137,
+  "lat": 31.0287440,
+  "lon": 73.0357463,
+  "tags": {
+    "alt_name:en": "Chak 441 GB",
+    "alt_name:ur": "چک 441 گ ب",
+    "name": "سادھا والہ",
+    "name:en": "Sadhawala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766138,
+  "lat": 31.0104394,
+  "lon": 73.0665559,
+  "tags": {
+    "alt_name:en": "Chak 392 GB",
+    "alt_name:ur": "چک 392 گ ب",
+    "name": "جیالیکا",
+    "name:en": "Jialika",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766141,
+  "lat": 31.0088068,
+  "lon": 73.0407013,
+  "tags": {
+    "alt_name:en": "Chak 394 GB",
+    "alt_name:ur": "چک 394 گ ب",
+    "name": "جھوک بیگ",
+    "name:en": "Jhok Baig",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766142,
+  "lat": 30.9871519,
+  "lon": 73.0413082,
+  "tags": {
+    "alt_name:en": "Chak 395 GB",
+    "alt_name:ur": "چک 395 گ ب",
+    "name": "پلی والا",
+    "name:en": "Palliwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766143,
+  "lat": 30.9793249,
+  "lon": 73.0211764,
+  "tags": {
+    "alt_name:en": "Chak 396 GB",
+    "alt_name:ur": "چک 396 گ ب",
+    "name": "رداں والی",
+    "name:en": "Radanwali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13327766144,
+  "lat": 30.9735096,
+  "lon": 72.9901421,
+  "tags": {
+    "alt_name:en": "Chak 451 GB",
+    "alt_name:ur": "چک 451 گ ب",
+    "name": "روپڑیاں",
+    "name:en": "Roparian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13597273503,
+  "lat": 31.0251101,
+  "lon": 72.9926547,
+  "tags": {
+    "alt_name:en": "Chak 444 GB",
+    "alt_name:ur": "چک 444 گ ب",
+    "name": "پھلہ",
+    "name:en": "Phulla",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 942750023,
+  "center": {
+    "lat": 30.9380545,
+    "lon": 72.8631699
+  },
+  "tags": {
+    "name": "Chak 482 GB Jagranwan",
+    "name:ur": "چک 482 گ ب جگرانواں",
+    "place": "village",
+    "website": "https://www.facebook.com/pages/category/Community/Chak-482-GB-Jagranwan-161702680563620/"
+  }
+},
+{
+  "type": "way",
+  "id": 942755561,
+  "center": {
+    "lat": 30.9231505,
+    "lon": 72.8466674
+  },
+  "tags": {
+    "name": "Zafar Chowk",
+    "name:en": "Zafar Chowk",
+    "name:ur": "ظفر چوک",
+    "place": "village"
+  }
+}
+
+  ]
+}

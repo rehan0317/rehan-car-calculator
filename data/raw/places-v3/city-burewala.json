@@ -1,0 +1,29 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:58:43Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3137619051,
+  "lat": 30.1553358,
+  "lon": 72.6815187,
+  "tags": {
+    "alt_name:en": "Burewala",
+    "name": "منڈی بُورے والا",
+    "name:en": "Mandi Burewala",
+    "name:ur": "منڈی بُورے والا",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "MBWL",
+    "wikidata": "Q18516328",
+    "wikipedia": "en:Mandi Burewala railway station"
+  }
+}
+
+  ]
+}

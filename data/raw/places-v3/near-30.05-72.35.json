@@ -1,0 +1,54 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:39:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4319354494,
+  "lat": 30.1853350,
+  "lon": 72.4378439,
+  "tags": {
+    "name": "Mian Pakhi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10744414619,
+  "lat": 30.0559929,
+  "lon": 72.5242754,
+  "tags": {
+    "name": "Chak 573 E/B",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 680681312,
+  "center": {
+    "lat": 30.0484482,
+    "lon": 72.3523013
+  },
+  "tags": {
+    "description": "Vehari also spelled Vihari (Urdu: وِہاڑی ‎), is a city about 100 km (62 mi) from the historical city of Multan and is the headquarters of Vehari District in the Punjab province of Pakistan. It is at the Multan Delhi Road constructed by Indian Muslim Emper",
+    "ele": "135",
+    "name": "وہاڑی",
+    "name:ar": "وهاري",
+    "name:en": "Vehari",
+    "name:fa": "وهاری",
+    "name:hi": "वेहाड़ी",
+    "name:ur": "وہاڑی",
+    "place": "city",
+    "population": "145464",
+    "wikidata": "Q1251249",
+    "wikipedia": "en:Vehari"
+  }
+}
+
+  ]
+}

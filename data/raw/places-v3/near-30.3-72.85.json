@@ -1,0 +1,282 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:42:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2499646043,
+  "lat": 30.4291343,
+  "lon": 73.0446320,
+  "tags": {
+    "name": "کمیر",
+    "name:en": "Kamir",
+    "name:hi": "कमीर",
+    "name:ml": "കമീർ",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 2509644448,
+  "lat": 30.3042308,
+  "lon": 73.0959216,
+  "tags": {
+    "name": "Ashiyana City",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509652833,
+  "lat": 30.3083532,
+  "lon": 73.0693649,
+  "tags": {
+    "name": "Chak 59EB",
+    "place": "village",
+    "wikidata": "Q5068235"
+  }
+},
+{
+  "type": "node",
+  "id": 2509656824,
+  "lat": 30.3146649,
+  "lon": 73.0418485,
+  "tags": {
+    "name": "Chak 145EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509678484,
+  "lat": 30.3422368,
+  "lon": 73.0377990,
+  "tags": {
+    "name": "Chak 149EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509679410,
+  "lat": 30.3003940,
+  "lon": 73.0361239,
+  "tags": {
+    "name": "Chak 147EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509684861,
+  "lat": 30.4023551,
+  "lon": 73.0348528,
+  "tags": {
+    "name": "Chak 138EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509686253,
+  "lat": 30.4172675,
+  "lon": 73.0509088,
+  "tags": {
+    "name": "Chak 26EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509689971,
+  "lat": 30.3844340,
+  "lon": 73.0283515,
+  "tags": {
+    "name": "Chak 142EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509698109,
+  "lat": 30.4960085,
+  "lon": 73.0541554,
+  "tags": {
+    "name": "Adda Shabeel",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509698112,
+  "lat": 30.5423069,
+  "lon": 73.0674267,
+  "tags": {
+    "name": "Ada Shreenwala mor",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510043442,
+  "lat": 30.3531656,
+  "lon": 73.0067126,
+  "tags": {
+    "name": "Chak 339EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510043447,
+  "lat": 30.3724743,
+  "lon": 73.0444685,
+  "tags": {
+    "name": "Chak 34EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510046459,
+  "lat": 30.3655174,
+  "lon": 73.0288299,
+  "tags": {
+    "name": "Dilowala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510078633,
+  "lat": 30.5362736,
+  "lon": 73.0308126,
+  "tags": {
+    "name": "Chak 126/9L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510080709,
+  "lat": 30.5078698,
+  "lon": 73.0106764,
+  "tags": {
+    "name": "Chak 128/9L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2936475749,
+  "lat": 30.5159462,
+  "lon": 72.9641875,
+  "tags": {
+    "name": "Chak 141/9L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2936476275,
+  "lat": 30.4980505,
+  "lon": 72.9849585,
+  "tags": {
+    "name": "Chak 143/9L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3064354809,
+  "lat": 30.4777667,
+  "lon": 73.0556132,
+  "tags": {
+    "name": "chak 118-9L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357980,
+  "lat": 30.3862327,
+  "lon": 73.0885909,
+  "tags": {
+    "name": "Chak Kudpura",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357983,
+  "lat": 30.3697944,
+  "lon": 73.0772612,
+  "tags": {
+    "name": "Chak 32EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357987,
+  "lat": 30.4104410,
+  "lon": 73.0793211,
+  "tags": {
+    "name": "Chak 28EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357988,
+  "lat": 30.3857885,
+  "lon": 73.0712531,
+  "tags": {
+    "name": "Chak 30EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830538775,
+  "lat": 30.4585659,
+  "lon": 73.0969487,
+  "tags": {
+    "name": "چک 102 ڈی",
+    "name:en": "Chak 102 D",
+    "name:ur": "چک 102 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830538776,
+  "lat": 30.4690256,
+  "lon": 73.0917402,
+  "tags": {
+    "name": "چک 99 ڈی",
+    "name:en": "Chak 99 D",
+    "name:ur": "چک 99 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830538785,
+  "lat": 30.4485938,
+  "lon": 73.0877140,
+  "tags": {
+    "name": "چک 103 ڈی",
+    "name:en": "Chak 103 D",
+    "name:ur": "چک 103 ڈی",
+    "place": "village"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:50:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2543071883,
+  "lat": 31.0104513,
+  "lon": 73.1159359,
+  "tags": {
+    "name": "Jhok Jalla",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2543382063,
+  "lat": 30.9713771,
+  "lon": 73.1861214,
+  "tags": {
+    "name": "Chak 607 GB Khichian Johiyan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2543561810,
+  "lat": 30.9776289,
+  "lon": 73.1467222,
+  "tags": {
+    "name": "Chak 407 GB Jhok Bakhtawar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3176110432,
+  "lat": 30.8968765,
+  "lon": 73.2865014,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:postcode": "56301",
+    "addr:street": "Sahiwal-Bangla Gugera Road",
+    "name": "موضع اکبر",
+    "name:ar": "موضع أكبر",
+    "name:en": "Mouza Akbar",
+    "name:ur": "موضع اکبر",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5409415661,
+  "lat": 30.8761933,
+  "lon": 73.3200249,
+  "tags": {
+    "name": "42 GD چک",
+    "name:en": "Chak 42 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5409415662,
+  "lat": 30.8876174,
+  "lon": 73.3285647,
+  "tags": {
+    "name": "Chak 41/GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5409415663,
+  "lat": 30.8545139,
+  "lon": 73.3248693,
+  "tags": {
+    "name": "43 GD چک",
+    "name:en": "Chak 43 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5409487312,
+  "lat": 30.8700823,
+  "lon": 73.3472370,
+  "tags": {
+    "name": "Gashkori Mahir",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5409487314,
+  "lat": 30.9552785,
+  "lon": 73.3298277,
+  "tags": {
+    "name": "بنگلہ گوگیرہ",
+    "name:en": "Gogera",
+    "name:hi": "गोगेरा",
+    "name:ur": "بنگلہ گوگیرہ",
+    "place": "town",
+    "wikidata": "Q5577346"
+  }
+},
+{
+  "type": "node",
+  "id": 5417671615,
+  "lat": 30.8693052,
+  "lon": 73.2788103,
+  "tags": {
+    "name": "برج جیوے خان",
+    "name:en": "Burj Jeeway Khan",
+    "name:ur": "برج جیوے خان",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417691687,
+  "lat": 30.9032301,
+  "lon": 73.2423084,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:postcode": "56300",
+    "addr:street": "Bhojian Road",
+    "name": "موضع بھوجیاں",
+    "name:en": "Mouza Bhojian",
+    "name:ur": "موضع بھوجیاں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417691688,
+  "lat": 30.9536122,
+  "lon": 73.2857247,
+  "tags": {
+    "name": "فتح پور",
+    "name:en": "Fatehpur",
+    "name:ur": "فتح پور",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417819597,
+  "lat": 30.8970947,
+  "lon": 73.2711453,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:street": "Thatta Chastyan",
+    "name": "ٹھٹہ چستیاں",
+    "name:en": "Thatta Chishtian",
+    "name:ur": "ٹھٹہ چستیاں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417819598,
+  "lat": 30.8957676,
+  "lon": 73.2643965,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:postcode": "56300",
+    "addr:street": "Thatta Anayatke",
+    "name": "ٹھٹہ گھار کا",
+    "name:en": "Thatta Ghaar Ka",
+    "name:ur": "ٹھٹہ گھار کا",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417819599,
+  "lat": 30.8973880,
+  "lon": 73.2579377,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:street": "Thatta Anayatke",
+    "name": "ٹھٹہ سعید کا",
+    "name:en": "Thatta Saeed Ka",
+    "name:ur": "ٹھٹہ سعید کا",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417819600,
+  "lat": 30.8915878,
+  "lon": 73.2587746,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:street": "Thatta Anayatke",
+    "name": "ٹھٹہ حسین کا",
+    "name:en": "Thatta Hussain Ka",
+    "name:ur": "ٹھٹہ حسین کا",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417819601,
+  "lat": 30.8789557,
+  "lon": 73.2870936,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:street": "Baag Rd",
+    "name": "آبادی گجراں",
+    "name:en": "Abaadi Gujjran",
+    "name:ur": "آبادی گجراں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417819602,
+  "lat": 30.8923286,
+  "lon": 73.3032375,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:street": "Akbar Road",
+    "name": "آبادی کھوکھراں",
+    "name:en": "Abaadi Khokharan",
+    "name:ur": "آبادی کھوکھراں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417824430,
+  "lat": 30.9465097,
+  "lon": 73.2703069,
+  "tags": {
+    "name": "ٹھٹہ حماند کی",
+    "name:en": "Thatta Hamand Ki",
+    "name:ur": "ٹھٹہ حماند کی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417824431,
+  "lat": 30.9304792,
+  "lon": 73.2610586,
+  "tags": {
+    "name": "ٹھٹہ شیریں",
+    "name:en": "Thatta Shahrin",
+    "name:ur": "ٹھٹہ شیریں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417824432,
+  "lat": 30.9207234,
+  "lon": 73.2630113,
+  "tags": {
+    "name": "ٹھٹہ طاہر کا",
+    "name:en": "Thatta Tahir Ka",
+    "name:ur": "ٹھٹہ طاہر کا",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417831664,
+  "lat": 30.9085181,
+  "lon": 73.2564881,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:street": "Waan Mir Ki",
+    "name": "واں محبت کی",
+    "name:en": "Waan Mohabbat Ki",
+    "name:ur": "واں محبت کی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417831665,
+  "lat": 30.9157531,
+  "lon": 73.2553938,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:street": "Waan Mir Ki",
+    "name": "واں میر کی",
+    "name:en": "Waan Mir Ki",
+    "name:ur": "واں میر کی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417834436,
+  "lat": 30.8773456,
+  "lon": 73.3002325,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:street": "Baag Rd",
+    "name": "کورٹ فاضل مدوکے",
+    "name:en": "Cort Fazal Madokey",
+    "name:ur": "کورٹ فاضل مدوکے",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417834437,
+  "lat": 30.8956682,
+  "lon": 73.2796761,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:street": "Thatta Juniaanya",
+    "name": "ٹھٹہ جونیاں",
+    "name:en": "Thatta Juniaanya",
+    "name:ur": "ٹھٹہ جونیاں,",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417840501,
+  "lat": 30.9187470,
+  "lon": 73.3245471,
+  "tags": {
+    "name": "واں گھار کی",
+    "name:en": "Waan Ghaar Ki",
+    "name:ur": "واں گھار کی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417961461,
+  "lat": 30.9228010,
+  "lon": 73.3123737,
+  "tags": {
+    "name": "ٹھٹہ علاول کے",
+    "name:en": "Thatta Allawal Key",
+    "name:ur": "ٹھٹہ علاول کے",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417961485,
+  "lat": 30.8583675,
+  "lon": 73.3423521,
+  "tags": {
+    "name": "44 GD چک",
+    "name:en": "Chak 44 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5419612567,
+  "lat": 30.8878486,
+  "lon": 73.2604238,
+  "tags": {
+    "addr:city": "Mouza Akbar",
+    "addr:postcode": "56300",
+    "addr:street": "Thatta Anayatke",
+    "name": "آبادی کھوکھراں",
+    "name:en": "Abaadi Khokharan",
+    "name:ur": "آبادی کھوکھراں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5438812384,
+  "lat": 30.8321109,
+  "lon": 73.1953631,
+  "tags": {
+    "name": "نورشاہ",
+    "name:en": "Noor Shah",
+    "name:ur": "نورشاہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8487444643,
+  "lat": 31.0321973,
+  "lon": 73.1330041,
+  "tags": {
+    "name": "تاندلیانوالہ‎",
+    "name:ar": "تاندليانوالا",
+    "name:en": "Tandlianwala",
+    "name:fa": "تاندلیان‌والا",
+    "name:hi": "तांदलियांवाला",
+    "name:ml": "താന്ദ്ലിയാൻവാല",
+    "name:pnb": "تاندلیانوالہ",
+    "name:ur": "تاندلیانوالہ",
+    "place": "city",
+    "population": "47576",
+    "wikidata": "Q3695292",
+    "wikipedia": "en:Tandlianwala"
+  }
+},
+{
+  "type": "node",
+  "id": 9244503975,
+  "lat": 30.9656330,
+  "lon": 73.3054547,
+  "tags": {
+    "name": "گوگیرہ خاص",
+    "name:en": "Gogera Khas",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244503986,
+  "lat": 30.9470221,
+  "lon": 73.2459557,
+  "tags": {
+    "name": "ٹھٹہ بیگ",
+    "name:en": "Thatta Baig",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058744,
+  "lat": 30.9666923,
+  "lon": 73.3347923,
+  "tags": {
+    "name": "اراضی شنکر داس",
+    "name:en": "Arazi Shankar Das",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11648435566,
+  "lat": 31.0350415,
+  "lon": 73.1617348,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11648435567,
+  "lat": 31.0488377,
+  "lon": 73.1545057,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 548797722,
+  "center": {
+    "lat": 30.9497123,
+    "lon": 73.3287514
+  },
+  "tags": {
+    "addr:city": "Bangla Gogera",
+    "addr:street": "Faisalabad okara Road",
+    "name": "بنگلہ گوگیرہ",
+    "name:en": "Bangla Gogera",
+    "name:ur": "بنگلہ گوگیرہ",
+    "place": "city"
+  }
+}
+
+  ]
+}

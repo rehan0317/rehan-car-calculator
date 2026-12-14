@@ -1,0 +1,268 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:40:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 281399301,
+  "lat": 30.1588005,
+  "lon": 72.6796973,
+  "tags": {
+    "alt_name:ur": "بورے والہ",
+    "is_in": "Vehari District, Punjab, Pakistan",
+    "name": "بورے والا",
+    "name:ar": "بوريوالا",
+    "name:en": "Burewala",
+    "name:fa": "بوریوالا",
+    "name:hi": "बुरेवाला",
+    "name:ja": "ブレワラ",
+    "name:kn": "ಬುರೆವಾಲ",
+    "name:ml": "ബുരെവാല",
+    "name:pnb": "بورے والا",
+    "name:ur": "بورے والا",
+    "place": "city",
+    "population": "231797",
+    "wikidata": "Q1250083"
+  }
+},
+{
+  "type": "node",
+  "id": 2499647656,
+  "lat": 30.2220327,
+  "lon": 72.8249242,
+  "tags": {
+    "name": "گگو‎",
+    "name:en": "Gaggoo",
+    "name:hi": "गग्गू",
+    "name:ml": "ഗഗ്ഗോ",
+    "place": "town",
+    "wikidata": "Q5516864"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841054,
+  "lat": 30.1550778,
+  "lon": 72.7260068,
+  "tags": {
+    "name": "Chak 261 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841055,
+  "lat": 30.1479254,
+  "lon": 72.7439193,
+  "tags": {
+    "name": "Chak 263 EB Laran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841056,
+  "lat": 30.1639140,
+  "lon": 72.7565042,
+  "tags": {
+    "name": "CHAK 257 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841057,
+  "lat": 30.1474940,
+  "lon": 72.7644865,
+  "tags": {
+    "name": "Chak 265 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841058,
+  "lat": 30.1427762,
+  "lon": 72.7882723,
+  "tags": {
+    "name": "Chak 269 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841059,
+  "lat": 30.1260464,
+  "lon": 72.7950315,
+  "tags": {
+    "name": "Chak 299 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841060,
+  "lat": 30.1578194,
+  "lon": 72.7952889,
+  "tags": {
+    "name": "Chak 267 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841061,
+  "lat": 30.1748637,
+  "lon": 72.7664820,
+  "tags": {
+    "name": "Chak 255 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841062,
+  "lat": 30.1736732,
+  "lon": 72.8161094,
+  "tags": {
+    "name": "چک 251 ای بی",
+    "name:en": "Chak 251 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841063,
+  "lat": 30.1946358,
+  "lon": 72.8154936,
+  "tags": {
+    "name": "Chak 249 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841064,
+  "lat": 30.2001602,
+  "lon": 72.8328640,
+  "tags": {
+    "name": "Chak 247 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512841065,
+  "lat": 30.2188234,
+  "lon": 72.8448406,
+  "tags": {
+    "name": "Chak 2225 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965570,
+  "lat": 30.1561694,
+  "lon": 72.8398778,
+  "tags": {
+    "name": "چک 271 ای بی",
+    "name:en": "Chak 271 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965574,
+  "lat": 30.1238066,
+  "lon": 72.8351785,
+  "tags": {
+    "name": "چک 289 ای بی",
+    "name:en": "Chak 289 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965575,
+  "lat": 30.1346077,
+  "lon": 72.8161241,
+  "tags": {
+    "name": "چک 287 ای بی",
+    "name:en": "Chak 287 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965576,
+  "lat": 30.1428841,
+  "lon": 72.8265526,
+  "tags": {
+    "name": "چک 285 ای بی",
+    "name:en": "Chak 285 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965585,
+  "lat": 30.1016624,
+  "lon": 72.8458001,
+  "tags": {
+    "name": "چک 291 ای بی",
+    "name:en": "Chak 291 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965609,
+  "lat": 30.0938197,
+  "lon": 72.8232274,
+  "tags": {
+    "name": "چک 295 ای بی",
+    "name:en": "Chak 295 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965610,
+  "lat": 30.0929470,
+  "lon": 72.8120942,
+  "tags": {
+    "name": "چک 297 ای بی",
+    "name:en": "Chak 297 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11512965611,
+  "lat": 30.0802427,
+  "lon": 72.8403009,
+  "tags": {
+    "name": "چک 293 ای بی",
+    "name:en": "Chak 293 EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11737423260,
+  "lat": 30.2761048,
+  "lon": 72.8186657,
+  "tags": {
+    "name": "Chak  367 EB",
+    "place": "village"
+  }
+}
+
+  ]
+}

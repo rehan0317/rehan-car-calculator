@@ -1,0 +1,911 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:50:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 251318194,
+  "lat": 30.8091281,
+  "lon": 73.4493301,
+  "tags": {
+    "capital": "5",
+    "is_in": "Pakistan, Punjab, Okara District",
+    "name": "اوکاڑہ",
+    "name:ar": "أوكارا",
+    "name:de": "Okara",
+    "name:en": "Okara",
+    "name:es": "Okara",
+    "name:et": "Okāra",
+    "name:eu": "Okara",
+    "name:fa": "اوکاره",
+    "name:fr": "Okara",
+    "name:hi": "ओकरा",
+    "name:ja": "オーカーラー",
+    "name:kn": "ಓಕರಾ",
+    "name:ml": "ഒക്കാഡ",
+    "name:ru": "Окара",
+    "name:sd": "اوڪاڙا",
+    "place": "city",
+    "population": "357935",
+    "source:population": "French Wikipedia",
+    "wikidata": "Q968211"
+  }
+},
+{
+  "type": "node",
+  "id": 2510742840,
+  "lat": 30.9296731,
+  "lon": 73.4019721,
+  "tags": {
+    "name": "بہادر نگر",
+    "name:en": "Bahadur Nagar",
+    "name:ur": "بہادر نگر",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510742842,
+  "lat": 30.9119830,
+  "lon": 73.3766949,
+  "tags": {
+    "alt_name": "Youngpur",
+    "name": "ینگ پور",
+    "name:en": "Young Pur",
+    "place": "village",
+    "population": "20000±",
+    "wikidata": "Q8058621",
+    "wikipedia": "en:Youngpur"
+  }
+},
+{
+  "type": "node",
+  "id": 2539798524,
+  "lat": 30.8258101,
+  "lon": 73.4892097,
+  "tags": {
+    "name": "56/2-L چک",
+    "name:en": "Chka 56/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2540023752,
+  "lat": 30.8260943,
+  "lon": 73.4722413,
+  "tags": {
+    "name": "Chak 1/4 L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5409415664,
+  "lat": 30.8900887,
+  "lon": 73.3828591,
+  "tags": {
+    "name": "23A GD چک",
+    "name:en": "Chak 23A GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5409415695,
+  "lat": 30.8910319,
+  "lon": 73.3787254,
+  "tags": {
+    "name": "39 GD چک",
+    "name:en": "Chak 39 GD",
+    "name:ur": "39 GD چک",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5409487313,
+  "lat": 30.8762943,
+  "lon": 73.3550510,
+  "tags": {
+    "name": "Gashkori Raajpot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5411690510,
+  "lat": 30.9037317,
+  "lon": 73.3509149,
+  "tags": {
+    "name": "40 GD چک",
+    "name:en": "Chak 40 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417961543,
+  "lat": 30.8271336,
+  "lon": 73.3766497,
+  "tags": {
+    "name": "Chak 40/3R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5417961544,
+  "lat": 30.8209976,
+  "lon": 73.3927430,
+  "tags": {
+    "name": "Chak 39/3R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 6683498686,
+  "lat": 30.9983914,
+  "lon": 73.5001207,
+  "tags": {
+    "name": "نول پلاث",
+    "name:en": "Naul Plot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 6808075986,
+  "lat": 30.8586362,
+  "lon": 73.3830945,
+  "tags": {
+    "name": "22 GD چک",
+    "name:en": "Chak 22 GD",
+    "name:ur": "22 GD چک",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 7396428951,
+  "lat": 30.8572735,
+  "lon": 73.5238656,
+  "tags": {
+    "description": "chak 24/2.r Okara Punjab, Pakistan",
+    "name": "24/2-R چک",
+    "name:en": "Chak 24/2-R",
+    "place": "village",
+    "population": "3916"
+  }
+},
+{
+  "type": "node",
+  "id": 9244372140,
+  "lat": 30.9163857,
+  "lon": 73.5135377,
+  "tags": {
+    "name": "ستگهره‎",
+    "name:en": "Satghara",
+    "name:hi": "सतघरा",
+    "name:ur": "ستگهره‎",
+    "place": "town",
+    "population": "4922"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417030,
+  "lat": 30.8916983,
+  "lon": 73.5003748,
+  "tags": {
+    "alt_name:en": "Chak 19/1.R",
+    "name": "مصطفے آباد",
+    "name:en": "Mustafabad",
+    "name:ur": "مصطفے آباد",
+    "place": "village",
+    "wikidata": "Q6943363",
+    "wikipedia": "en:Mustafabad, Punjab"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417034,
+  "lat": 30.8720998,
+  "lon": 73.4995499,
+  "tags": {
+    "alt_name:en": "Chak 25/2-R",
+    "name": "سنگوکا",
+    "name:en": "Sangoga",
+    "place": "village",
+    "population": "6374"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417054,
+  "lat": 30.8545923,
+  "lon": 73.5096447,
+  "tags": {
+    "name": "26/2-R چک",
+    "name:en": "Chak 26/2-R",
+    "place": "village",
+    "population": "2844"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417055,
+  "lat": 30.8382308,
+  "lon": 73.4924662,
+  "tags": {
+    "name": "27/2-R چک",
+    "name:en": "Chak 27/2-R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417056,
+  "lat": 30.8617785,
+  "lon": 73.4785552,
+  "tags": {
+    "name": "28/2-R چک",
+    "name:en": "Chak 28/2-R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417064,
+  "lat": 30.8507170,
+  "lon": 73.4659547,
+  "tags": {
+    "name": "34/2-R چک",
+    "name:en": "Chak 34/2-R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417065,
+  "lat": 30.8520754,
+  "lon": 73.4493745,
+  "tags": {
+    "name": "33/2-R چک",
+    "name:en": "Chak 33/2-R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417066,
+  "lat": 30.8551341,
+  "lon": 73.4393552,
+  "tags": {
+    "name": "38/2-R چک",
+    "name:en": "Chak 38/2-R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417083,
+  "lat": 30.8245291,
+  "lon": 73.5046304,
+  "tags": {
+    "name": "26/2-L چک",
+    "name:en": "Chak 26/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417084,
+  "lat": 30.8165765,
+  "lon": 73.4811406,
+  "tags": {
+    "name": "55/2-L چک",
+    "name:en": "Chak 55/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417085,
+  "lat": 30.8110182,
+  "lon": 73.5092379,
+  "tags": {
+    "name": "27/2-L چک",
+    "name:en": "Chak 27/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046084,
+  "lat": 30.9372258,
+  "lon": 73.4822717,
+  "tags": {
+    "name": "16 GD چک",
+    "name:en": "Chak 16 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046085,
+  "lat": 30.9476975,
+  "lon": 73.4553393,
+  "tags": {
+    "name": "جبوکہ چوک",
+    "name:en": "Jaboka Chowk",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046086,
+  "lat": 30.9610707,
+  "lon": 73.4517570,
+  "tags": {
+    "name": "جبوکہ",
+    "name:en": "Jaboka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046087,
+  "lat": 30.9263320,
+  "lon": 73.4526761,
+  "tags": {
+    "name": "17 GD چک",
+    "name:en": "Chak 17 GD",
+    "name:ur": "17 GD چک",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046088,
+  "lat": 30.9337896,
+  "lon": 73.4432697,
+  "tags": {
+    "name": "18 GD چک",
+    "name:en": "Chak 18 GD",
+    "name:ur": "18 GD چک",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046096,
+  "lat": 30.9450575,
+  "lon": 73.4278668,
+  "tags": {
+    "name": "25 GD چک",
+    "name:en": "Chak 25 GD",
+    "name:ur": "25 GD چک",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046099,
+  "lat": 30.9500598,
+  "lon": 73.4205381,
+  "tags": {
+    "name": "36A GD چک",
+    "name:en": "Chak 36A GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046100,
+  "lat": 30.8999298,
+  "lon": 73.4114974,
+  "tags": {
+    "name": "24 GD چک",
+    "name:en": "Chak 24 GD",
+    "name:ur": "24 GD چک",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046102,
+  "lat": 30.8849702,
+  "lon": 73.4023907,
+  "tags": {
+    "name": "20 GD چک",
+    "name:en": "Chak 20 GD",
+    "name:ur": "20 GD چک",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046103,
+  "lat": 30.8655415,
+  "lon": 73.4038001,
+  "tags": {
+    "name": "21 GD چک",
+    "name:en": "Chak 21 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046104,
+  "lat": 30.9191191,
+  "lon": 73.3621300,
+  "tags": {
+    "name": "35 GD چک",
+    "name:en": "Chak 35 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046114,
+  "lat": 30.9248087,
+  "lon": 73.3614408,
+  "tags": {
+    "name": "جکھڑ چوک",
+    "name:en": "Jakhar Chowk",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247046115,
+  "lat": 30.9268447,
+  "lon": 73.3513952,
+  "tags": {
+    "name": "34 GD چک",
+    "name:en": "Chak 34 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058727,
+  "lat": 30.9437505,
+  "lon": 73.3581621,
+  "tags": {
+    "name": "33 GD چک",
+    "name:en": "Chak 33 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058728,
+  "lat": 30.9411043,
+  "lon": 73.3748371,
+  "tags": {
+    "name": "دِلّے والا کھوہ",
+    "name:en": "Dillay Wala Khoh",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058736,
+  "lat": 30.9521462,
+  "lon": 73.3866939,
+  "tags": {
+    "name": "کوہ مبارک شاہ",
+    "name:en": "Koh Mubarak Shah",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058745,
+  "lat": 30.9728488,
+  "lon": 73.3688059,
+  "tags": {
+    "name": "31 GD چک",
+    "name:en": "Chak 31 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058785,
+  "lat": 30.9772657,
+  "lon": 73.3830740,
+  "tags": {
+    "name": "30 GD چک",
+    "name:en": "Chak 30 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058786,
+  "lat": 30.9743850,
+  "lon": 73.3967589,
+  "tags": {
+    "name": "بھلیکی واں",
+    "name:en": "Bhuleke Wan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058798,
+  "lat": 30.9892970,
+  "lon": 73.4130308,
+  "tags": {
+    "name": "مو‌ضع مردانی",
+    "name:en": "Mauza Mardani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058799,
+  "lat": 30.9896125,
+  "lon": 73.4359706,
+  "tags": {
+    "name": "ٹھٹھہ پہاڑ",
+    "name:en": "Thattha Pahar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058800,
+  "lat": 31.0029959,
+  "lon": 73.4238099,
+  "tags": {
+    "name": "مو‌ضع کاکو",
+    "name:en": "Moza Kaku",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058801,
+  "lat": 31.0257269,
+  "lon": 73.4299332,
+  "tags": {
+    "name": "بخشو",
+    "name:en": "Bakhshoo",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058802,
+  "lat": 30.9904293,
+  "lon": 73.4233539,
+  "tags": {
+    "name": "محل والا",
+    "name:en": "Mahal Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058803,
+  "lat": 31.0089019,
+  "lon": 73.4668738,
+  "tags": {
+    "name": "27 GD چک",
+    "name:en": "Chak 27 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058804,
+  "lat": 31.0040969,
+  "lon": 73.4879014,
+  "tags": {
+    "name": "13 GD چک",
+    "name:en": "Chak 13 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058805,
+  "lat": 30.9884813,
+  "lon": 73.4819932,
+  "tags": {
+    "name": "مو‌ضع محرک",
+    "name:en": "Mouza Meerak",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058806,
+  "lat": 30.9906710,
+  "lon": 73.3835626,
+  "tags": {
+    "name": "شیخو شریف",
+    "name:en": "Sheikhu Sharif",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058829,
+  "lat": 30.9831070,
+  "lon": 73.3619466,
+  "tags": {
+    "name": "غلام کے",
+    "name:en": "Ghulam Kay",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058834,
+  "lat": 31.0008202,
+  "lon": 73.3755874,
+  "tags": {
+    "name": "ٹھٹھہ غلام کا دھیروکا",
+    "name:en": "Thatta Ghulam ka Dhiroka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058835,
+  "lat": 31.0223990,
+  "lon": 73.3926391,
+  "tags": {
+    "name": "Bahale Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058884,
+  "lat": 31.0270648,
+  "lon": 73.4149118,
+  "tags": {
+    "name": "ڈیرہ حاجی لیاقت",
+    "name:en": "Dera Haji Liaqat",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058885,
+  "lat": 31.0455057,
+  "lon": 73.4113721,
+  "tags": {
+    "name": "چوک پیر علی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058931,
+  "lat": 31.0428089,
+  "lon": 73.4525860,
+  "tags": {
+    "name": "طارق آباد",
+    "name:en": "Tariqabad",
+    "name:ur": "طارق آباد",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058932,
+  "lat": 31.0327977,
+  "lon": 73.4528220,
+  "tags": {
+    "name": "Usmani Khooh",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058933,
+  "lat": 31.0243416,
+  "lon": 73.4621513,
+  "tags": {
+    "name": "Barungpur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058934,
+  "lat": 31.0346280,
+  "lon": 73.4683450,
+  "tags": {
+    "name": "کوٹ سلطان پور",
+    "name:en": "Kot Sultan Pur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058942,
+  "lat": 31.0386719,
+  "lon": 73.4864365,
+  "tags": {
+    "name": "بستی کیسہ",
+    "name:en": "Basti Kaisah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058943,
+  "lat": 31.0135652,
+  "lon": 73.5009604,
+  "tags": {
+    "name": "جو‏ئیہ",
+    "name:en": "Joyia",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058944,
+  "lat": 30.9893129,
+  "lon": 73.5049953,
+  "tags": {
+    "name": "فوجیاں",
+    "name:en": "Faujian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058945,
+  "lat": 30.9804943,
+  "lon": 73.5131896,
+  "tags": {
+    "name": "12 GD چک",
+    "name:en": "Chak 12 GD",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058947,
+  "lat": 30.9633672,
+  "lon": 73.5294785,
+  "tags": {
+    "name": "Budheywala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058952,
+  "lat": 31.0322821,
+  "lon": 73.5109944,
+  "tags": {
+    "name": "اُٹھوال جاگیر پرانا",
+    "name:en": "Athuwal Jagir Purana",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058953,
+  "lat": 31.0337701,
+  "lon": 73.5164401,
+  "tags": {
+    "name": "اُٹھوال جاگیر نیا",
+    "name:en": "Athuwal Jagi Naya",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058954,
+  "lat": 31.0397193,
+  "lon": 73.5228045,
+  "tags": {
+    "name": "Nawab Chakerke",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9247058955,
+  "lat": 31.0074291,
+  "lon": 73.5262984,
+  "tags": {
+    "name": "Gobian Wala",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 11004212900,
+  "lat": 30.8122944,
+  "lon": 73.4739420,
+  "tags": {
+    "name": "Jawad Avenue",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 11676360698,
+  "lat": 30.8306087,
+  "lon": 73.3971214,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 12242561723,
+  "lat": 30.8107931,
+  "lon": 73.4241031,
+  "tags": {
+    "name": "Model Cooperative Housing Society",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 12244425621,
+  "lat": 30.8301868,
+  "lon": 73.4654126,
+  "tags": {
+    "name": "Safari Villas Okara",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13125114139,
+  "lat": 30.9472699,
+  "lon": 73.4900231,
+  "tags": {
+    "ele": "170 m",
+    "is_in": "Okara;Punjab",
+    "name": "Chak 14 Gd Tehsildar",
+    "place": "village",
+    "population": "1000"
+  }
+},
+{
+  "type": "node",
+  "id": 13813352598,
+  "lat": 30.9541866,
+  "lon": 73.4732049,
+  "tags": {
+    "name": "Lahi Fazil Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1020429947,
+  "center": {
+    "lat": 30.8172503,
+    "lon": 73.4731197
+  },
+  "tags": {
+    "name": "Karmanwala Town",
+    "name:ur": "کرمانوالہ ٹائون",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

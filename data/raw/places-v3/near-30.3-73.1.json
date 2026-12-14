@@ -1,0 +1,674 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:43:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2509644430,
+  "lat": 30.3099259,
+  "lon": 73.1534195,
+  "tags": {
+    "name": "Chak 15EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509644432,
+  "lat": 30.3146088,
+  "lon": 73.1740381,
+  "tags": {
+    "name": "Chak 9EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509644434,
+  "lat": 30.3216787,
+  "lon": 73.1734545,
+  "tags": {
+    "name": "Chak 7EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509644437,
+  "lat": 30.3218722,
+  "lon": 73.1823648,
+  "tags": {
+    "name": "Chak 5EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509644440,
+  "lat": 30.3268127,
+  "lon": 73.1941843,
+  "tags": {
+    "name": "Mahmood Pur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509644442,
+  "lat": 30.3437005,
+  "lon": 73.1885187,
+  "tags": {
+    "name": "Chak 1EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509644443,
+  "lat": 30.3452804,
+  "lon": 73.1797017,
+  "tags": {
+    "name": "Rang Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509644444,
+  "lat": 30.3297226,
+  "lon": 73.1529707,
+  "tags": {
+    "name": "Jevan Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2509644445,
+  "lat": 30.3067722,
+  "lon": 73.1147095,
+  "tags": {
+    "name": "Chak 17EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510000510,
+  "lat": 30.3207601,
+  "lon": 73.1036668,
+  "tags": {
+    "name": "Chak 57EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510022119,
+  "lat": 30.3316359,
+  "lon": 73.1117181,
+  "tags": {
+    "name": "Chak 53EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510022120,
+  "lat": 30.3372367,
+  "lon": 73.1253316,
+  "tags": {
+    "name": "Chak 51EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510022121,
+  "lat": 30.3479630,
+  "lon": 73.1287391,
+  "tags": {
+    "name": "Somia",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2510046525,
+  "lat": 30.3249996,
+  "lon": 73.1342772,
+  "tags": {
+    "name": "panjwan meel",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443324515,
+  "lat": 30.3336449,
+  "lon": 73.3427401,
+  "tags": {
+    "name": "Arif Abad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443336640,
+  "lat": 30.3092138,
+  "lon": 73.2818862,
+  "tags": {
+    "name": "Meeran Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443336641,
+  "lat": 30.3181794,
+  "lon": 73.2933875,
+  "tags": {
+    "name": "Chak Nagpal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443342216,
+  "lat": 30.3481080,
+  "lon": 73.2001754,
+  "tags": {
+    "name": "Moher Singh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443342217,
+  "lat": 30.3598103,
+  "lon": 73.1900044,
+  "tags": {
+    "name": "Dhotaan Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443342218,
+  "lat": 30.3329596,
+  "lon": 73.2330914,
+  "tags": {
+    "name": "Jhugiyaan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443342219,
+  "lat": 30.3360339,
+  "lon": 73.2564803,
+  "tags": {
+    "name": "Chak Dhawna",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443342220,
+  "lat": 30.3520336,
+  "lon": 73.2747622,
+  "tags": {
+    "name": "Chak No 33/SP",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443342221,
+  "lat": 30.3447748,
+  "lon": 73.2333060,
+  "tags": {
+    "name": "Bakha",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443342222,
+  "lat": 30.3392192,
+  "lon": 73.2286712,
+  "tags": {
+    "name": "Kalali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443342223,
+  "lat": 30.3334411,
+  "lon": 73.2142516,
+  "tags": {
+    "name": "Kot Hera Singh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357979,
+  "lat": 30.4051853,
+  "lon": 73.1184599,
+  "tags": {
+    "name": "Chak 18EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357981,
+  "lat": 30.4026684,
+  "lon": 73.1013796,
+  "tags": {
+    "name": "Chak 22EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357986,
+  "lat": 30.3949691,
+  "lon": 73.1363127,
+  "tags": {
+    "name": "Chak 16EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443357989,
+  "lat": 30.3866030,
+  "lon": 73.1073019,
+  "tags": {
+    "name": "Chak 20EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4448611272,
+  "lat": 30.3561027,
+  "lon": 73.3341682,
+  "tags": {
+    "name": "Chak 36SP",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4448611287,
+  "lat": 30.3835209,
+  "lon": 73.2753742,
+  "tags": {
+    "name": "Chak Gillan Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4448611333,
+  "lat": 30.3716733,
+  "lon": 73.2727349,
+  "tags": {
+    "name": "Chak Abdul Kareem",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4448611364,
+  "lat": 30.3559546,
+  "lon": 73.3186328,
+  "tags": {
+    "name": "Chak 35SP",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4448611379,
+  "lat": 30.3790412,
+  "lon": 73.2745373,
+  "tags": {
+    "name": "Chak 34SP",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4461948273,
+  "lat": 30.3708839,
+  "lon": 73.1385946,
+  "tags": {
+    "name": "Chak 51SP",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4461948500,
+  "lat": 30.3509155,
+  "lon": 73.1384229,
+  "tags": {
+    "name": "Chak 16EB",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5223499691,
+  "lat": 30.4249942,
+  "lon": 73.2761459,
+  "tags": {
+    "name": "ملکہ ہانس",
+    "name:en": "Malka Hans",
+    "name:hi": "मलका हांस",
+    "name:ur": "ملکہ ہانس",
+    "place": "town",
+    "population": "32392",
+    "wikidata": "Q3695159"
+  }
+},
+{
+  "type": "node",
+  "id": 8830535764,
+  "lat": 30.4884771,
+  "lon": 73.2394796,
+  "tags": {
+    "alt_name:en": "Noorpur",
+    "alt_name:ur": "نورپور",
+    "name": "اڈا نورپور",
+    "name:en": "Adda Noorpur",
+    "name:ur": "اڈا نورپور",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830535765,
+  "lat": 30.4908271,
+  "lon": 73.2898447,
+  "tags": {
+    "name": "چک سندھے خاں",
+    "name:en": "Chak Sandhay Khan",
+    "name:ur": "چک سندھے خاں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830538790,
+  "lat": 30.5468195,
+  "lon": 73.2293393,
+  "tags": {
+    "name": "چک 73 ڈی",
+    "name:en": "Chak 73 D",
+    "name:ur": "چک 73 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830549991,
+  "lat": 30.4638859,
+  "lon": 73.2431204,
+  "tags": {
+    "name": "کوٹ حکم سنگھ",
+    "name:en": "Kot Hukam Singh",
+    "name:ur": "کوٹ حکم سنگھ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830550015,
+  "lat": 30.4623918,
+  "lon": 73.2393323,
+  "tags": {
+    "name": "کلر والہ کھوہ",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8830550016,
+  "lat": 30.4605162,
+  "lon": 73.2340081,
+  "tags": {
+    "name": "چک ڈھولا",
+    "name:en": "Chak Dhola",
+    "name:ur": "چک ڈھولا",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597330,
+  "lat": 30.4427232,
+  "lon": 73.2884854,
+  "tags": {
+    "name": "نور جھنگ",
+    "name:en": "Noor Jhang",
+    "name:ur": "نور جھنگ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597331,
+  "lat": 30.5033401,
+  "lon": 73.2168653,
+  "tags": {
+    "name": "چک 84 ڈی",
+    "name:en": "Chak 84 D",
+    "name:ur": "چک 84 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597332,
+  "lat": 30.5090565,
+  "lon": 73.2330345,
+  "tags": {
+    "name": "چک 77 ڈی",
+    "name:en": "Chak 77 D",
+    "name:ur": "چک 77 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597333,
+  "lat": 30.5170377,
+  "lon": 73.2201744,
+  "tags": {
+    "name": "چک 83 ڈی",
+    "name:en": "Chak 83 D",
+    "name:ur": "چک 83 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597334,
+  "lat": 30.5005407,
+  "lon": 73.1882272,
+  "tags": {
+    "name": "چک 85 ڈی",
+    "name:en": "Chak 85 D",
+    "name:ur": "چک 85 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597342,
+  "lat": 30.5219645,
+  "lon": 73.1852050,
+  "tags": {
+    "name": "چک 86 ڈی",
+    "name:en": "Chak 86 D",
+    "name:ur": "چک 86 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597343,
+  "lat": 30.5171122,
+  "lon": 73.1738325,
+  "tags": {
+    "name": "چک 88 ڈی",
+    "name:en": "Chak 88 D",
+    "name:ur": "چک 88 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597344,
+  "lat": 30.5305367,
+  "lon": 73.2258166,
+  "tags": {
+    "name": "چک 82 ڈی",
+    "name:en": "Chak 82 D",
+    "name:ur": "چک 82 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597345,
+  "lat": 30.5334217,
+  "lon": 73.1906327,
+  "tags": {
+    "name": "چک 80 ڈی",
+    "name:en": "Chak 80 D",
+    "name:ur": "چک 80 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597346,
+  "lat": 30.5336175,
+  "lon": 73.1556421,
+  "tags": {
+    "name": "چک 87 ڈی",
+    "name:en": "Chak 87 D",
+    "name:ur": "چک 87 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597347,
+  "lat": 30.5032967,
+  "lon": 73.1562610,
+  "tags": {
+    "name": "چک 89 ڈی",
+    "name:en": "Chak 89 D",
+    "name:ur": "چک 89 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597348,
+  "lat": 30.5082999,
+  "lon": 73.1458541,
+  "tags": {
+    "name": "چک 91 ڈی",
+    "name:en": "Chak 91 D",
+    "name:ur": "چک 91 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597349,
+  "lat": 30.4868422,
+  "lon": 73.1391120,
+  "tags": {
+    "name": "چک 90 ڈی",
+    "name:en": "Chak 90 D",
+    "name:ur": "چک 90 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597350,
+  "lat": 30.4812724,
+  "lon": 73.1212488,
+  "tags": {
+    "name": "چک 92 ڈی",
+    "name:en": "Chak 92 D",
+    "name:ur": "چک 92 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830597401,
+  "lat": 30.4583716,
+  "lon": 73.1204938,
+  "tags": {
+    "name": "چک 101 ڈی",
+    "name:en": "Chak 101 D",
+    "name:ur": "چک 101 ڈی",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8830600085,
+  "lat": 30.5229649,
+  "lon": 73.3232020,
+  "tags": {
+    "name": "چک 71 ڈی",
+    "name:en": "Chak 71 D",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830605490,
+  "lat": 30.5032330,
+  "lon": 73.3232086,
+  "tags": {
+    "name": "چک 79 ڈی",
+    "name:en": "Chak 79 D",
+    "name:ur": "چک 79 ڈی",
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 243624050,
+  "center": {
+    "lat": 30.3065077,
+    "lon": 73.1147357
+  },
+  "tags": {
+    "name": "Chak 17EB",
+    "place": "town"
+  }
+}
+
+  ]
+}

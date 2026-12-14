@@ -1,0 +1,317 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:09:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 230562257,
+  "center": {
+    "lat": 33.5763210,
+    "lon": 73.0568597
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Askari Apparments"
+  }
+},
+{
+  "type": "way",
+  "id": 567157925,
+  "center": {
+    "lat": 33.4840617,
+    "lon": 73.0664119
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "landuse": "residential",
+    "name": "Bahria Town Club City"
+  }
+},
+{
+  "type": "way",
+  "id": 567159496,
+  "center": {
+    "lat": 33.4845148,
+    "lon": 73.0843984
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "landuse": "residential",
+    "name": "Bahria Town Sector E"
+  }
+},
+{
+  "type": "way",
+  "id": 619698946,
+  "center": {
+    "lat": 33.5272604,
+    "lon": 73.1536514
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "DHA Phase 2"
+  }
+},
+{
+  "type": "way",
+  "id": 717832505,
+  "center": {
+    "lat": 33.5421476,
+    "lon": 73.0673316
+  },
+  "tags": {
+    "Sector": "A,B",
+    "landuse": "residential",
+    "name": "Askari 14"
+  }
+},
+{
+  "type": "way",
+  "id": 775453402,
+  "center": {
+    "lat": 33.5266209,
+    "lon": 73.0931717
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Bahria Intellectual Village",
+    "residential": "suburban"
+  }
+},
+{
+  "type": "way",
+  "id": 899472691,
+  "center": {
+    "lat": 33.5108528,
+    "lon": 73.0923604
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sector F Defence Villas"
+  }
+},
+{
+  "type": "way",
+  "id": 899474767,
+  "center": {
+    "lat": 33.5170401,
+    "lon": 73.0989099
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Sector F DHA"
+  }
+},
+{
+  "type": "way",
+  "id": 899513495,
+  "center": {
+    "lat": 33.5532500,
+    "lon": 73.1143391
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 3"
+  }
+},
+{
+  "type": "way",
+  "id": 899515464,
+  "center": {
+    "lat": 33.5684326,
+    "lon": 73.1164913
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 1"
+  }
+},
+{
+  "type": "way",
+  "id": 899518356,
+  "center": {
+    "lat": 33.5581162,
+    "lon": 73.1190831
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 2"
+  }
+},
+{
+  "type": "way",
+  "id": 899717420,
+  "center": {
+    "lat": 33.5489418,
+    "lon": 73.1304192
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 4"
+  }
+},
+{
+  "type": "way",
+  "id": 899749971,
+  "center": {
+    "lat": 33.5558217,
+    "lon": 73.1374068
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 6"
+  }
+},
+{
+  "type": "way",
+  "id": 899750866,
+  "center": {
+    "lat": 33.5553368,
+    "lon": 73.1307755
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Phase 5"
+  }
+},
+{
+  "type": "way",
+  "id": 1025430438,
+  "center": {
+    "lat": 33.5805186,
+    "lon": 72.9746905
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Defense Housing Scheme Chakra",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 1169170388,
+  "center": {
+    "lat": 33.5398201,
+    "lon": 73.0599501
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "addr:housenumber": "Askari 14 Sector D",
+    "addr:postcode": "46000",
+    "addr:street": "Defence Road",
+    "landuse": "residential",
+    "name": "Askari 14 Sector D",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1293397194,
+  "center": {
+    "lat": 33.5522503,
+    "lon": 73.1392292
+  },
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:street": "Central Avenue",
+    "building": "apartments",
+    "building:levels": "2",
+    "landuse": "residential",
+    "name": "Bahria Heights 2",
+    "nohousenumber": "yes",
+    "operator": "Bahria Town",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1293397196,
+  "center": {
+    "lat": 33.5514937,
+    "lon": 73.1390495
+  },
+  "tags": {
+    "building": "apartments",
+    "building:levels": "6",
+    "landuse": "residential",
+    "name": "Bahria Heights 2 Extension",
+    "nohousenumber": "yes",
+    "operator": "Bahria Town",
+    "residential": "apartments",
+    "roof:levels": "1",
+    "roof:shape": "flat"
+  }
+},
+{
+  "type": "way",
+  "id": 1494694203,
+  "center": {
+    "lat": 33.4934881,
+    "lon": 73.1149388
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Bahria Hamlets"
+  }
+},
+{
+  "type": "way",
+  "id": 1495772397,
+  "center": {
+    "lat": 33.4854979,
+    "lon": 73.0971086
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Bahria Town Staff Accomodations"
+  }
+},
+{
+  "type": "way",
+  "id": 1577431534,
+  "center": {
+    "lat": 33.5149882,
+    "lon": 73.1168814
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Bahria Garden City Zone 4",
+    "residential": "single_family"
+  }
+},
+{
+  "type": "way",
+  "id": 1590420551,
+  "center": {
+    "lat": 33.5217610,
+    "lon": 73.1210016
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Bahria Garden City Zone 1",
+    "residential": "single_family"
+  }
+}
+
+  ]
+}

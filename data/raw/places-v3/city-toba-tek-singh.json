@@ -1,0 +1,108 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:02:47Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 4483999903,
+  "lat": 30.9688705,
+  "lon": 72.4834037,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Toba Tek Singh Bus Station",
+    "operator": "Shalimar,Kohistan,Bashir Sons,Waraich Brothers."
+  }
+},
+{
+  "type": "node",
+  "id": 4484034885,
+  "lat": 30.9716248,
+  "lon": 72.4814122,
+  "tags": {
+    "addr:city": "Toba Tek Singh",
+    "addr:street": "Sadar Bazaar Road",
+    "amenity": "marketplace",
+    "name": "Sadar Bazaar",
+    "opening_hours": "08:00-20:00"
+  }
+},
+{
+  "type": "node",
+  "id": 4484039643,
+  "lat": 30.9737292,
+  "lon": 72.4786177,
+  "tags": {
+    "addr:city": "ٹوبہ ٹیک سنگھ",
+    "addr:street": "عبداللہ چوک",
+    "amenity": "marketplace",
+    "name": "عبداللہ چوک",
+    "name:en": "Abdullah Chowk",
+    "name:ur": "عبداللہ چوک"
+  }
+},
+{
+  "type": "node",
+  "id": 8402276247,
+  "lat": 30.9697449,
+  "lon": 72.4847266,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Doctor care"
+  }
+},
+{
+  "type": "node",
+  "id": 8417931645,
+  "lat": 30.9719523,
+  "lon": 72.4826069,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "vetenary hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 451576948,
+  "center": {
+    "lat": 30.9692153,
+    "lon": 72.4839196
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "building": "service",
+    "description": "Near to the Railway Crossing",
+    "name": "Toba Tek Singh Bus Station",
+    "operator": "Kohishtan,Shalimar,Bashir Sons,Waraich Bros."
+  }
+},
+{
+  "type": "way",
+  "id": 1368649916,
+  "center": {
+    "lat": 30.9676866,
+    "lon": 72.4798374
+  },
+  "tags": {
+    "building": "train_station",
+    "name": "ٹوبہ ٹیک سنگھ ریلوے اسٹیشن",
+    "name:en": "Toba Tek Singh Railway Station",
+    "name:ur": "ٹوبہ ٹیک سنگھ ریلوے اسٹیشن",
+    "network": "Pakistan",
+    "operator": "Pakistan Railway",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "TTS",
+    "train": "yes"
+  }
+}
+
+  ]
+}

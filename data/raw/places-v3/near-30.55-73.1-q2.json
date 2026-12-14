@@ -1,0 +1,56 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:14:55Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2511849455,
+  "lat": 30.7362432,
+  "lon": 73.1532060,
+  "tags": {
+    "name": "Chak 70/4 R",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2539228218,
+  "lat": 30.7022634,
+  "lon": 73.2194475,
+  "tags": {
+    "name": "Yusufwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11676360549,
+  "lat": 30.7219810,
+  "lon": 73.2205097,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1508012292,
+  "center": {
+    "lat": 30.6975011,
+    "lon": 73.1097573
+  },
+  "tags": {
+    "addr:city": "Sahiwal",
+    "addr:country": "PK",
+    "addr:postcode": "57000",
+    "name": "Kaleem Town",
+    "place": "neighbourhood"
+  }
+}
+
+  ]
+}

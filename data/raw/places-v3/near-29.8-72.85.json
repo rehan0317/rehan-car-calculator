@@ -1,0 +1,488 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:38:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1015428969,
+  "lat": 29.8495354,
+  "lon": 72.9344570,
+  "tags": {
+    "name": "Mari Shoq Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2499580528,
+  "lat": 29.8996556,
+  "lon": 73.0385944,
+  "tags": {
+    "name": "مدرسہ",
+    "name:en": "Madressa",
+    "place": "village",
+    "population": "5000"
+  }
+},
+{
+  "type": "node",
+  "id": 2500842687,
+  "lat": 29.8125297,
+  "lon": 72.8714552,
+  "tags": {
+    "name": "Chak 4 Fordwah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500850271,
+  "lat": 29.8680515,
+  "lon": 72.9702034,
+  "tags": {
+    "name": "Chak Abdullah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500851079,
+  "lat": 29.8829457,
+  "lon": 73.0005338,
+  "tags": {
+    "name": "Zaheerabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500851629,
+  "lat": 29.8017121,
+  "lon": 72.8799309,
+  "tags": {
+    "name": "Chak 13 Gajjiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500851856,
+  "lat": 29.8122784,
+  "lon": 72.8995325,
+  "tags": {
+    "name": "Chak 12 Gajjiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500851874,
+  "lat": 29.8230017,
+  "lon": 72.9135658,
+  "tags": {
+    "name": "Chak 11 Gajjiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500852901,
+  "lat": 29.8281954,
+  "lon": 72.9308178,
+  "tags": {
+    "name": "Chak 10 Gajjiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500852902,
+  "lat": 29.8314623,
+  "lon": 72.9830565,
+  "tags": {
+    "name": "Chak 6 Gajjiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500853223,
+  "lat": 29.8387775,
+  "lon": 72.9999652,
+  "tags": {
+    "name": "Chak 5 Gajjiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500853854,
+  "lat": 29.8708705,
+  "lon": 72.9828527,
+  "tags": {
+    "name": "Chak 1 Gajjiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500854051,
+  "lat": 29.8577517,
+  "lon": 72.9833033,
+  "tags": {
+    "name": "Chak 2 Gajjiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500855202,
+  "lat": 29.8440821,
+  "lon": 73.0245556,
+  "tags": {
+    "name": "Chak 4 Gajjiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2500855251,
+  "lat": 29.8577051,
+  "lon": 73.0138697,
+  "tags": {
+    "name": "Chak 3 Gajjiani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8882383521,
+  "lat": 29.8790745,
+  "lon": 73.0701118,
+  "tags": {
+    "name": "سندهووالى",
+    "name:en": "Sindhuwali",
+    "name:ur": "سندهووالى",
+    "place": "village",
+    "population": "700"
+  }
+},
+{
+  "type": "node",
+  "id": 9370712755,
+  "lat": 29.9042134,
+  "lon": 72.8546890,
+  "tags": {
+    "name": "بستی حسام",
+    "name:en": "Basti Hassam",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370712756,
+  "lat": 29.9097200,
+  "lon": 72.8516546,
+  "tags": {
+    "name": "مہتہ جھیڈو",
+    "name:en": "Mehta Jhedu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370833504,
+  "lat": 29.9128174,
+  "lon": 72.9250927,
+  "tags": {
+    "name": "چک چوہہ",
+    "name:en": "Chak Chopa",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370833505,
+  "lat": 29.9162957,
+  "lon": 72.8953380,
+  "tags": {
+    "name": "قبول فتانی",
+    "name:en": "Qabool Fatani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370841519,
+  "lat": 29.9181095,
+  "lon": 72.8771602,
+  "tags": {
+    "name": "تلوکا",
+    "name:en": "Taloka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370841520,
+  "lat": 29.8445647,
+  "lon": 72.8786236,
+  "tags": {
+    "alt_name:en": "Abdul Rehman Wala",
+    "name": "بستی عبد الرحمان",
+    "name:en": "Basti Abdul Rehman",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370841521,
+  "lat": 29.8473512,
+  "lon": 72.8823702,
+  "tags": {
+    "name": "بستی حیدر آباد",
+    "name:en": "Basti Haider Abad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370841522,
+  "lat": 29.8508002,
+  "lon": 72.8888363,
+  "tags": {
+    "name": "بستی اظیم والی",
+    "name:en": "Basti Azeem Wali",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370841602,
+  "lat": 29.8316082,
+  "lon": 72.8801438,
+  "tags": {
+    "name": "منظور والا",
+    "name:en": "Manzoor Wala",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 9370841603,
+  "lat": 29.8732262,
+  "lon": 72.9351912,
+  "tags": {
+    "name": "چک ڈھڈیاں",
+    "name:en": "Chak Dhudhian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370841604,
+  "lat": 29.8508730,
+  "lon": 72.9089461,
+  "tags": {
+    "name": "ماڑی شوق شاہ",
+    "name:en": "Mari Showq Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9370841605,
+  "lat": 29.8029103,
+  "lon": 72.9355839,
+  "tags": {
+    "name": "فرید کوٹ",
+    "name:en": "Farid Kot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9552967598,
+  "lat": 29.8818909,
+  "lon": 73.0595413,
+  "tags": {
+    "name": "بھوجے والی",
+    "name:ur": "بھوجے والی",
+    "place": "village",
+    "population": "200"
+  }
+},
+{
+  "type": "node",
+  "id": 9553010363,
+  "lat": 29.8772490,
+  "lon": 73.0782313,
+  "tags": {
+    "name": "قاسمکی",
+    "name:ur": "قاسمکی",
+    "place": "village",
+    "population": "200"
+  }
+},
+{
+  "type": "way",
+  "id": 371771916,
+  "center": {
+    "lat": 29.8043992,
+    "lon": 72.8503668
+  },
+  "tags": {
+    "name": "Nasirabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 371771917,
+  "center": {
+    "lat": 29.8103294,
+    "lon": 72.8519118
+  },
+  "tags": {
+    "name": "Canal View Housing",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 741165703,
+  "center": {
+    "lat": 29.8835735,
+    "lon": 73.0779081
+  },
+  "tags": {
+    "name": "Mochiyaan-Wali",
+    "place": "village",
+    "population": "100"
+  }
+},
+{
+  "type": "way",
+  "id": 741166319,
+  "center": {
+    "lat": 29.8892769,
+    "lon": 73.1033272
+  },
+  "tags": {
+    "name": "IslamPur (Ganga-Singh)",
+    "place": "village",
+    "population": "500"
+  }
+},
+{
+  "type": "way",
+  "id": 741166329,
+  "center": {
+    "lat": 29.8941695,
+    "lon": 73.0057464
+  },
+  "tags": {
+    "name": "Basti Usman Wali",
+    "place": "village",
+    "population": "100"
+  }
+},
+{
+  "type": "way",
+  "id": 741167834,
+  "center": {
+    "lat": 29.8904094,
+    "lon": 73.0648497
+  },
+  "tags": {
+    "name": "Khera Mousa",
+    "place": "village",
+    "population": "60"
+  }
+},
+{
+  "type": "way",
+  "id": 741168038,
+  "center": {
+    "lat": 29.8732246,
+    "lon": 73.0567452
+  },
+  "tags": {
+    "name": "Paraa-Wala",
+    "place": "village",
+    "population": "60"
+  }
+},
+{
+  "type": "way",
+  "id": 741168236,
+  "center": {
+    "lat": 29.8725870,
+    "lon": 73.0537279
+  },
+  "tags": {
+    "name": "Surairian Wali",
+    "place": "village",
+    "population": "30"
+  }
+},
+{
+  "type": "way",
+  "id": 741169175,
+  "center": {
+    "lat": 29.8717210,
+    "lon": 73.0437018
+  },
+  "tags": {
+    "name": "Bhagwaan Singh",
+    "place": "village",
+    "population": "80"
+  }
+},
+{
+  "type": "way",
+  "id": 741199645,
+  "center": {
+    "lat": 29.8446244,
+    "lon": 73.0932590
+  },
+  "tags": {
+    "name": "Noor Sir",
+    "place": "town",
+    "population": "1000"
+  }
+},
+{
+  "type": "way",
+  "id": 741200041,
+  "center": {
+    "lat": 29.8860203,
+    "lon": 73.0449206
+  },
+  "tags": {
+    "name": "Qazi-Wala",
+    "place": "village",
+    "population": "100"
+  }
+},
+{
+  "type": "way",
+  "id": 748955591,
+  "center": {
+    "lat": 29.9021638,
+    "lon": 73.0336284
+  },
+  "tags": {
+    "name": "Madressa",
+    "place": "village",
+    "population": "5000"
+  }
+}
+
+  ]
+}

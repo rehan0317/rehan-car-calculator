@@ -1,0 +1,104 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:36:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2585602545,
+  "lat": 29.9747538,
+  "lon": 71.8782459,
+  "tags": {
+    "name": "ٹبہ سلطان پور",
+    "name:ar": "تبا سلطان بور",
+    "name:en": "Tiba Sultanpur",
+    "name:ur": "ٹبہ سلطان پور",
+    "place": "town",
+    "wikidata": "Q24946855",
+    "wikipedia": "en:Tibba Sultanpur"
+  }
+},
+{
+  "type": "node",
+  "id": 2585714934,
+  "lat": 29.8273193,
+  "lon": 72.0439205,
+  "tags": {
+    "name": "Kot Haru",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2585715471,
+  "lat": 29.8189793,
+  "lon": 72.0602713,
+  "tags": {
+    "name": "Mehboob Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2585715495,
+  "lat": 29.8339833,
+  "lon": 72.0455513,
+  "tags": {
+    "name": "Gamb",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3231570204,
+  "lat": 30.0450054,
+  "lon": 72.0590660,
+  "tags": {
+    "name": "Garha More",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 6488957557,
+  "lat": 29.9345309,
+  "lon": 72.0370446,
+  "tags": {
+    "name": "پہلوان آرائیں",
+    "name:de": "Pehlwan Arian",
+    "name:en": "Pehlwan Arian",
+    "name:es": "Pehlwan Arian",
+    "name:fr": "Pehlwan Arian",
+    "name:ur": "بهلوان آرائين",
+    "place": "village",
+    "population": "30000"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820778,
+  "lat": 30.0431761,
+  "lon": 71.8649696,
+  "tags": {
+    "name": "رحیم شاہ",
+    "name:en": "Rahim Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11644820817,
+  "lat": 30.0281940,
+  "lon": 71.8545887,
+  "tags": {
+    "name": "Chak 115-10/R",
+    "place": "village"
+  }
+}
+
+  ]
+}

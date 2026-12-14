@@ -1,0 +1,251 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:46:30Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 3315497558,
+  "lat": 30.7385798,
+  "lon": 73.3544840,
+  "tags": {
+    "name": "اوکاڑہ چھاؤنی",
+    "name:en": "Okara Cantonment",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417086,
+  "lat": 30.7924083,
+  "lon": 73.5213908,
+  "tags": {
+    "name": "28/2-L چک",
+    "name:en": "Chak 28/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417087,
+  "lat": 30.7747128,
+  "lon": 73.5138605,
+  "tags": {
+    "name": "49/2-L چک",
+    "name:en": "Chak 49/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417088,
+  "lat": 30.7824193,
+  "lon": 73.4986259,
+  "tags": {
+    "name": "51/2-L چک",
+    "name:en": "Chak 51/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417089,
+  "lat": 30.7813443,
+  "lon": 73.4701868,
+  "tags": {
+    "name": "52/2-L چک",
+    "name:en": "Chak 52/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417090,
+  "lat": 30.7675154,
+  "lon": 73.4814243,
+  "tags": {
+    "name": "50/2-L چک",
+    "name:en": "Chak 50/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417091,
+  "lat": 30.7542395,
+  "lon": 73.4855895,
+  "tags": {
+    "name": "46/2-L چک",
+    "name:en": "Chak 46/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417092,
+  "lat": 30.7602729,
+  "lon": 73.5092391,
+  "tags": {
+    "name": "49/2-L چک",
+    "name:en": "Chak 49/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417095,
+  "lat": 30.7537985,
+  "lon": 73.5264247,
+  "tags": {
+    "name": "47/2-L چک",
+    "name:en": "Chak 48/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417108,
+  "lat": 30.7348890,
+  "lon": 73.4844867,
+  "tags": {
+    "name": "45/2-L چک",
+    "name:en": "Chak 45/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417109,
+  "lat": 30.7239768,
+  "lon": 73.5015966,
+  "tags": {
+    "name": "34/2-L چک",
+    "name:en": "Chak 34/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417110,
+  "lat": 30.7130867,
+  "lon": 73.4716373,
+  "tags": {
+    "name": "44/2-L چک",
+    "name:en": "Chak 44/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417111,
+  "lat": 30.6937689,
+  "lon": 73.4808739,
+  "tags": {
+    "name": "35/2-L چک",
+    "name:en": "Chak 35/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417114,
+  "lat": 30.7076550,
+  "lon": 73.5128583,
+  "tags": {
+    "name": "33/2-L چک",
+    "name:en": "Chak 33/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417115,
+  "lat": 30.6751332,
+  "lon": 73.4463692,
+  "tags": {
+    "name": "36/2-L چک",
+    "name:en": "Chak 36/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417129,
+  "lat": 30.6939908,
+  "lon": 73.4459900,
+  "tags": {
+    "name": "39/2-L چک",
+    "name:en": "Chak 39/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417130,
+  "lat": 30.7185484,
+  "lon": 73.4459665,
+  "tags": {
+    "name": "42/2-L چک",
+    "name:en": "Chak 42/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417131,
+  "lat": 30.7294656,
+  "lon": 73.4489338,
+  "tags": {
+    "name": "43/2-L چک",
+    "name:en": "Chak 43/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9244417132,
+  "lat": 30.7019316,
+  "lon": 73.4253297,
+  "tags": {
+    "name": "41/2-L چک",
+    "name:en": "Chak 41/2-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9815436762,
+  "lat": 30.7862863,
+  "lon": 73.4726188,
+  "tags": {
+    "addr:street": "Main bypass road near 52/2L",
+    "name": "Azan Garden",
+    "phone": "03016709908",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11676360649,
+  "lat": 30.7673125,
+  "lon": 73.3551451,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11676360655,
+  "lat": 30.7926515,
+  "lon": 73.3974634,
+  "tags": {
+    "place": "village"
+  }
+}
+
+  ]
+}

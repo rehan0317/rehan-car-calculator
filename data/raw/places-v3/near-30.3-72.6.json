@@ -1,0 +1,360 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:42:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 251321140,
+  "lat": 30.5316910,
+  "lon": 72.6914049,
+  "tags": {
+    "is_in": "Pakistan, Punjab, Sahiwal District",
+    "name": "چِچہ وطنى‎",
+    "name:ar": "شيشاواتني",
+    "name:en": "Chichawatni",
+    "name:fa": "چیچه وطنی",
+    "name:hi": "चिचावत्नी",
+    "name:kn": "ಚಿಚಾವತ್ನಿ",
+    "name:ml": "ചിചാവത്നി",
+    "name:pa": "ਚੀਚਾ ਵਤਨੀ",
+    "name:pnb": "چیچہ وطنی",
+    "name:ru": "Чичаватни",
+    "name:ur": "چیچہ وطنی",
+    "place": "city",
+    "population": "160000"
+  }
+},
+{
+  "type": "node",
+  "id": 2499648861,
+  "lat": 30.3325593,
+  "lon": 72.7953234,
+  "tags": {
+    "name": "Sheikh Fazil",
+    "name:en": "Sheikh Fazil",
+    "name:ru": "Шейх-Фазиль",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427352628,
+  "lat": 30.3538579,
+  "lon": 72.7164535,
+  "tags": {
+    "name": "Chak 169/9-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427352632,
+  "lat": 30.3384697,
+  "lon": 72.7593903,
+  "tags": {
+    "name": "Chak 165/9-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427352637,
+  "lat": 30.3214676,
+  "lon": 72.6476387,
+  "tags": {
+    "name": "Chak 166/9-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427352645,
+  "lat": 30.3403216,
+  "lon": 72.6971201,
+  "tags": {
+    "name": "Chak 168/9-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427352652,
+  "lat": 30.3598755,
+  "lon": 72.7453999,
+  "tags": {
+    "name": "Chak 170/9-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427352653,
+  "lat": 30.3523396,
+  "lon": 72.7731232,
+  "tags": {
+    "name": "Chak 164/9-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427352656,
+  "lat": 30.3328768,
+  "lon": 72.6660923,
+  "tags": {
+    "name": "Chak 167/9-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427353959,
+  "lat": 30.3760564,
+  "lon": 72.7516655,
+  "tags": {
+    "name": "Chak 171/9-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427353960,
+  "lat": 30.3981574,
+  "lon": 72.7552704,
+  "tags": {
+    "name": "Ghaziabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427353961,
+  "lat": 30.4062265,
+  "lon": 72.7103380,
+  "tags": {
+    "name": "Chak No 27/11.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427353962,
+  "lat": 30.3966767,
+  "lon": 72.7360872,
+  "tags": {
+    "name": "Chak No 26/11.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427353963,
+  "lat": 30.3976391,
+  "lon": 72.6859192,
+  "tags": {
+    "name": "Chak No 30/11.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427356280,
+  "lat": 30.4294677,
+  "lon": 72.7503351,
+  "tags": {
+    "name": "Chak No 22/11.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427356281,
+  "lat": 30.4248051,
+  "lon": 72.7405504,
+  "tags": {
+    "name": "Chak No 25/11.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427356282,
+  "lat": 30.4241390,
+  "lon": 72.7173761,
+  "tags": {
+    "name": "Chak No 24/11.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427361666,
+  "lat": 30.5089196,
+  "lon": 72.6387981,
+  "tags": {
+    "name": "Chak No 112/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427361667,
+  "lat": 30.5142807,
+  "lon": 72.6605991,
+  "tags": {
+    "name": "Chak No 110/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427362429,
+  "lat": 30.5080692,
+  "lon": 72.6896528,
+  "tags": {
+    "name": "Chak No 40/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427362430,
+  "lat": 30.4821840,
+  "lon": 72.7163033,
+  "tags": {
+    "name": "Chak No 34/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427362431,
+  "lat": 30.4496697,
+  "lon": 72.7339415,
+  "tags": {
+    "name": "Rajkot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427362432,
+  "lat": 30.4385702,
+  "lon": 72.7341990,
+  "tags": {
+    "name": "Chak No 23/11.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427362433,
+  "lat": 30.5040390,
+  "lon": 72.7117542,
+  "tags": {
+    "name": "Chak No 41/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427362434,
+  "lat": 30.4660577,
+  "lon": 72.7339415,
+  "tags": {
+    "name": "Sharifpur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427362435,
+  "lat": 30.5061096,
+  "lon": 72.6763062,
+  "tags": {
+    "name": "Chak No 109/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427365034,
+  "lat": 30.5004153,
+  "lon": 72.6181559,
+  "tags": {
+    "name": "Chak No 113/12.L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427371374,
+  "lat": 30.4238429,
+  "lon": 72.6976780,
+  "tags": {
+    "name": "Chak hasan abdal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427374779,
+  "lat": 30.4341804,
+  "lon": 72.6483145,
+  "tags": {
+    "name": "Chak 49/12-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427374780,
+  "lat": 30.4182548,
+  "lon": 72.6654057,
+  "tags": {
+    "name": "Chak 46/12-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427374781,
+  "lat": 30.4480049,
+  "lon": 72.6918415,
+  "tags": {
+    "name": "Chak No. 32 / 12 L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4427374782,
+  "lat": 30.4429732,
+  "lon": 72.6633457,
+  "tags": {
+    "name": "Chak 45/12-L",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10017556567,
+  "lat": 30.4394828,
+  "lon": 72.6311227,
+  "tags": {
+    "addr:country": "PK",
+    "name": "کوٹ حاجی نواب",
+    "name:en": "Kot Haji Nawab",
+    "name:ur": "کوٹ حاجی نواب",
+    "place": "hamlet",
+    "population": "837"
+  }
+}
+
+  ]
+}

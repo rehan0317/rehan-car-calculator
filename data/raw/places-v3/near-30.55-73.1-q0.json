@@ -1,0 +1,85 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T16:13:53Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 251318496,
+  "lat": 30.6715098,
+  "lon": 73.1110572,
+  "tags": {
+    "capital": "6",
+    "is_in": "Pakistan, Punjab, Sahiwal District",
+    "name": "ساہِيوال",
+    "name:ar": "ساهيوال",
+    "name:bn": "সাহিওয়াল",
+    "name:de": "Sahiwal",
+    "name:en": "Sahiwal",
+    "name:es": "Sahiwal",
+    "name:et": "Sāhīwāl",
+    "name:eu": "Sahiwal",
+    "name:fa": "ساهيوال",
+    "name:fr": "Sahiwal",
+    "name:hi": "सहिवाल",
+    "name:ja": "サーヒーワール",
+    "name:kn": "ಸಹಿವಾಲ್",
+    "name:ml": "സാഹിവാൽ",
+    "name:ne": "साहिवाल",
+    "name:pa": "ਸਾਹੀਵਾਲ",
+    "name:pnb": "ساہیوال",
+    "name:ps": "ساهيوال",
+    "name:ru": "Сахивал",
+    "name:sd": "ساهيوال",
+    "name:ur": "ساہیوال",
+    "place": "city",
+    "population": "389605",
+    "source:population": "French Wikipedia",
+    "wikidata": "Q523778"
+  }
+},
+{
+  "type": "node",
+  "id": 2539228214,
+  "lat": 30.6560254,
+  "lon": 73.2222439,
+  "tags": {
+    "name": "Khemkot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4689374714,
+  "lat": 30.6563533,
+  "lon": 73.1168096,
+  "tags": {
+    "name": "Green Town",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11681443496,
+  "lat": 30.6411806,
+  "lon": 73.1784445,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11681443497,
+  "lat": 30.6572993,
+  "lon": 73.1889427,
+  "tags": {
+    "place": "village"
+  }
+}
+
+  ]
+}

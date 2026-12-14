@@ -1,0 +1,254 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-13T15:43:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 281409468,
+  "lat": 30.3422503,
+  "lon": 73.3891875,
+  "tags": {
+    "capital": "5",
+    "is_in": "Pakpattan District, Punjab, Pakistan",
+    "name": "پاکپتّن",
+    "name:ar": "باكبتن",
+    "name:bn": "পাকপত্তন",
+    "name:de": "Pakpattan",
+    "name:en": "Pakpattan",
+    "name:es": "Pakpattan",
+    "name:et": "Pākpattan",
+    "name:fa": "پاکپتن",
+    "name:fr": "Pakpattan",
+    "name:hi": "पाकपतन",
+    "name:ja": "パークパッタン",
+    "name:kn": "ಪಾಕ್ಪತ್ತನ್",
+    "name:ml": "പാക്പത്തൻ",
+    "name:pa": "ਪਾਕਪਤਨ",
+    "name:pnb": "پاکپتن",
+    "name:ps": "پاکپتن",
+    "name:ru": "Пакпаттан",
+    "name:sd": "پاڪپتڻ",
+    "name:srk": "پاکپتݨ",
+    "name:ur": "پاکپتن",
+    "place": "city",
+    "population": "176693",
+    "source:population": "French Wikipedia",
+    "wikidata": "Q1249801"
+  }
+},
+{
+  "type": "node",
+  "id": 3306865154,
+  "lat": 30.4964693,
+  "lon": 73.5181584,
+  "tags": {
+    "name": "بونگہ حیات",
+    "name:en": "Bunga Hayat",
+    "name:hi": "बुंगा हयात",
+    "name:ml": "ബൂംഗ ഹയാത്ത്",
+    "place": "town",
+    "population": "14733",
+    "wikidata": "Q21244912"
+  }
+},
+{
+  "type": "node",
+  "id": 4443324512,
+  "lat": 30.3338115,
+  "lon": 73.3601423,
+  "tags": {
+    "name": "Muhammad Pur Mehandi Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443324516,
+  "lat": 30.3272645,
+  "lon": 73.3699592,
+  "tags": {
+    "name": "Kot Khuda Bukhsh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443336637,
+  "lat": 30.3405341,
+  "lon": 73.3713003,
+  "tags": {
+    "name": "Tibba Shair Kot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4443336638,
+  "lat": 30.3454600,
+  "lon": 73.3762999,
+  "tags": {
+    "name": "Madina Town",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830506659,
+  "lat": 30.5354641,
+  "lon": 73.4280752,
+  "tags": {
+    "name": "سکندر چوک",
+    "name:en": "Sikandar Chowk",
+    "name:ur": "سکندر چوک",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830634417,
+  "lat": 30.4862658,
+  "lon": 73.4985914,
+  "tags": {
+    "name": "چک بیدی",
+    "name:en": "Chak Bedi",
+    "place": "village",
+    "wikidata": "Q16890178"
+  }
+},
+{
+  "type": "node",
+  "id": 8830643360,
+  "lat": 30.4653649,
+  "lon": 73.4947322,
+  "tags": {
+    "name": "Adda Bara Massi",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "node",
+  "id": 8830643361,
+  "lat": 30.4700220,
+  "lon": 73.4828813,
+  "tags": {
+    "name": "چک بیدی خورد",
+    "name:en": "Chak Bedi Khurd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830643363,
+  "lat": 30.4563090,
+  "lon": 73.5078327,
+  "tags": {
+    "name": "کوٹ مان سنگھ",
+    "name:en": "Kot Man Singh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8830643364,
+  "lat": 30.4721689,
+  "lon": 73.5233832,
+  "tags": {
+    "name": "چک نانکپور",
+    "name:en": "Chak Nanakpur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11629969032,
+  "lat": 30.5293287,
+  "lon": 73.5286023,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11629969062,
+  "lat": 30.5463253,
+  "lon": 73.5205116,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11629969063,
+  "lat": 30.5353448,
+  "lon": 73.5170803,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11629969065,
+  "lat": 30.5412120,
+  "lon": 73.4750537,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11629969121,
+  "lat": 30.5310054,
+  "lon": 73.4844114,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11629969150,
+  "lat": 30.5266081,
+  "lon": 73.4726562,
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14089098139,
+  "lat": 30.3729489,
+  "lon": 73.4972545,
+  "tags": {
+    "name": "Pakpattan Hydropower Plant Colony",
+    "place": "hamlet"
+  }
+},
+{
+  "type": "way",
+  "id": 1251098923,
+  "center": {
+    "lat": 30.5411145,
+    "lon": 73.4750325
+  },
+  "tags": {
+    "place": "village"
+  }
+},
+{
+  "type": "way",
+  "id": 1251098925,
+  "center": {
+    "lat": 30.5307617,
+    "lon": 73.4845295
+  },
+  "tags": {
+    "place": "village"
+  }
+}
+
+  ]
+}
