@@ -207,6 +207,11 @@ export interface SettlementRow {
    *  can tell a real edit from a stale copy. Optional: older rows lack
    *  the key and fall back to createdAt. */
   updatedAt?: string;
+  /** Quick settle (live 12 Dec 2026, source recovered 13 Dec): a
+   *  one-trip settlement made with "Mark settled" on the Trips card.
+   *  Only these show "Undo — mark not settled". Optional + unindexed:
+   *  no schema bump. */
+  quickSettle?: boolean;
 }
 
 export interface SettlementEditRow {

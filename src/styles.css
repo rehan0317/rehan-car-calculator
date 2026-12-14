@@ -545,6 +545,21 @@ body:has(input:focus, select:focus, textarea:focus) .helper-fab { opacity: 0; po
 .trip-card small { color: var(--on-surface-muted); font-size: var(--fs-label-s); line-height: 1.4; }
 .trip-foot { margin-top: 2px; border-top: 1px solid var(--outline-variant); padding-top: 6px; }
 .trip-card .mini.danger { align-self: auto; }
+/* Quick settle (live 12 Dec 2026, recovered 13 Dec): a full-width
+   success-tinted button under the card foot; 52 px tall so it is an easy
+   thumb target. The undo is a plain mini button. */
+.settle-btn { display: flex; flex-direction: column; align-items: center; gap: 2px; width: 100%; min-height: 52px; padding: 10px 14px; margin: 2px 0 var(--s2); background: var(--success-container); border: 1px solid rgba(123, 216, 143, 0.35); color: var(--on-success-container); border-radius: var(--r-md); font-weight: 700; font-size: 0.9375rem; line-height: 1.25; text-align: center; }
+.settle-btn small { font-weight: 500; font-size: var(--fs-label-s); color: var(--on-success-container); opacity: 0.8; }
+.trip-card .settle-btn small { color: var(--on-success-container); }
+.trip-card .mini.settle-undo { align-self: flex-start; margin: -4px 0 var(--s1) calc(-1 * var(--s3)); }
+.trip-card > small:last-child { margin-bottom: var(--s2); }
+/* Summary unsettled strip: warning-tinted so pending money reads apart
+   from the settled breakdown above it. */
+.summary-pending-strip { background: var(--warning-container); border: 1px solid rgba(242, 182, 72, 0.3); }
+.summary-pending-strip > div > span, .summary-pending-strip .hint { color: var(--on-warning-container); }
+.result.summary-pending-strip .net-row { background: rgba(0, 0, 0, 0.18); }
+.result.summary-pending-strip > div > b { white-space: nowrap; }
+.summary-pending-strip .hint { margin: 0; }
 
 /* ========================================================= expenses */
 .quick-add { padding: var(--s4); display: flex; flex-direction: column; gap: var(--s4); }
