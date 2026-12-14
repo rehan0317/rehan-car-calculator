@@ -509,7 +509,29 @@ export class CarDB extends Dexie {
   }
 }
 
-export const db = new CarDB();
+/** The ACTIVE database (2026-12-13, account-separate round).
+ *  Each signed-in email keeps its records in its own Dexie database, so
+ *  one account's data is never shown to, merged into, or synced to
+ *  another account (see lib/accounts.ts for which database is active and
+ *  why). `db` is a live binding: every module that imports it reads the
+ *  account database that is active right now. Switching never deletes or
+ *  closes anything — the other databases stay on the phone untouched.
+ *  The schema (SCHEMA_VERSION 7) is identical in every database. */
+export const LEGACY_DB_NAME = "car-calculator";
+const openDbs = new Map<string, CarDB>();
+/** The CarDB for a database name (one shared instance per name). */
+export function dbByName(name: string): CarDB {
+  let d = openDbs.get(name);
+  if (!d) { d = new CarDB(name); openDbs.set(name, d); }
+  return d;
+}
+export let db: CarDB = dbByName(LEGACY_DB_NAME);
+/** Make `name` the active database. Only lib/accounts.ts calls this. */
+export function setActiveDb(name: string): CarDB {
+  db = dbByName(name);
+  return db;
+}
+export function activeDbName(): string { return db.name; }
 
 export function uid(): string {
   return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;

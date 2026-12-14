@@ -64,7 +64,9 @@ export function validateBackup(data: unknown): { ok: boolean; error?: string; co
 /** Meta keys that describe THIS phone's sync with its account. A restore
  *  never takes them from the file (an old file's merge state would be
  *  wrong for today's cloud copy) and never wipes them. */
-const isDeviceMeta = (id: string) => id.startsWith("sync:") || id.startsWith("snapshot:");
+// account:* (owner tag, 2026-12-13) is per database too: a backup file
+// from one account must never re-tag another account's database.
+const isDeviceMeta = (id: string) => id.startsWith("sync:") || id.startsWith("snapshot:") || id.startsWith("account:");
 const isTombMeta = (id: string) => id.startsWith("deleted:") || id.startsWith("restored:");
 
 function tombsFromMetaRows(rows: any[]): TombRecord[] {
