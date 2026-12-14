@@ -10,8 +10,9 @@ import { periodRange, summarize, type SummaryPeriod } from "./lib/summary";
 import { computeOdometer, pendingStats, roundRate } from "./lib/odometer";
 import { buildQuickSettlement, settlementByTrip } from "./lib/quickSettle";
 import { cycleMonthRange, cyclePosition, cycleWeekRange, formatRangeShort, DEFAULT_CAR_GIVEN_ON } from "./lib/cycle";
-import { loadPlaces, loadSeedRoutes, resolveRoute, liveLookupKm, routeId, invalidatePlacesCache, placeType, placeLocation, type Place, type ResolvedRoute, type SeedRoute } from "./lib/routes";
-import { normalise, searchPlaces } from "./lib/search";
+import { loadPlaces, loadSeedRoutes, resolveRoute, liveLookupKm, routeId, invalidatePlacesCache, placeType, placeLocation, routeConfidence, type Place, type ResolvedRoute, type SeedRoute } from "./lib/routes";
+import { normalise, searchPlaces, searchWithFallback, groupHits, type PlaceGroup, type SearchHit } from "./lib/search";
+import { placeMeta } from "./lib/places";
 import { applyBackup, buildBackup, deletedRowsInBackup, downloadText, exportCsv, hasUserData, listLocalSnapshots, restoreLocalSnapshot, saveLocalSnapshot, shareBackup, validateBackup, type BackupFile, type SnapshotInfo } from "./lib/backup";
 import { loadQuoteDraft, saveQuoteDraft, type QuoteDraft } from "./lib/quoteDraft";
 import { fetchLatestPetrolPrice } from "./lib/petrol";
@@ -118,6 +119,10 @@ export interface PickerRoute {
   tollOut: number | null;
   tollBack: number | null;
   tollKnown: boolean;
+  /** Seed route trust (places v3): true when the seed route is
+   *  auto-added/flagged ("APPROXIMATE … verify with odometer"). Search
+   *  rows then show its km grey with "~". Overrides keep the seed's value. */
+  approx?: boolean;
 }
 
 type PickerFilter = "all" | "cities" | "nearby" | "recent";
@@ -126,6 +131,47 @@ interface PickerEntry {
   section: "favourite" | "recent" | "nearby" | "result";
   matchedText: string;
   distanceKm: number | null;
+  /** Result group header (Cities & towns / Areas in cities / Villages)
+   *  when the typed list is grouped (2+ groups and 6+ rows), else null. */
+  group?: string | null;
+}
+
+/** Same place listed twice in the seed (OSM has ~330 same-name pairs
+ *  within a couple of km, e.g. two "Ali Pur" nodes): show it once, keeping
+ *  the better-ranked row. Different names, or the same name far apart
+ *  (a real second village), both stay. */
+function dedupeHits<T extends Place>(hits: SearchHit<T>[]): SearchHit<T>[] {
+  const seenIds = new Set<string>();
+  const kept: SearchHit<T>[] = [];
+  for (const h of hits) {
+    if (seenIds.has(h.item.id)) continue;
+    const key = normalise(h.item.name);
+    const twin = kept.find((k) => normalise(k.item.name) === key
+      && !!k.item.lat && !!h.item.lat
+      && haversineKm(k.item.lat, k.item.lon, h.item.lat, h.item.lon) < 2);
+    if (twin) continue;
+    seenIds.add(h.item.id);
+    kept.push(h);
+  }
+  return kept;
+}
+
+/** Left icon per result group (spec: the only colour on the row). */
+function GroupIcon(props: { group: PlaceGroup | "custom"; kind?: string | null }) {
+  const k = (props.kind ?? "").toLowerCase();
+  if (props.group === "custom") {
+    return <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" /></svg>;
+  }
+  if (props.group === "city") {
+    return <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l6-3v15M9 21V3l8 4v14M17 21v-8l4 2v6M2 21h20" /></svg>;
+  }
+  if (props.group === "village") {
+    return <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7M5 10v10h14V10M10 20v-5h4v5" /></svg>;
+  }
+  if (k.includes("hospital")) {
+    return <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>;
+  }
+  return <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" /></svg>;
 }
 
 function titleCase(s: string): string {
@@ -164,7 +210,7 @@ function HighlightedName(props: { name: string; query: string }) {
 function PlacePicker(props: {
   label: string; places: Place[]; value: Place | null; onPick: (p: Place | null) => void;
   testId: string; autoFocus?: boolean; open: boolean; onOpenChange: (open: boolean) => void;
-  usage: Map<string, number>; onAddAlias: (placeId: string, alias: string) => Promise<void>;
+  usage: Map<string, number>; lastUsed?: Map<string, string>; onAddAlias: (placeId: string, alias: string) => Promise<void>;
   hub: Place | null; origin: Place | null; routeMap: Map<string, PickerRoute>;
   ratePerKm: number | null; isReturn: boolean; tollIncluded: boolean;
   recentIds: string[]; favouriteIds: string[]; onToggleFavourite: (placeId: string) => Promise<void>;
@@ -205,7 +251,18 @@ function PlacePicker(props: {
   const straightFromHub = (place: Place): number | null =>
     hub && hub.lat && place.lat ? Math.round(haversineKm(hub.lat, hub.lon, place.lat, place.lon) * 10) / 10 : null;
 
-  const entries = useMemo<PickerEntry[]>(() => {
+  // Result-row meta (spec §4): "Area in Lahore · 211 km", "~" = approx.
+  const rowMeta = (place: Place) => {
+    const r = routeBetween(hub, place);
+    const route = r ? { km: r.seedKm ?? r.km, approx: !!r.approx } : null;
+    return placeMeta(place, props.places, route, hub && hub.lat ? hub : null);
+  };
+  const rowGroup = (place: Place): PlaceGroup | "custom" =>
+    (place.source ?? "").startsWith("Custom") ? "custom" : rowMeta(place).group;
+  const searchView = useMemo<{ list: PickerEntry[]; dym: Place | null; corr: boolean }>(() => {
+    let dym: Place | null = null;
+    let corr = false;
+    const done = (list: PickerEntry[]) => ({ list, dym, corr });
     const byId = new Map(props.places.map((p) => [p.id, p]));
     const entry = (place: Place, section: PickerEntry["section"], matchedText = place.name): PickerEntry => ({
       place, section, matchedText, distanceKm: straightFromHub(place),
@@ -224,24 +281,38 @@ function PlacePicker(props: {
         const p = byId.get(id);
         if (p && !seen.has(id)) { seen.add(id); out.push(entry(p, "recent")); }
       }
-      if (out.length > 0) return out.slice(0, 12);
-      return searchPlaces("", props.places, 40, {
+      if (out.length > 0) return done(out.slice(0, 12));
+      return done(searchPlaces("", props.places, 40, {
         origin: hub, usage: props.usage, categories: ["city", "town"],
       })
         .filter((h) => h.item.id !== hub?.id)
         .sort((a, b) => (a.distanceKm ?? 1e9) - (b.distanceKm ?? 1e9))
         .slice(0, 12)
-        .map((h) => entry(h.item, "nearby", h.matchedText));
+        .map((h) => entry(h.item, "nearby", h.matchedText)));
     }
     const options = {
       origin: hub,
       usage: props.usage,
+      lastUsed: props.lastUsed,
       boostIds: [...favourites, ...props.recentIds],
       ...(filter === "cities" ? { categories: ["city", "town"] } : {}),
       ...(filter === "recent" ? { ids: props.recentIds } : {}),
       ...(filter === "nearby" ? { maxDistanceKm: 90 } : {}),
     };
-    let hits = searchPlaces(query, props.places, 40, options);
+    // Search v3 (places-v1): typo-tolerant with a Did-you-mean fallback
+    // ("lahor" -> Lahore, "faslabad" -> Faisalabad). Rows are already the
+    // corrected results, so the owner never has to retype.
+    const res = searchWithFallback(query, props.places, 40, options);
+    // No duplicate rows: same name with the same secondary line (type,
+    // parent, district, km) reads as one place to the owner — keep the
+    // better-ranked one. Same name in another city/district stays.
+    const seenRow = new Set<string>();
+    let hits = dedupeHits(res.hits).filter((h) => {
+      const key = `${normalise(h.item.name)}|${rowMeta(h.item).secondary}`;
+      if (seenRow.has(key)) return false;
+      seenRow.add(key);
+      return true;
+    });
     if (filter === "nearby") {
       hits = hits
         .filter((h) => {
@@ -253,14 +324,32 @@ function PlacePicker(props: {
     if (filter === "cities" && !query) {
       hits = [...hits].sort((a, b) => (a.distanceKm ?? 1e9) - (b.distanceKm ?? 1e9));
     }
-    return hits.slice(0, 12).map((h) => entry(
-      h.item,
-      favourites.includes(h.item.id) ? "favourite" : filter === "recent" ? "recent" : "result",
-      h.matchedText,
-    ));
+    hits = hits.slice(0, 12);
+    if (query && res.didYouMean && hits.some((h) => h.item.id === res.didYouMean!.item.id)) {
+      dym = res.didYouMean.item;
+      corr = res.corrected;
+    }
+    const toEntry = (h: SearchHit<Place>, group: string | null): PickerEntry => ({
+      ...entry(
+        h.item,
+        favourites.includes(h.item.id) ? "favourite" : filter === "recent" ? "recent" : "result",
+        h.matchedText,
+      ),
+      group,
+    });
+    // Grouping (spec §3): only with 2+ groups and 6+ rows; sections in
+    // the order of their best hit, no re-sort inside a group.
+    const groups = query ? groupHits(hits) : [];
+    if (groups.length >= 2 && hits.length >= 6) {
+      return done(groups.flatMap((g) => g.hits.map((h) => toEntry(h, g.label))));
+    }
+    return done(hits.map((h) => toEntry(h, null)));
     // routeMap/hubKm identity changes are covered by routeMap in deps.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [q, filter, props.places, props.usage, props.recentIds, favourites, hub, props.routeMap]);
+  }, [q, filter, props.places, props.usage, props.lastUsed, props.recentIds, favourites, hub, props.routeMap]);
+  const entries = searchView.list;
+  const didYouMean = searchView.dym;
+  const corrected = searchView.corr;
 
   const selectedLoc = props.value ? placeLocation(props.value) : "";
   const subtitle = (place: Place): string => {
@@ -392,6 +481,14 @@ function PlacePicker(props: {
                 onClick={() => setFilter(key)}>{label}</button>
             ))}
           </div>
+          {didYouMean && (
+            <div class="picker-dym" data-testid={`${props.testId}-didyoumean`}>
+              Did you mean{" "}
+              <button type="button" class="picker-dym-name" data-testid="did-you-mean"
+                onClick={() => { props.onPick(didYouMean); setPreview(null); setOpen(false); }}>{didYouMean.name}</button>?
+              {corrected && <small class="picker-dym-note">Showing closest matches</small>}
+            </div>
+          )}
           {entries.length === 0 && (
             <div class="picker-empty">
               {filter === "recent" && !q.trim()
@@ -401,23 +498,29 @@ function PlacePicker(props: {
           )}
           {entries.map((e, i) => {
             const isFav = favourites.includes(e.place.id);
-            const showSection = i === 0 || entries[i - 1].section !== e.section;
+            const showSection = e.group != null
+              ? i === 0 || entries[i - 1].group !== e.group
+              : i === 0 || entries[i - 1].section !== e.section;
+            const meta = q.trim() || e.section === "nearby" || e.section === "result" ? rowMeta(e.place) : null;
+            const grp = e.section === "favourite" ? null : e.section === "recent" ? null : rowGroup(e.place);
             return (
               <div key={e.place.id}>
-                {showSection && <div class="picker-section">{sectionLabel(e.section)}</div>}
+                {showSection && <div class="picker-section">{e.group ?? sectionLabel(e.section)}</div>}
                 <div class="picker-row">
                   <button type="button" class="picker-main" data-testid="picker-result" aria-label={e.place.name}
                     onClick={() => { setPreview(e.place); setAliasFor(null); }}>
-                    <span class="picker-pin" aria-hidden="true">
+                    <span class={`picker-pin${grp ? ` pin-${grp}` : ""}`} aria-hidden="true">
                       {e.section === "recent" ? (
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+                      ) : e.section === "favourite" ? (
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.4 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.3 9.4l6-.9z" /></svg>
                       ) : (
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" /></svg>
+                        <GroupIcon group={grp ?? "area"} kind={e.place.kind} />
                       )}
                     </span>
                     <span class="picker-text">
                       <span class="picker-name"><HighlightedName name={e.place.name} query={q} /></span>
-                      <small class="picker-loc">{subtitle(e.place)}</small>
+                      <small class="picker-loc">{meta ? meta.secondary : subtitle(e.place)}</small>
                       {normalise(e.matchedText) !== normalise(e.place.name) && (
                         <small class="picker-alias">also “{e.matchedText}”</small>
                       )}
@@ -434,6 +537,9 @@ function PlacePicker(props: {
               </div>
             );
           })}
+          {didYouMean && entries.length > 0 && (
+            <div class="picker-empty picker-empty-after" data-testid={`${props.testId}-not-found-hint`}>Not the place you mean? Not found — add it as a custom place below.</div>
+          )}
         </div>
       )}
       {preview && (
@@ -501,6 +607,7 @@ export default function App() {
   const [trips, setTrips] = useState<TripRow[]>([]);
   const [expenses, setExpenses] = useState<ExpenseRow[]>([]);
   const [usage, setUsage] = useState<Map<string, number>>(new Map());
+  const [lastUsed, setLastUsed] = useState<Map<string, string>>(new Map());
   const [seedCount, setSeedCount] = useState(0);
   const [loadError, setLoadError] = useState("");
   const [loaded, setLoaded] = useState(false);
@@ -658,6 +765,7 @@ export default function App() {
       // — the remembered average lives in settings (see persistKmpl).
       const u = await db.placeUsage.toArray();
       setUsage(new Map(u.map((r) => [r.placeId, r.count])));
+      setLastUsed(new Map(u.filter((r) => r.lastUsed).map((r) => [r.placeId, r.lastUsed as string])));
       await refresh();
       await requestPersistence();
     })();
@@ -668,6 +776,7 @@ export default function App() {
     const count = (row?.count ?? 0) + 1;
     await db.placeUsage.put({ placeId, count, lastUsed: new Date().toISOString() });
     setUsage((prev) => new Map(prev).set(placeId, count));
+    setLastUsed((prev) => new Map(prev).set(placeId, new Date().toISOString()));
   };
 
   const reloadPlaces = async () => {
@@ -726,7 +835,7 @@ export default function App() {
       )}
       {acctNote && <p class="ok-note" role="status" data-testid="acct-note" style={{ margin: "8px 12px 0" }} onClick={() => setAcctNote("")}>{acctNote}</p>}
       <div class="tab-view" key={tab} data-loaded={loaded ? "1" : "0"}>
-      {tab === "quote" && <QuoteScreen places={places} cars={cars} settings={settings} usage={usage} bumpUsage={bumpUsage} onSaved={refresh} onReloadPlaces={reloadPlaces} onSettingsChanged={refresh} />}
+      {tab === "quote" && <QuoteScreen places={places} cars={cars} settings={settings} usage={usage} lastUsed={lastUsed} bumpUsage={bumpUsage} onSaved={refresh} onReloadPlaces={reloadPlaces} onSettingsChanged={refresh} />}
       {tab === "trips" && <TripsScreen trips={trips} settings={settings} onChanged={refresh} setTab={setTab} loaded={loaded} />}
       {tab === "expenses" && <ExpensesScreen expenses={expenses} cars={cars} settings={settings} onChanged={refresh} />}
       {tab === "settlements" && <SettlementsScreen trips={trips} expenses={expenses} settings={settings} carGivenOn={settings?.carGivenOn ?? DEFAULT_CAR_GIVEN_ON} onChanged={refresh} />}
@@ -1058,7 +1167,7 @@ interface PlazaEdit {
 
 function QuoteScreen(props: {
   places: Place[]; cars: CarRow[]; settings: SettingsRow | null;
-  usage: Map<string, number>; bumpUsage: (placeId: string) => Promise<void>;
+  usage: Map<string, number>; lastUsed?: Map<string, string>; bumpUsage: (placeId: string) => Promise<void>;
   onSaved: () => void; onReloadPlaces: () => Promise<void>; onSettingsChanged: () => void;
 }) {
   const { places, cars } = props;
@@ -1124,6 +1233,7 @@ function QuoteScreen(props: {
           tollOut: r.tolls?.totalOut ?? null,
           tollBack: r.tolls?.totalBack ?? r.tolls?.totalOut ?? null,
           tollKnown: !!r.tolls && r.tolls.plazas.some((p) => p.fareOut !== null || p.fareBack !== null),
+          approx: routeConfidence(r, false) === "approx",
         });
       }
       for (const ov of await db.routeOverrides.toArray()) {
@@ -1136,6 +1246,7 @@ function QuoteScreen(props: {
           tollOut: prev?.tollOut ?? null,
           tollBack: prev?.tollBack ?? null,
           tollKnown: prev?.tollKnown ?? false,
+          approx: prev?.approx ?? false,
         });
       }
       setPickerRoutes(map);
@@ -1700,8 +1811,8 @@ function QuoteScreen(props: {
         {routeOpen && (
           <>
             <div class="route-rail-wrap">
-              <PlacePicker label="From" places={places} value={from} onPick={pickFrom} testId="from-input" open={openPicker === "from"} onOpenChange={(o) => setOpenPicker(o ? "from" : null)} usage={props.usage} onAddAlias={addAlias} hub={chichawatni} origin={to ?? chichawatni} routeMap={pickerRoutes} ratePerKm={parseInput(rate)} isReturn={isReturn} tollIncluded={tollIncluded} recentIds={props.settings?.recentPlaceIds ?? []} favouriteIds={props.settings?.favouritePlaceIds ?? []} onToggleFavourite={toggleFavourite} />
-              <PlacePicker label="To" places={places} value={to} onPick={pickTo} testId="to-input" open={openPicker === "to"} onOpenChange={(o) => setOpenPicker(o ? "to" : null)} usage={props.usage} onAddAlias={addAlias} hub={chichawatni} origin={from ?? chichawatni} routeMap={pickerRoutes} ratePerKm={parseInput(rate)} isReturn={isReturn} tollIncluded={tollIncluded} recentIds={props.settings?.recentPlaceIds ?? []} favouriteIds={props.settings?.favouritePlaceIds ?? []} onToggleFavourite={toggleFavourite} />
+              <PlacePicker label="From" places={places} value={from} onPick={pickFrom} testId="from-input" open={openPicker === "from"} onOpenChange={(o) => setOpenPicker(o ? "from" : null)} usage={props.usage} lastUsed={props.lastUsed} onAddAlias={addAlias} hub={chichawatni} origin={to ?? chichawatni} routeMap={pickerRoutes} ratePerKm={parseInput(rate)} isReturn={isReturn} tollIncluded={tollIncluded} recentIds={props.settings?.recentPlaceIds ?? []} favouriteIds={props.settings?.favouritePlaceIds ?? []} onToggleFavourite={toggleFavourite} />
+              <PlacePicker label="To" places={places} value={to} onPick={pickTo} testId="to-input" open={openPicker === "to"} onOpenChange={(o) => setOpenPicker(o ? "to" : null)} usage={props.usage} lastUsed={props.lastUsed} onAddAlias={addAlias} hub={chichawatni} origin={from ?? chichawatni} routeMap={pickerRoutes} ratePerKm={parseInput(rate)} isReturn={isReturn} tollIncluded={tollIncluded} recentIds={props.settings?.recentPlaceIds ?? []} favouriteIds={props.settings?.favouritePlaceIds ?? []} onToggleFavourite={toggleFavourite} />
             </div>
             <details>
               <summary>Not found — add as custom place</summary>

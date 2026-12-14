@@ -825,3 +825,14 @@ button.primary:active::before { opacity: 1; transform: scale(1.4); transition: n
   /* The countdown bar still shows time left, just without motion: it stays full and the seconds count down. */
   .snack-bar { animation: none; }
 }
+
+/* Search v3 rows (release-1, 2026-12-14): one accent per row (the group
+   icon) + the Did-you-mean name. Colours are existing tokens only. */
+.picker-pin.pin-city { color: #7FB2FF; }
+.picker-pin.pin-area { color: var(--teal); }
+.picker-pin.pin-village { color: var(--success); }
+.picker-pin.pin-custom { color: var(--on-surface-muted); }
+.picker-dym { padding: var(--s3) var(--s4); font-size: var(--fs-body); color: var(--on-surface-variant); border-bottom: 1px solid var(--outline-variant); }
+.picker .picker-dym-name { display: inline; width: auto; min-height: 0; padding: 0; border: none; background: transparent; color: var(--primary); font-weight: 700; font-size: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.picker-dym-note { display: block; margin-top: 2px; font-size: var(--fs-label-s); color: var(--on-surface-muted); }
+.picker-empty-after { font-size: var(--fs-body-m); }
